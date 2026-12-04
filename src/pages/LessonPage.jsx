@@ -46,6 +46,8 @@ import geneticsStudyGuide from "../data/lessons/genetics-study-guide-site-ready.
 import geneticsLecture05 from "../data/lessons/genetics-lecture05.json";
 import geneticsLecture06 from "../data/lessons/genetics-lecture06.json";
 import geneticsTutorial05 from "../data/lessons/genetics-tutorial05.json";
+import appliedGeneticsLecture04 from "../data/lessons/applied-genetics-lecture04.json";
+
 
 import "../styles/interactive-summary.css";
 
@@ -95,6 +97,7 @@ const lessonMap = {
   [geneticsLecture05.id]: geneticsLecture05,
   [geneticsLecture06.id]: geneticsLecture06,
   [geneticsTutorial05.id]: geneticsTutorial05,
+  [appliedGeneticsLecture04.id]: appliedGeneticsLecture04,
 };
 
 export default function LessonPage({

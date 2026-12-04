@@ -8,6 +8,8 @@ import GeneticsTutorial4Demo from "./GeneticsTutorial4Demo";
 import GeneticsStudyGuideDemo from "./GeneticsStudyGuideDemo";
 import GeneticsLecture5Demo from "./GeneticsLecture5Demo";
 import GeneticsExtraDemo from "./GeneticsExtraDemo";
+import AppliedGeneticsLecture4Demo from "./AppliedGeneticsLecture4Demo";
+
 
 const icons = [BookOpen, FileText, CircleHelp, Flag];
 
@@ -74,6 +76,15 @@ export default function ProcessFlow({ block }) {
             totalSteps={steps.length}
             title={block.title}
             kind={block.demoKind || "flow"}
+          />
+        )}
+
+
+        {block?.interactiveDemo === "applied-genetics-lecture04" && (
+          <AppliedGeneticsLecture4Demo
+            step={steps[activeStep]}
+            stepIndex={activeStep}
+            kind={block.demoKind || "aflp"}
           />
         )}
 

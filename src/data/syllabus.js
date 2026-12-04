@@ -43,6 +43,7 @@ import geneticsStudyGuide from "./lessons/genetics-study-guide-site-ready.json";
 import geneticsLecture05 from "./lessons/genetics-lecture05.json";
 import geneticsLecture06 from "./lessons/genetics-lecture06.json";
 import geneticsTutorial05 from "./lessons/genetics-tutorial05.json";
+import appliedGeneticsLecture04 from "./lessons/applied-genetics-lecture04.json";
 
 // Only subjects with real uploaded material appear here.
 // Progress is calculated automatically using useStudyProgress.
@@ -559,6 +560,18 @@ export const subjects = [
         lessons: 1,
         duration: appliedGeneticsLecture03.duration?.estimatedStudyMinutes ?? null,
         topics: appliedGeneticsLecture03.sections.map(section => section.title)
+      },
+      {
+        id: "applied-genetics-lecture-4",
+        group: "lectures",
+        name: "הרצאה 4 — AFLP, SNP, ריצוף ומיפוי גנטי",
+        description: appliedGeneticsLecture04.description,
+        lessonIds: [appliedGeneticsLecture04.id],
+        lessons: 1,
+        duration: appliedGeneticsLecture04.duration?.estimatedStudyMinutes ?? null,
+        topics: appliedGeneticsLecture04.sections.map(
+          section => section.title
+        )
       },
     ]
   },

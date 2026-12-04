@@ -1,0 +1,26 @@
+import React from "react";
+import "../styles/applied-genetics-lecture04-demo.css";
+
+const P = ({children, emphasis=false}) => <span className={`ag4-chip ${emphasis ? "ag4-chip--strong" : ""}`}>{children}</span>;
+const Row = ({children}) => <div className="ag4-row">{children}</div>;
+const Caption = ({children}) => <p className="ag4-caption">{children}</p>;
+const Dot = ({variant="normal"}) => <span className={`ag4-dot ag4-dot--${variant}`} aria-hidden="true"/>;
+const Dna = ({cuts=false, adapters=false, amplified=false, selected=false}) => <div className="ag4-dna" dir="ltr"><div className="ag4-strand">{[0,1,2,3,4,5,6,7,8,9,10,11].map(i => <span key={i} className={`${cuts && [3,7].includes(i) ? "ag4-cut" : ""} ${selected && i>6 ? "ag4-muted" : ""}`} />)}</div>{adapters && <div className="ag4-ends">▣ <small>adapters</small> ▣</div>}{amplified && <div className="ag4-clones"><span>━━━━━━</span><span>━━━━━━</span><span>━━━━━━</span></div>}</div>;
+
+function Aflp({stepIndex}) {
+ const n=stepIndex;
+ return <><Row><Dna cuts={n>=0} adapters={n>=1} amplified={n>=2} selected={n>=3}/></Row>{n===0 && <Caption>שני סוגי אתרי חיתוך מפצלים את ה־DNA למקטעים באורכים שונים.</Caption>}{n===1 && <Caption>המתאמים מספקים רצפי קישור ידועים לפריימרים משני צדי המקטע.</Caption>}{n===2 && <Caption>רבים מהמקטעים ניתנים כעת להגברה באמצעות PCR.</Caption>}{n===3 && <Caption>פריימרים עם בסיסים סלקטיביים מגבירים רק תת־קבוצה מתוך כלל המקטעים.</Caption>}{n>=4 && <div className="ag4-gel" aria-label="דפוס פסים באלקטרופורזה">{[0,1,2].map(i=><div key={i} className="ag4-lane">{[0,1,2,3,4].filter(j=> (i+j)%3!==0).map(j=><span key={j} style={{top:`${12+j*17}%`}}/>)}</div>)}</div>}</>;
+}
+function Illumina({stepIndex, sequencing=false}) {
+ if(sequencing) {
+ const bases=['A','C','G','T','A'];return <><Row><P>DNA template</P><span className="ag4-sequence" dir="ltr">{bases.map((b,i)=><span className={i<=stepIndex ? 'ag4-called' : 'ag4-uncalled'} key={i}>{b}</span>)}</span></Row><div className="ag4-readout">{stepIndex===0?'צבר עותקים על המשטח':stepIndex===1?'הוספת A מסומן':stepIndex===2?'הצילום מזהה את הבסיסים':stepIndex===3?'מחזור נוסף קורא את הבסיס הבא':'מתקבל רצף להשוואה לרצף ייחוס'}</div></>;
+ }
+ return <><Row><P>Flow cell</P><div className="ag4-surface">{Array.from({length:Math.min(2+stepIndex*3,11)},(_,i)=><span key={i} style={{height:18+(i%3)*9}}/>)}</div></Row><Caption>{['מקטע DNA קצר עם מתאמים','המקטע נקשר למשטח','קיפול המקטע יוצר גשר','ההגברה יוצרת צבר של עותקים'][Math.min(stepIndex,3)]}</Caption></>;
+}
+function Gwas({stepIndex}) {return <><Row><div className="ag4-group"><strong>קבוצת מקרים</strong><div>{Array.from({length:10},(_,i)=><Dot key={i} variant={i<7 && stepIndex>=2?'variant':'normal'}/>)}</div></div><div className="ag4-group"><strong>קבוצת ביקורת</strong><div>{Array.from({length:10},(_,i)=><Dot key={i} variant={i<2 && stepIndex>=2?'variant':'normal'}/>)}</div></div></Row>{stepIndex>=2&&<Caption>בדוגמה להמחשה: אלל שכיח יותר בקבוצת המקרים (7/10 לעומת 2/10). זו המחשת קשר סטטיסטי, לא הוכחת סיבתיות.</Caption>}</>}
+function Mapping({stepIndex}){return <><Row><P>סמן M</P><P>גן תכונה T</P></Row><div className="ag4-chromosome"><span>M</span><span className={stepIndex===3?'ag4-gap ag4-gap--active':'ag4-gap'}>↔</span><span>T</span></div><Caption>{['תדירות שונה של הסמן אינה מוכיחה קשר סיבתי','יש לבחון את ההשערה לפני קביעת תאחיזה','במשפחה מתפצלת אפשר לעקוב אחר השילובים','רקומבינציה בין M ל־T מספקת מידע על תאחיזה'][Math.min(stepIndex,3)]}</Caption></>}
+function Cross({kind,stepIndex}){let items=kind==='f2'?['AAbb × aaBB','F1: AaBb','AB · Ab · aB · ab','F2: מגוון גנוטיפים']:kind==='nil'?['קו מקבל │ קו תורם','F1: AaBb','BC עם הקו המקבל','פחות DNA תורם','NIL: אזור תורם קטן']:['עגבנייה מתורבתת × בר','F1: צאצאים','BC + בחירת סמן','IL1 · IL2 · IL3','השוואת תכונות לפי מקטע'];return <><div className="ag4-lineage">{items.slice(0,stepIndex+1).map((v,i)=><React.Fragment key={i}>{i>0&&<div className="ag4-down">↓</div>}<P emphasis={i===stepIndex}>{v}</P></React.Fragment>)}</div>{(kind==='nil'||kind==='il')&&<div className="ag4-genome">{Array.from({length:10},(_,i)=><span key={i} className={(kind==='nil'?i===6:(stepIndex<=1?i%3===0:i===Math.min(stepIndex+1,8)))?'donor':''}/>)}</div>}</>}
+function Ril({stepIndex}){const v=[0,50,75,87.5,93.75][Math.min(stepIndex,4)];return <><div className="ag4-stat">{v}% <small>הומוזיגוטיות בלוקוס</small></div><div className="ag4-bar"><div style={{width:`${v}%`}}/></div><Row><P>AA</P><P>Aa</P><P>aa</P></Row><Caption>בהכלאה עצמית שיעור ההטרוזיגוטיות יורד בחצי בכל דור.</Caption></>}
+export default function AppliedGeneticsLecture4Demo({step,stepIndex=0,kind='aflp'}) {
+ return <section className="ag4-demo" dir="rtl" aria-label="המחשה אינטראקטיבית של שלבי התהליך"><div className="ag4-head"><strong>המחשת השלב</strong><span>{step?.title || `שלב ${stepIndex+1}`}</span></div><div className="ag4-stage">{kind==='aflp'&&<Aflp stepIndex={stepIndex}/>}{kind==='illumina'&&<Illumina stepIndex={stepIndex}/>}{kind==='sequencing'&&<Illumina stepIndex={stepIndex} sequencing/>}{kind==='gwas'&&<Gwas stepIndex={stepIndex}/>}{kind==='mapping'&&<Mapping stepIndex={stepIndex}/>}{['f2','nil','il'].includes(kind)&&<Cross kind={kind} stepIndex={stepIndex}/>}{kind==='ril'&&<Ril stepIndex={stepIndex}/>}</div><p className="ag4-bottom">{step?.description || step?.demo?.caption || ''}</p></section>;
+}
