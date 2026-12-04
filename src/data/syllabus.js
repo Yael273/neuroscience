@@ -41,7 +41,8 @@ import brainImaging6 from "./lessons/brain-imaging-lecture06.json";
 import geneticsTutorial4 from "./lessons/genetics-tutorial04.json";
 import geneticsStudyGuide from "./lessons/genetics-study-guide-site-ready.json";
 import geneticsLecture05 from "./lessons/genetics-lecture05.json";
-
+import geneticsLecture06 from "./lessons/genetics-lecture06.json";
+import geneticsTutorial05 from "./lessons/genetics-tutorial05.json";
 
 // Only subjects with real uploaded material appear here.
 // Progress is calculated automatically using useStudyProgress.
@@ -305,6 +306,26 @@ export const subjects = [
       lessons: 1,
       duration: geneticsLecture05.duration?.estimatedStudyMinutes ?? null,
       topics: geneticsLecture05.sections.map(section => section.title)
+    },
+    {
+      id: "genetics-lecture-6",
+      group: "lectures",
+      name: "הרצאה 6 — קביעת זוויג ותאחיזה למין",
+      description: geneticsLecture06.description,
+      lessonIds: [geneticsLecture06.id],
+      lessons: 1,
+      duration: geneticsLecture06.duration?.estimatedStudyMinutes ?? null,
+      topics: geneticsLecture06.sections.map(section => section.title)
+    },
+    {
+      id: "genetics-tutorial-5",
+      group: "tutorials",
+      name: "תרגול 5 — אפקט אימהי והורשה ציטופלסמטית",
+      description: geneticsTutorial05.description,
+      lessonIds: [geneticsTutorial05.id],
+      lessons: 1,
+      duration: geneticsTutorial05.duration?.estimatedStudyMinutes ?? null,
+      topics: geneticsTutorial05.sections.map(section => section.title)
     },
     ]
   },

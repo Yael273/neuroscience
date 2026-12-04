@@ -1,0 +1,16 @@
+/* מחשה עניינית מתחלפת מידית. אין מעברי fade/slide/transform. */
+.gx-demo{direction:rtl;margin:12px auto;padding:16px;border:1px solid #dce9e5;border-radius:14px;background:#f8fcfa;color:#18372f;max-width:850px}
+.gx-demo *, .gx-demo *::before,.gx-demo *::after{animation:none!important;transition:none!important}
+.gx-label{font-weight:650;text-align:center;margin:4px 0 13px;font-size:0.98rem}
+.gx-tiles,.gx-pair,.gx-cells,.gx-development{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;margin:12px auto}
+.gx-tile{border:1px solid #cddcd6;border-radius:12px;background:white;padding:12px 15px;min-width:100px;text-align:center;display:flex;flex-direction:column;gap:6px}
+.gx-tile b{font-size:.9rem}.gx-tile span{font-size:.9rem}.gx-active{border:2px solid #268c6b;background:#e9f6ef}.gx-muted{opacity:.5}
+.gx-cross,.gx-arrow{font-weight:800;font-size:1.6rem;color:#3c7761}
+.gx-chromosomes{display:flex;align-items:center;justify-content:center;gap:18px}
+.gx-chr{padding:10px;font-size:2.2rem;font-weight:800;color:#217d66}.gx-chr.other{color:#bd6a66}
+.gx-cell{padding:13px;border:2px solid #e0b870;border-radius:46%;min-width:165px;min-height:120px;background:#fff7e7;text-align:center}
+.gx-cell b{display:block;font-size:.8rem;margin-bottom:10px}.gx-dots{display:grid;grid-template-columns:repeat(4,1fr);justify-items:center;gap:9px;padding:6px 18px}
+.gx-dots i{display:block;width:17px;height:11px;border-radius:9px;border:2px solid #fff;outline:1px solid #c4d1cc;transform:rotate(-20deg)}
+.gx-dots i.gx-bad{background:#db6b69}.gx-dots i.gx-good{background:#429d84}.gx-dots i.gx-light{background:#e8e4c7}
+.gx-mosaic{display:grid;grid-template-columns:repeat(6,1fr);gap:3px;max-width:250px;margin:12px auto}.gx-mosaic span{height:25px;border-radius:4px}.gx-mosaic .a{background:#e4a456}.gx-mosaic .b{background:#5c605f}
+@media(max-width:550px){.gx-demo{padding:10px}.gx-tile{min-width:80px;padding:9px}.gx-cross{font-size:1rem}}

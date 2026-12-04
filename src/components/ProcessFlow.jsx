@@ -7,7 +7,7 @@ import MRIStepDemo from "./MRIStepDemo";
 import GeneticsTutorial4Demo from "./GeneticsTutorial4Demo";
 import GeneticsStudyGuideDemo from "./GeneticsStudyGuideDemo";
 import GeneticsLecture5Demo from "./GeneticsLecture5Demo";
-
+import GeneticsExtraDemo from "./GeneticsExtraDemo";
 
 const icons = [BookOpen, FileText, CircleHelp, Flag];
 
@@ -76,6 +76,24 @@ export default function ProcessFlow({ block }) {
             kind={block.demoKind || "flow"}
           />
         )}
+
+
+        {block?.interactiveDemo === "genetics-lecture05" && (
+          <GeneticsLecture5Demo
+            step={steps[activeStep]}
+            stepIndex={activeStep}
+            kind={block.demoKind || "maternal"}
+          />
+        )}
+
+        {["genetics-lecture06", "genetics-tutorial05"].includes(
+          block?.interactiveDemo
+        ) && (
+            <GeneticsExtraDemo
+              stepIndex={activeStep}
+              kind={block.demoKind}
+            />
+          )}
 
 
         {block?.interactiveDemo === "genetics-study-guide" && (
