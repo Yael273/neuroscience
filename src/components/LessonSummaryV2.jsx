@@ -1,15 +1,21 @@
-import React, { useEffect, useRef, useState } from "react";
+import React, { useEffect, useMemo, useRef, useState } from "react";
 import {
-  Bookmark, BookmarkCheck, RotateCcw, Target, TriangleAlert, X
+  Bookmark, BookmarkCheck, Lightbulb, RotateCcw, Target, TriangleAlert, X
 } from "lucide-react";
 import ProcessFlow from "./ProcessFlow";
+import GeneticsLab from "./GeneticsLab";
 import LessonVisual from "./LessonVisual";
+import InteractiveImage from "./InteractiveImage";
+import MathLessonContent from "./MathLessonContent";
+import RepetitiveDNAHierarchy from "./RepetitiveDNAHierarchy";
 import { assetUrl } from "../utils/assetUrl";
+import { toV2Section } from "../utils/toV2Section";
 import "../styles/lesson-v2.css";
 
-// Topic layout for lessons with "layout": "v2":
-// question title → bottom line → short body → one visual → pitfall / exam tip → check.
-// Terms and source slides sit in a side rail.
+// Topic layout used by every lesson (unless the lesson sets "layout": "classic").
+// Sections written for v2: question title → bottom line → short body → table / visual
+// → pitfall and exam tip → check. Older sections are adapted by toV2Section into an
+// ordered "flow" of the same building blocks. Terms and source slides sit in a side rail.
 
 // Crosses such as "♀dd × ♂DD" are left-to-right islands inside Hebrew text;
 // isolate them so the bidi algorithm keeps each sex sign on its own parent.
@@ -96,16 +102,74 @@ function SlideViewer({ slide, onClose }) {
     return () => document.removeEventListener("keydown", onKey);
   }, [onClose]);
   return (
-    <div className="v2-viewer" role="dialog" aria-modal="true" aria-label={`שקופית ${slide.slide}`} onClick={onClose}>
+    <div className="v2-viewer" role="dialog" aria-modal="true" aria-label={slide.slide ? `שקופית ${slide.slide}` : "שקופית מהמצגת"} onClick={onClose}>
       <figure className="v2-viewer-frame" onClick={(event) => event.stopPropagation()}>
         <button ref={closeRef} type="button" className="v2-viewer-close" onClick={onClose} aria-label="סגירה">
           <X size={20} />
         </button>
         <img src={assetUrl(slide.src)} alt={slide.alt} />
-        <figcaption>שקופית {slide.slide} · {slide.alt}</figcaption>
+        <figcaption>{slide.slide ? `שקופית ${slide.slide} · ` : ""}{slide.alt}</figcaption>
       </figure>
     </div>
   );
+}
+
+function Visual({ block }) {
+  return (
+    <div className="v2-visual">
+      {block.type === "lab" ? <GeneticsLab block={block} />
+        : block.type === "process" ? <ProcessFlow block={block} /> : <LessonVisual block={block} />}
+    </div>
+  );
+}
+
+// One main-column item of an adapted (older-format) section.
+function FlowItem({ item }) {
+  switch (item.kind) {
+    case "para":
+      return <p className="v2-para"><Rich text={item.text} /></p>;
+    case "subhead":
+      return (
+        <section className="v2-subsection">
+          {item.title && <h3>{item.title}</h3>}
+          <p className="v2-para"><Rich text={item.text} /></p>
+        </section>
+      );
+    case "table":
+      return <TopicTable table={item.table} />;
+    case "visual":
+      return <Visual block={item.block} />;
+    case "note":
+      return (
+        <aside className="v2-callout v2-callout--note">
+          <Lightbulb size={20} aria-hidden="true" />
+          <div><strong>{item.title || "חשוב לזכור"}</strong><p><Rich text={item.text} /></p></div>
+        </aside>
+      );
+    case "glossary":
+      return (
+        <dl className="v2-glossary" aria-label="מונחים בנושא">
+          {item.terms.map((t, i) => (
+            <div key={i}><dt dir="auto">{t.term}</dt><dd><Rich text={t.definition} /></dd></div>
+          ))}
+        </dl>
+      );
+    case "interactiveImage":
+      return <InteractiveImage image={item.image} title={item.title} />;
+    case "figure":
+      return (
+        <figure className="v2-figure">
+          <img src={assetUrl(item.image.src)} alt={item.image.alt || ""} loading="lazy" />
+          {item.image.caption && <figcaption>{item.image.caption}</figcaption>}
+        </figure>
+      );
+    case "math":
+      return <MathLessonContent section={item.section} />;
+    case "component":
+      return item.name === "repetitiveDNAHierarchy" ? <RepetitiveDNAHierarchy /> : null;
+    default:
+      return null;
+  }
 }
 
 function scrollToTopic(id) {
@@ -116,9 +180,10 @@ function scrollToTopic(id) {
 }
 
 export default function LessonSummaryV2({
-  sections = [], lessonId, topicRequest,
+  sections: rawSections = [], lessonId, topicRequest,
   savedTopicIds = [], onTopicBookmark, onActiveTopicChange
 }) {
+  const sections = useMemo(() => rawSections.map(toV2Section), [rawSections]);
   const [answers, setAnswers] = useState({});
   const [openSlide, setOpenSlide] = useState(null);
   const closeSlide = React.useCallback(() => setOpenSlide(null), []);
@@ -176,6 +241,7 @@ export default function LessonSummaryV2({
                     {pages.length > 0 && ` · ${pages.length > 1 ? "שקופיות" : "שקופית"} ${pages.join(", ")}`}
                   </span>
                   <h2>{section.title}</h2>
+                  {section.lead && <p className="v2-lead">{section.lead}</p>}
                 </div>
                 <button type="button" className={`v2-bookmark${saved ? " is-saved" : ""}`}
                   aria-pressed={saved} onClick={() => onTopicBookmark?.(section.id)}
@@ -198,13 +264,9 @@ export default function LessonSummaryV2({
 
               {section.table && <TopicTable table={section.table} />}
 
-              {section.visual && (
-                <div className="v2-visual">
-                  {section.visual.type === "process"
-                    ? <ProcessFlow block={section.visual} />
-                    : <LessonVisual block={section.visual} />}
-                </div>
-              )}
+              {section.visual && <Visual block={section.visual} />}
+
+              {(section.flow || []).map((item, i) => <FlowItem key={i} item={item} />)}
 
               {(section.pitfall || section.examTip) && (
                 <div className="v2-callouts">
@@ -256,9 +318,9 @@ export default function LessonSummaryV2({
                     <div className="v2-thumbs">
                       {section.slides.map(slide => (
                         <button key={slide.src} type="button" className="v2-thumb"
-                          onClick={() => setOpenSlide(slide)} aria-label={`הגדלת שקופית ${slide.slide}: ${slide.alt}`}>
+                          onClick={() => setOpenSlide(slide)} aria-label={`הגדלת ${slide.alt}`}>
                           <img src={assetUrl(slide.src)} alt="" loading="lazy" />
-                          <span>שקופית {slide.slide}</span>
+                          <span>{slide.slide ? `שקופית ${slide.slide}` : "שקופית"}</span>
                         </button>
                       ))}
                     </div>

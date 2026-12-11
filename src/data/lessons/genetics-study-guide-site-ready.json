@@ -149,27 +149,18 @@
           ]
         },
         {
-          "type": "process",
-          "title": "איך נוצרים יחסי האפיסטזיס?",
-          "interactiveDemo": "genetics-study-guide",
-          "demoKind": "epistasis",
-          "steps": [
-            {
-              "title": "נקודת המוצא — 9:3:3:1",
-              "description": "ארבע קבוצות גנוטיפים בהכלאת AaBb × AaBb."
-            },
-            {
-              "title": "אפיסטזיס רצסיבי — 9:3:4",
-              "description": "aa גורם לאותו פנוטיפ ללא תלות ב־B: מחברים 3+1."
-            },
-            {
-              "title": "אפיסטזיס דומיננטי — 12:3:1",
-              "description": "A_ ממסך את השפעת B: מחברים 9+3."
-            },
-            {
-              "title": "אפיסטזיס רצסיבי כפול — 9:7",
-              "description": "שני הגנים חייבים להיות בעלי אלל דומיננטי: 3+3+1 מתאחדים."
-            }
+          "type": "lab",
+          "widget": "dihybrid",
+          "title": "כל יחסי האפיסטזיס בריבוע אחד",
+          "lead": "אותה הכלאה AaBb × AaBb. החליפי כלל וראי אילו מחלקות מתאחדות.",
+          "rules": [
+            "classic",
+            "recessive",
+            "dominant",
+            "complement",
+            "duplicate",
+            "additive",
+            "suppressor"
           ]
         }
       ]
@@ -214,8 +205,7 @@
               "description": "תיקון המודל אם אינו מתאים"
             }
           ],
-          "interactiveDemo": "genetics-study-guide",
-          "demoKind": "workflow"
+          "static": true
         }
       ]
     },
@@ -463,8 +453,6 @@
         {
           "type": "process",
           "title": "איך מחשבים הסתברות ל־aaB_?",
-          "interactiveDemo": "genetics-study-guide",
-          "demoKind": "probability",
           "steps": [
             {
               "title": "מחשבים כל גן בנפרד",
@@ -478,7 +466,8 @@
               "title": "מפרשים את התוצאה",
               "description": "נקבל 3/16 מהצאצאים עם aaB_."
             }
-          ]
+          ],
+          "static": true
         }
       ]
     },
@@ -739,24 +728,50 @@
           ]
         },
         {
-          "type": "process",
-          "title": "למה היחס משתנה מ־1:2:1 ל־2:1?",
-          "interactiveDemo": "genetics-study-guide",
-          "demoKind": "lethality",
-          "steps": [
-            {
-              "title": "יחס צפוי בהפריה",
-              "description": "Yy × Yy יוצר ¼ YY, ½ Yy ו־¼ yy."
-            },
-            {
-              "title": "מוציאים את YY מהשורדים",
-              "description": "YY לתאלי ולכן אינו מופיע בקרב הצאצאים החיים."
-            },
-            {
-              "title": "מחשבים יחס בשורדים",
-              "description": "נותרו 2 Yy לעומת 1 yy, כלומר ⅔ צהובים ו־⅓ לא צהובים."
-            }
-          ]
+          "type": "lab",
+          "widget": "punnett",
+          "title": "למה 1:2:1 הופך ל־2:1?",
+          "lead": "עברי לספירת השורדים בלבד.",
+          "parents": "♀ Yy × ♂ Yy",
+          "side": [
+            "Y",
+            "y"
+          ],
+          "top": [
+            "Y",
+            "y"
+          ],
+          "cells": [
+            [
+              {
+                "g": "YY",
+                "p": "צהוב",
+                "lethal": true,
+                "why": "YY לתאלי: לא מופיע בין הצאצאים החיים."
+              },
+              {
+                "g": "Yy",
+                "p": "צהוב",
+                "why": "הטרוזיגוט: צהוב ושורד."
+              }
+            ],
+            [
+              {
+                "g": "Yy",
+                "p": "צהוב",
+                "why": "הטרוזיגוט: צהוב ושורד."
+              },
+              {
+                "g": "yy",
+                "p": "לא צהוב",
+                "why": "yy: לא צהוב."
+              }
+            ]
+          ],
+          "colors": {
+            "צהוב": "yellow",
+            "לא צהוב": "gray"
+          }
         }
       ]
     },
@@ -893,8 +908,6 @@
         {
           "type": "process",
           "title": "ניתוח הכלאות מורכבות — מהיחסים למודל",
-          "interactiveDemo": "genetics-study-guide",
-          "demoKind": "cross-analysis",
           "steps": [
             {
               "title": "בודקים חום בנפרד",
@@ -916,7 +929,8 @@
               "title": "משלבים ומאמתים",
               "description": "בודקים שהמודל מסביר את כל ההכלאות ואת שני המינים."
             }
-          ]
+          ],
+          "static": true
         }
       ]
     },
@@ -995,8 +1009,6 @@
         {
           "type": "process",
           "title": "מתי מכפילים בהסתברות לזכר?",
-          "interactiveDemo": "genetics-study-guide",
-          "demoKind": "sex-probability",
           "steps": [
             {
               "title": "בודקים מה השאלה שואלת",
@@ -1018,7 +1030,8 @@
               "title": "נזהרים מספירה כפולה",
               "description": "אם P(כחול) כבר חושבה מכלל הצאצאים, לא מכפילים שוב בחצי."
             }
-          ]
+          ],
+          "static": true
         }
       ]
     },
@@ -1069,8 +1082,6 @@
         {
           "type": "process",
           "title": "שושלת — חישוב הסתברות מותנית",
-          "interactiveDemo": "genetics-study-guide",
-          "demoKind": "pedigree",
           "steps": [
             {
               "title": "מפרטים אפשרויות לפני המידע",
@@ -1092,7 +1103,8 @@
               "title": "משקללים את המסלולים",
               "description": "⅓×¼ + ⅔×3/16 = 5/24 ≈ 20.83%."
             }
-          ]
+          ],
+          "static": true
         }
       ]
     },
@@ -1144,8 +1156,6 @@
         {
           "type": "process",
           "title": "מהורים עד F2 — לא מתבלבלים בדורות",
-          "interactiveDemo": "genetics-study-guide",
-          "demoKind": "generations",
           "steps": [
             {
               "title": "מזהים את דור ההורים P",
@@ -1167,7 +1177,8 @@
               "title": "בודקים את המכנה",
               "description": "היחסים ניתנים בתוך כל מין, ולא מכלל הצאצאים; אין להכפיל שוב בחצי."
             }
-          ]
+          ],
+          "static": true
         }
       ]
     }

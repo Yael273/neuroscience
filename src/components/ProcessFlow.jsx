@@ -1,13 +1,8 @@
 import React, { useEffect, useState } from "react";
 import { ArrowLeft, BookOpen, Check, CircleHelp, FileText, Flag } from "lucide-react";
 import "../styles/process-flow.css";
-import GeneticsStepDemo from "./GeneticsStepDemo";
 import NeuroStepDemo from "./NeuroStepDemo";
 import MRIStepDemo from "./MRIStepDemo";
-import GeneticsTutorial4Demo from "./GeneticsTutorial4Demo";
-import GeneticsStudyGuideDemo from "./GeneticsStudyGuideDemo";
-import GeneticsLecture5Demo from "./GeneticsLecture5Demo";
-import GeneticsExtraDemo from "./GeneticsExtraDemo";
 import AppliedGeneticsLecture4Demo from "./AppliedGeneticsLecture4Demo";
 
 
@@ -25,6 +20,25 @@ export default function ProcessFlow({ block }) {
   }, [flowKey]);
 
   if (!steps.length) return null;
+
+  // A worked solution: every step visible at once, no clicking through.
+  if (block?.static) {
+    return (
+      <section className="process-flow process-flow--static" dir="rtl" aria-label={block?.title || "שלבי הפתרון"}>
+        <h4 className="process-flow-title">{block?.title || "שלבי הפתרון"}</h4>
+        <ol className="process-flow-list">
+          {steps.map((step, index) => (
+            <li key={index}>
+              <strong>{step.title || `שלב ${index + 1}`}</strong>
+              {(step.description || step.text) && (step.description || step.text) !== step.title && (
+                <span>{step.description || step.text}</span>
+              )}
+            </li>
+          ))}
+        </ol>
+      </section>
+    );
+  }
 
   function selectStep(index) {
     if (index < 0 || index >= steps.length) return;
@@ -65,10 +79,6 @@ export default function ProcessFlow({ block }) {
             );
           })}
         </div>
-
-        {block?.interactiveDemo === "genetics-tutorial03" && (
-          <GeneticsStepDemo step={steps[activeStep]} stepIndex={activeStep} totalSteps={steps.length} />
-        )}
         {block?.interactiveDemo === "neuro4" && (
           <NeuroStepDemo
             step={steps[activeStep]}
@@ -88,50 +98,8 @@ export default function ProcessFlow({ block }) {
           />
         )}
 
-
-        {block?.interactiveDemo === "genetics-lecture05" && (
-          <GeneticsLecture5Demo
-            step={steps[activeStep]}
-            stepIndex={activeStep}
-            kind={block.demoKind || "maternal"}
-          />
-        )}
-
-        {["genetics-lecture06", "genetics-tutorial05"].includes(
-          block?.interactiveDemo
-        ) && (
-            <GeneticsExtraDemo
-              stepIndex={activeStep}
-              kind={block.demoKind}
-            />
-          )}
-
-
-        {block?.interactiveDemo === "genetics-study-guide" && (
-          <GeneticsStudyGuideDemo
-            stepIndex={activeStep}
-            kind={block.demoKind || "workflow"}
-          />
-        )}
-
-        {block?.interactiveDemo === "genetics-study-guide" && (
-          <GeneticsStudyGuideDemo
-            stepIndex={activeStep}
-            kind={block.demoKind || "workflow"}
-          />
-        )}
-
         {block?.interactiveDemo === "mri" && (
           <MRIStepDemo step={steps[activeStep]} stepIndex={activeStep} kind={block.demoKind || "image"} />
-        )}
-
-
-        {block?.interactiveDemo === "genetics-tutorial04" && (
-          <GeneticsTutorial4Demo
-            step={steps[activeStep]}
-            stepIndex={activeStep}
-            totalSteps={steps.length}
-          />
         )}
 
 

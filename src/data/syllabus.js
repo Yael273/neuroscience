@@ -43,6 +43,7 @@ import geneticsStudyGuide from "./lessons/genetics-study-guide-site-ready.json";
 import geneticsLecture05 from "./lessons/genetics-lecture05.json";
 import geneticsLecture06 from "./lessons/genetics-lecture06.json";
 import geneticsTutorial05 from "./lessons/genetics-tutorial05.json";
+import geneticsTutorial06 from "./lessons/genetics-tutorial06.json";
 import appliedGeneticsLecture04 from "./lessons/applied-genetics-lecture04.json";
 
 // Only subjects with real uploaded material appear here.
@@ -206,7 +207,7 @@ export const subjects = [
       id: "np-motor-introduction",
       name: "מבוא לבקרה מוטורית",
       description: "הרצאה 1: בקרה מוטורית כבסיס להבנת פתולוגיות",
-      lessonIds: ["neuropathology-lecture01"],
+      lessonIds: ["neuropathology-motor-intro-01"],
       lessons: 1,
       duration: 0,
       topics: ["מבוא לבקרה מוטורית ולנוירופתולוגיה"]
@@ -327,6 +328,16 @@ export const subjects = [
       lessons: 1,
       duration: geneticsTutorial05.duration?.estimatedStudyMinutes ?? null,
       topics: geneticsTutorial05.sections.map(section => section.title)
+    },
+    {
+      id: "genetics-tutorial-6",
+      group: "tutorials",
+      name: "תרגול 6 — קביעת זוויג ותאחיזה למין",
+      description: geneticsTutorial06.description,
+      lessonIds: [geneticsTutorial06.id],
+      lessons: 1,
+      duration: geneticsTutorial06.duration?.estimatedStudyMinutes ?? null,
+      topics: geneticsTutorial06.sections.map(section => section.title)
     },
     ]
   },

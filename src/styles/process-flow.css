@@ -530,3 +530,11 @@
 .process-flow .process-flow-next {display:inline-flex;align-items:center;gap:7px;}
 @keyframes pfExplainIn {from {opacity:.3;transform:translateY(5px)}to {opacity:1;transform:translateY(0)}}
 @media(prefers-reduced-motion:reduce){.process-flow .process-flow-explanation{animation:none}.process-flow .process-flow-progress-track > span{transition:none}}
+
+/* Static worked solution (block.static) */
+.process-flow--static { border: 1px solid #dce6e0; border-radius: 16px; background: #fbfdfc; padding: 18px 22px; }
+.process-flow--static .process-flow-title { margin: 0 0 10px; }
+.process-flow-list { margin: 0; padding: 0; list-style: none; counter-reset: pf; display: flex; flex-direction: column; gap: 10px; }
+.process-flow-list li { counter-increment: pf; position: relative; padding-inline-start: 40px; display: flex; flex-direction: column; gap: 2px; font-size: 15px; line-height: 1.7; color: #2a4338; }
+.process-flow-list li::before { content: counter(pf); position: absolute; inset-inline-start: 0; top: 0; width: 28px; height: 28px; display: grid; place-items: center; border-radius: 50%; background: #e3f6ea; color: #0b5f35; font-weight: 800; font-size: 14px; }
+.process-flow-list li strong { color: #163c2b; }

@@ -47,6 +47,7 @@ import geneticsStudyGuide from "../data/lessons/genetics-study-guide-site-ready.
 import geneticsLecture05 from "../data/lessons/genetics-lecture05.json";
 import geneticsLecture06 from "../data/lessons/genetics-lecture06.json";
 import geneticsTutorial05 from "../data/lessons/genetics-tutorial05.json";
+import geneticsTutorial06 from "../data/lessons/genetics-tutorial06.json";
 import appliedGeneticsLecture04 from "../data/lessons/applied-genetics-lecture04.json";
 
 
@@ -98,6 +99,7 @@ const lessonMap = {
   [geneticsLecture05.id]: geneticsLecture05,
   [geneticsLecture06.id]: geneticsLecture06,
   [geneticsTutorial05.id]: geneticsTutorial05,
+  [geneticsTutorial06.id]: geneticsTutorial06,
   [appliedGeneticsLecture04.id]: appliedGeneticsLecture04,
 };
 
@@ -335,7 +337,8 @@ export default function LessonPage({
     );
   }
 
-  const isV2 = lesson.layout === "v2";
+  // Every lesson uses the topic layout unless it opts out with "layout": "classic".
+  const isV2 = lesson.layout !== "classic";
   const isCompleted = studyProgress.data.completedLessonIds.includes(lesson.id);
   const completeButton = (
     <button
@@ -359,9 +362,10 @@ export default function LessonPage({
       <main className="main-content lesson-page lesson-page--v2">
         <header className="v2-head">
           <div className="eyebrow">
-            {subjectName} · {lesson.type === "tutorial" ? "תרגול" : "הרצאה"} {lesson.number}
+            {subjectName} · {lesson.type === "tutorial" ? "תרגול" : "הרצאה"}{lesson.number ? ` ${lesson.number}` : ""}
           </div>
           <h1>{lesson.shortTitle || lesson.title}</h1>
+          {lesson.description && <p>{lesson.description}</p>}
           {lesson.lecturer && <p>{lesson.lecturer}</p>}
         </header>
 

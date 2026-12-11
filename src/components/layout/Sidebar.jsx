@@ -35,8 +35,9 @@ export default function Sidebar({
         setClosedLessonId(null);
     }, [activeLesson?.id]);
 
-    // Lessons in the v2 layout get a focused sidebar: the lesson's topics, not the subject list.
-    if (activeLesson?.layout === "v2") {
+    // Inside a lesson the sidebar lists the lesson's topics instead of the subjects
+    // (a lesson that opts out with "layout": "classic" keeps the old sidebar).
+    if (activeLesson && activeLesson.layout !== "classic") {
         const topics = activeLesson.sections || [];
         const activeIndex = Math.max(0, topics.findIndex(s => s.id === activeTopicId));
         const percent = topics.length ? Math.round(((activeIndex + 1) / topics.length) * 100) : 0;
@@ -49,7 +50,7 @@ export default function Sidebar({
                         חזרה ל{current?.name || "סילבוס"}
                     </button>
                     <div className="sidebar-lesson-meta">
-                        {current?.name} · {activeLesson.type === "tutorial" ? "תרגול" : "הרצאה"} {activeLesson.number}
+                        {current?.name} · {activeLesson.type === "tutorial" ? "תרגול" : "הרצאה"}{activeLesson.number ? ` ${activeLesson.number}` : ""}
                     </div>
                     <p className="sidebar-lesson-title">{activeLesson.shortTitle || activeLesson.title}</p>
                     <div className="sidebar-lesson-progress" aria-label={`נושא ${activeIndex + 1} מתוך ${topics.length}`}>
