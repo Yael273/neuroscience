@@ -131,6 +131,7 @@ export default function App() {
         onTopicNavigate={navigateToTopic}
         onTopicBookmark={toggleBookmark}
         activeTopicId={activeTopicId}
+        onExitLesson={() => { setSelectedLessonId(null); setTopicRequest(null); window.scrollTo(0, 0); }}
       />
 
       {selectedLessonId ? (

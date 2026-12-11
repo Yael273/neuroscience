@@ -1,6 +1,7 @@
 
 import React, { useEffect, useState } from "react";
 import {
+    ArrowRight,
     BookOpen,
     Bookmark,
     BookmarkCheck,
@@ -8,6 +9,7 @@ import {
 } from "lucide-react";
 
 import "../../styles/sidebar-topics.css";
+import "../../styles/lesson-v2.css";
 import { subjects } from "../../data/syllabus";
 
 export default function Sidebar({
@@ -21,6 +23,7 @@ export default function Sidebar({
     onTopicNavigate,
     onTopicBookmark,
     activeTopicId,
+    onExitLesson,
 }) {
     const current = subjects.find(s => s.id === activeId);
 
@@ -31,6 +34,62 @@ export default function Sidebar({
     useEffect(() => {
         setClosedLessonId(null);
     }, [activeLesson?.id]);
+
+    // Lessons in the v2 layout get a focused sidebar: the lesson's topics, not the subject list.
+    if (activeLesson?.layout === "v2") {
+        const topics = activeLesson.sections || [];
+        const activeIndex = Math.max(0, topics.findIndex(s => s.id === activeTopicId));
+        const percent = topics.length ? Math.round(((activeIndex + 1) / topics.length) * 100) : 0;
+
+        return (
+            <aside className="sidebar">
+                <div className="sidebar-lesson">
+                    <button type="button" className="sidebar-lesson-back" onClick={onExitLesson}>
+                        <ArrowRight size={15} aria-hidden="true" />
+                        חזרה ל{current?.name || "סילבוס"}
+                    </button>
+                    <div className="sidebar-lesson-meta">
+                        {current?.name} · {activeLesson.type === "tutorial" ? "תרגול" : "הרצאה"} {activeLesson.number}
+                    </div>
+                    <p className="sidebar-lesson-title">{activeLesson.shortTitle || activeLesson.title}</p>
+                    <div className="sidebar-lesson-progress" aria-label={`נושא ${activeIndex + 1} מתוך ${topics.length}`}>
+                        <span><span style={{ width: `${percent}%` }} /></span>
+                        <span>{activeIndex + 1} מתוך {topics.length}</span>
+                    </div>
+                    <nav className="sidebar-lesson-topics" aria-label="נושאי השיעור">
+                        {topics.map((section, i) => {
+                            const isActive = section.id === activeTopicId;
+                            const bookmarked = savedTopicIds.includes(section.id);
+                            return (
+                                <div key={section.id} className={"sidebar-lesson-topic" + (isActive ? " is-active" : "")}>
+                                    <button
+                                        type="button"
+                                        className="sidebar-lesson-link"
+                                        aria-current={isActive ? "location" : undefined}
+                                        onClick={() => onTopicNavigate(section.id)}
+                                        title={section.title}
+                                    >
+                                        <span>{String(i + 1).padStart(2, "0")}</span>
+                                        <span>{section.shortTitle || section.title}</span>
+                                    </button>
+                                    <button
+                                        type="button"
+                                        className={"sidebar-topic-bookmark" + (bookmarked ? " saved" : "")}
+                                        onClick={() => onTopicBookmark(section.id)}
+                                        aria-label={`${bookmarked ? "הסרת סימנייה" : "שמירה לחזרה"}: ${section.title}`}
+                                        aria-pressed={bookmarked}
+                                        title={bookmarked ? "הסרת סימנייה" : "שמירה לחזרה"}
+                                    >
+                                        {bookmarked ? <BookmarkCheck size={15} /> : <Bookmark size={15} />}
+                                    </button>
+                                </div>
+                            );
+                        })}
+                    </nav>
+                </div>
+            </aside>
+        );
+    }
 
     return (
         <aside className="sidebar">

@@ -6,6 +6,7 @@ import compTutorial from "../data/lessons/compcog-tutorial01.json";
 import ConceptQuiz from "../components/ConceptQuiz";
 import neuroLesson2 from "../data/lessons/neuro-lesson02.json";
 import InteractiveSummary from "../components/InteractiveSummary";
+import LessonSummaryV2 from "../components/LessonSummaryV2";
 import neuropathologyIntro from "../data/lessons/neuropathology-lecture01.json";
 import geneticsLecture from '../data/lessons/genetics-lecture01.json';
 import geneticsTutorial from "../data/lessons/genetics-tutorial01.json";
@@ -165,6 +166,231 @@ export default function LessonPage({
   }
 
 
+  // Concepts, concept practice and quiz tabs, shared by both layouts.
+  function renderPracticeTabs() {
+    return (
+      <>
+          {tab === 'concepts' && (
+            <div className="study-cards">
+              {lesson.concepts.map(c => (
+                <article key={c.term} className="study-card">
+                  <h2 dir="right">{c.term}</h2>
+                  <p>{c.definition}</p>
+                </article>
+              ))}
+            </div>
+          )}
+    
+          {tab === "conceptPractice" && (
+            <ConceptQuiz
+              key={lesson.id}
+              concepts={lesson.concepts}
+            />
+          )}
+    
+          {tab === 'quiz' && (
+            <div className="quiz-section">
+              {lesson.quizAnswerNote && (
+                <p className="quiz-notice">
+                  {lesson.quizAnswerNote}
+                </p>
+              )}
+    
+              {lesson.quiz.map((q, index) => {
+                const chosen = responses[q.id] || [];
+                const correct = !!q.correctAnswers &&
+                  JSON.stringify([...chosen].sort((a, b) => a - b)) ===
+                  JSON.stringify([...q.correctAnswers].sort((a, b) => a - b));
+                const showFeedback = q.type === "multiple"
+                  ? !!submittedMultiple[q.id]
+                  : chosen.length > 0;
+    
+                return (
+                  <article className="study-card quiz-card" key={q.id}>
+                    <div className="eyebrow">
+                      שאלה {index + 1} מתוך {lesson.quiz.length} · {q.type === 'multiple' ? 'בחירה מרובה' : 'בחירה יחידה'}
+                    </div>
+                    <h2>{q.question}</h2>
+                    {q.image && (
+                      <img
+                        className="quiz-figure"
+                        src={q.image}
+                        alt="איור מתוך צילום שאלת הבוחן: MSP ביחס לנפח המוח"
+                      />
+                    )}
+    
+                    <div className="options-list">
+                      {q.options.map((option, i) => {
+                        const isChosen = chosen.includes(i);
+                        const hasAnswer = showFeedback;
+                        const isCorrectAnswer = q.correctAnswers?.includes(i);
+    
+                        let optionClass = "quiz-option";
+    
+                        if (isChosen) {
+                          optionClass += " chosen";
+                        }
+    
+                        if (hasAnswer && q.correctAnswers) {
+                          if (isCorrectAnswer) {
+                            optionClass += " answer-correct";
+                          } else if (isChosen) {
+                            optionClass += " answer-wrong";
+                          }
+                        }
+    
+                        return (
+                          <label key={i} className={optionClass}>
+                            <input
+                              type={q.type === "multiple" ? "checkbox" : "radio"}
+                              name={q.id}
+                              checked={isChosen}
+                              onChange={() => choose(q, i)}
+                              disabled={showFeedback}
+                            />
+    
+                            <span>
+                              {String.fromCharCode(1488 + i)}. {option}
+                            </span>
+                          </label>
+                        );
+                      })}
+                    </div>
+    
+    
+                    {q.type === "multiple" && !submittedMultiple[q.id] && (
+                      <button
+                        type="button"
+                        className="start-button"
+                        style={{ marginTop: "12px" }}
+                        disabled={chosen.length === 0}
+                        onClick={() => {
+                          setSubmittedMultiple(prev => ({
+                            ...prev,
+                            [q.id]: true
+                          }));
+                        }}
+                      >
+                        <CheckCircle2 size={17} />
+                        הגשת תשובה
+                      </button>
+                    )}
+    
+    
+    
+                    {showFeedback && (
+                      <div
+                        className={
+                          "quiz-feedback " +
+                          (correct ? "correct" : "")
+                        }
+                      >
+                        {!q.correctAnswers ? (
+                          <strong>לא קיים מפתח תשובות מאומת לשאלה זו</strong>
+                        ) : correct ? (
+                          <strong>✓ תשובה נכונה!</strong>
+                        ) : (
+                          <>
+                            <strong>✗ תשובה לא נכונה</strong>
+    
+                            <p>
+                              התשובה הנכונה:{" "}
+                              {q.correctAnswers
+                                .map(i => q.options[i])
+                                .join(" / ")}
+                            </p>
+                          </>
+                        )}
+    
+                        <p>{q.explanation}</p>
+                        <small>מקור: {q.source}</small>
+                      </div>
+                    )}
+    
+                  </article>
+                );
+              })}
+    
+    
+              <div className="quiz-actions">
+                <button
+                  className="outline-button"
+                  onClick={() => {
+                    setResponses({});
+                    setSubmittedMultiple({});
+                  }}
+                >
+                  <RotateCcw size={16} />
+                  להתחיל מחדש
+                </button>
+    
+                <strong>
+                  תשובות נכונות: {score} מתוך {graded}
+                </strong>
+              </div>
+    
+            </div>
+          )}
+      </>
+    );
+  }
+
+  const isV2 = lesson.layout === "v2";
+  const isCompleted = studyProgress.data.completedLessonIds.includes(lesson.id);
+  const completeButton = (
+    <button
+      type="button"
+      className={isCompleted ? "start-button completed-button" : "outline-button"}
+      onClick={() => studyProgress.setLessonCompleted(lesson.id, !isCompleted)}
+    >
+      <CheckCircle2 size={17} />
+      {isCompleted ? "השיעור הושלם ✓" : "סימון השיעור כהושלם"}
+    </button>
+  );
+
+  if (isV2) {
+    const tabs = [
+      ['summary', 'סיכום'],
+      ['concepts', `מושגים (${lesson.concepts.length})`],
+      ['conceptPractice', 'תרגול מושגים'],
+      ['quiz', `שאלון (${lesson.quiz.length})`],
+    ];
+    return (
+      <main className="main-content lesson-page lesson-page--v2">
+        <header className="v2-head">
+          <div className="eyebrow">
+            {subjectName} · {lesson.type === "tutorial" ? "תרגול" : "הרצאה"} {lesson.number}
+          </div>
+          <h1>{lesson.shortTitle || lesson.title}</h1>
+          {lesson.lecturer && <p>{lesson.lecturer}</p>}
+        </header>
+
+        <div className="v2-toolbar">
+          <div className="v2-tabs" role="tablist" aria-label="תוכן השיעור">
+            {tabs.map(([id, label]) => (
+              <button key={id} type="button" role="tab" aria-selected={tab === id} onClick={() => setTab(id)}>
+                {label}
+              </button>
+            ))}
+          </div>
+          {completeButton}
+        </div>
+
+        {tab === "summary" && (
+          <LessonSummaryV2
+            sections={lesson.sections}
+            lessonId={lesson.id}
+            topicRequest={topicRequest}
+            savedTopicIds={savedTopicIds}
+            onTopicBookmark={onTopicBookmark}
+            onActiveTopicChange={onActiveTopicChange}
+          />
+        )}
+        {tab !== "summary" && renderPracticeTabs()}
+      </main>
+    );
+  }
+
   return (
     <main className="main-content lesson-page">
       <button className="outline-button" onClick={onBack}>
@@ -182,29 +408,7 @@ export default function LessonPage({
         )}
 
         <section className="lesson-tracking" dir="rtl">
-          <button
-            type="button"
-            className={
-              studyProgress.data.completedLessonIds.includes(lesson.id)
-                ? "start-button completed-button"
-                : "outline-button"
-            }
-            onClick={() => {
-              const isCompleted =
-                studyProgress.data.completedLessonIds.includes(lesson.id);
-
-              studyProgress.setLessonCompleted(
-                lesson.id,
-                !isCompleted
-              );
-            }}
-          >
-            <CheckCircle2 size={17} />
-
-            {studyProgress.data.completedLessonIds.includes(lesson.id)
-              ? "השיעור הושלם ✓"
-              : "סימון השיעור כהושלם"}
-          </button>
+          {completeButton}
         </section>
       </div>
 
@@ -242,167 +446,7 @@ export default function LessonPage({
       )}
 
 
-      {tab === 'concepts' && (
-        <div className="study-cards">
-          {lesson.concepts.map(c => (
-            <article key={c.term} className="study-card">
-              <h2 dir="right">{c.term}</h2>
-              <p>{c.definition}</p>
-            </article>
-          ))}
-        </div>
-      )}
-
-      {tab === "conceptPractice" && (
-        <ConceptQuiz
-          key={lesson.id}
-          concepts={lesson.concepts}
-        />
-      )}
-
-      {tab === 'quiz' && (
-        <div className="quiz-section">
-          {lesson.quizAnswerNote && (
-            <p className="quiz-notice">
-              {lesson.quizAnswerNote}
-            </p>
-          )}
-
-          {lesson.quiz.map((q, index) => {
-            const chosen = responses[q.id] || [];
-            const correct = !!q.correctAnswers &&
-              JSON.stringify([...chosen].sort((a, b) => a - b)) ===
-              JSON.stringify([...q.correctAnswers].sort((a, b) => a - b));
-            const showFeedback = q.type === "multiple"
-              ? !!submittedMultiple[q.id]
-              : chosen.length > 0;
-
-            return (
-              <article className="study-card quiz-card" key={q.id}>
-                <div className="eyebrow">
-                  שאלה {index + 1} מתוך {lesson.quiz.length} · {q.type === 'multiple' ? 'בחירה מרובה' : 'בחירה יחידה'}
-                </div>
-                <h2>{q.question}</h2>
-                {q.image && (
-                  <img
-                    className="quiz-figure"
-                    src={q.image}
-                    alt="איור מתוך צילום שאלת הבוחן: MSP ביחס לנפח המוח"
-                  />
-                )}
-
-                <div className="options-list">
-                  {q.options.map((option, i) => {
-                    const isChosen = chosen.includes(i);
-                    const hasAnswer = showFeedback;
-                    const isCorrectAnswer = q.correctAnswers?.includes(i);
-
-                    let optionClass = "quiz-option";
-
-                    if (isChosen) {
-                      optionClass += " chosen";
-                    }
-
-                    if (hasAnswer && q.correctAnswers) {
-                      if (isCorrectAnswer) {
-                        optionClass += " answer-correct";
-                      } else if (isChosen) {
-                        optionClass += " answer-wrong";
-                      }
-                    }
-
-                    return (
-                      <label key={i} className={optionClass}>
-                        <input
-                          type={q.type === "multiple" ? "checkbox" : "radio"}
-                          name={q.id}
-                          checked={isChosen}
-                          onChange={() => choose(q, i)}
-                          disabled={showFeedback}
-                        />
-
-                        <span>
-                          {String.fromCharCode(1488 + i)}. {option}
-                        </span>
-                      </label>
-                    );
-                  })}
-                </div>
-
-
-                {q.type === "multiple" && !submittedMultiple[q.id] && (
-                  <button
-                    type="button"
-                    className="start-button"
-                    style={{ marginTop: "12px" }}
-                    disabled={chosen.length === 0}
-                    onClick={() => {
-                      setSubmittedMultiple(prev => ({
-                        ...prev,
-                        [q.id]: true
-                      }));
-                    }}
-                  >
-                    <CheckCircle2 size={17} />
-                    הגשת תשובה
-                  </button>
-                )}
-
-
-
-                {showFeedback && (
-                  <div
-                    className={
-                      "quiz-feedback " +
-                      (correct ? "correct" : "")
-                    }
-                  >
-                    {!q.correctAnswers ? (
-                      <strong>לא קיים מפתח תשובות מאומת לשאלה זו</strong>
-                    ) : correct ? (
-                      <strong>✓ תשובה נכונה!</strong>
-                    ) : (
-                      <>
-                        <strong>✗ תשובה לא נכונה</strong>
-
-                        <p>
-                          התשובה הנכונה:{" "}
-                          {q.correctAnswers
-                            .map(i => q.options[i])
-                            .join(" / ")}
-                        </p>
-                      </>
-                    )}
-
-                    <p>{q.explanation}</p>
-                    <small>מקור: {q.source}</small>
-                  </div>
-                )}
-
-              </article>
-            );
-          })}
-
-
-          <div className="quiz-actions">
-            <button
-              className="outline-button"
-              onClick={() => {
-                setResponses({});
-                setSubmittedMultiple({});
-              }}
-            >
-              <RotateCcw size={16} />
-              להתחיל מחדש
-            </button>
-
-            <strong>
-              תשובות נכונות: {score} מתוך {graded}
-            </strong>
-          </div>
-
-        </div>
-      )}
+      {renderPracticeTabs()}
     </main>
   );
 }
