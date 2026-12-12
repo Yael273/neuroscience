@@ -1325,53 +1325,11 @@
       "explanation": "רכיב המגנטיזציה במישור XY."
     },
     {
-      "term": "Parallel",
-      "definition": "מצב מומנט מקביל לשדה, אנרגיה נמוכה.",
-      "name": "Parallel",
-      "title": "Parallel",
-      "explanation": "מצב מומנט מקביל לשדה, אנרגיה נמוכה."
-    },
-    {
-      "term": "Antiparallel",
-      "definition": "מצב מומנט מנוגד לשדה, אנרגיה גבוהה.",
-      "name": "Antiparallel",
-      "title": "Antiparallel",
-      "explanation": "מצב מומנט מנוגד לשדה, אנרגיה גבוהה."
-    },
-    {
-      "term": "Zeeman Effect",
-      "definition": "פיצול רמות אנרגיה בשדה מגנטי.",
-      "name": "Zeeman Effect",
-      "title": "Zeeman Effect",
-      "explanation": "פיצול רמות אנרגיה בשדה מגנטי."
-    },
-    {
       "term": "Precession",
       "definition": "תנועה מחזורית סביב כיוון השדה.",
       "name": "Precession",
       "title": "Precession",
       "explanation": "תנועה מחזורית סביב כיוון השדה."
-    },
-    {
-      "term": "Larmor Frequency",
-      "definition": "תדירות הפרצסיה, f₀=γB₀.",
-      "name": "Larmor Frequency",
-      "title": "Larmor Frequency",
-      "explanation": "תדירות הפרצסיה, f₀=γB₀."
-    },
-    {
-      "term": "RF Pulse",
-      "definition": "פולס גלי רדיו לעירור.",
-      "name": "RF Pulse",
-      "title": "RF Pulse",
-      "explanation": "פולס גלי רדיו לעירור."
-    },
-    {
-      "term": "Flip Angle",
-      "definition": "זווית הטיית וקטור המגנטיזציה בעקבות RF.",
-      "name": "Flip Angle",
-      "title": "Flip Angle",
-      "explanation": "זווית הטיית וקטור המגנטיזציה בעקבות RF."
     },
     {
       "term": "FID",

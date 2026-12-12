@@ -995,14 +995,6 @@
       "definition": "מחליף את יחסי הפאזה כך שספינים יתכנסו מחדש."
     },
     {
-      "term": "Spin Echo",
-      "definition": "רגיש יותר ל־T2 ופחות לאי־אחידויות סטטיות."
-    },
-    {
-      "term": "Gradient Echo",
-      "definition": "רגיש ל־T2* ומשמש ברצפי BOLD רבים."
-    },
-    {
       "term": "BOLD",
       "definition": "Blood Oxygenation Level Dependent — קונטרסט התלוי בחמצון הדם."
     },
@@ -1061,10 +1053,6 @@
     {
       "term": "Logothetis et al. 2001",
       "definition": "מחקר המוצג כראיה לקשר הדוק בין BOLD ל־LFP."
-    },
-    {
-      "term": "Interpretation",
-      "definition": "אות BOLD עשוי לשקף גם קלט סינפטי, עירור, עיכוב וחיבורים חוזרים."
     },
     {
       "term": "Projectile effect",

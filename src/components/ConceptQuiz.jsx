@@ -1,158 +1,66 @@
 import React, { useMemo, useState } from "react";
-import { CheckCircle2, RotateCcw } from "lucide-react";
-import { Rich } from "./labKit";
+import { Seg } from "./labKit";
+import QuestionRunner from "./QuestionRunner";
+import { isolateLtr } from "../utils/bidi";
 
-// Create questions from the lesson's existing concepts.
-function createQuestions(concepts) {
-    return concepts.map((concept, index) => {
-        const otherTerms = concepts
-            .filter((_, i) => i !== index)
-            .map(item => item.term);
-
-        // Shuffle incorrect options.
-        const shuffled = [...otherTerms].sort(() => Math.random() - 0.5);
-
-        // Add the correct term and shuffle all options.
-        const options = [
-            concept.term,
-            ...shuffled.slice(0, 3)
-        ].sort(() => Math.random() - 0.5);
-
-        return {
-            id: index,
-            question: concept.definition,
-            answer: concept.term,
-            options
-        };
-    });
+function shuffle(items) {
+  const a = [...items];
+  for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+  return a;
 }
 
-export default function ConceptQuiz({ concepts = [] }) {
-    const questions = useMemo(
-        () => createQuestions(concepts),
-        [concepts]
-    );
+// "LD" and "Linkage disequilibrium (LD)" are the same concept: never offer one against the other.
+const names = (term) => term.toLowerCase().split(/[()/,]|\s[-–—]\s/).map(s => s.trim()).filter(s => s.length > 1);
+const overlap = (a, b) => names(a).some(x => names(b).some(y => x.includes(y) || y.includes(x)));
 
-    const [answers, setAnswers] = useState({});
+// A definition that contains the term itself would give the answer away.
+function hideTerm(definition, term) {
+  let text = definition;
+  const parts = [term, ...term.split(/[()]/)].map(s => s.trim()).filter(s => s.length > 1).sort((a, b) => b.length - a.length);
+  for (const part of parts) {
+    const safe = part.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    text = text.replace(new RegExp(`(^|[^A-Za-zא-ת])${safe}(?![A-Za-zא-ת])`, "gi"), "$1____");
+  }
+  return text;
+}
 
-    function selectAnswer(questionId, answer) {
-        // Lock each question after the first answer.
-        if (answers[questionId] !== undefined) return;
+function buildRound(concepts, topicId, size) {
+  const pool = topicId ? concepts.filter(c => c.topic?.id === topicId) : concepts;
+  return shuffle(pool).slice(0, size || pool.length).map((c, i) => {
+    const others = shuffle(concepts.filter(x => x !== c && !overlap(x.term, c.term)));
+    // Two options from the same topic keep the question from being too easy.
+    const near = others.filter(x => c.topic && x.topic?.id === c.topic.id).slice(0, 2);
+    const options = shuffle([c, ...near, ...others.filter(x => !near.includes(x)).slice(0, 3 - near.length)]);
+    return {
+      id: `c${i}`, prompt: hideTerm(c.definition, c.term), options: options.map(x => x.term), correct: [options.indexOf(c)],
+      explanation: `**${c.term}**: ${c.definition}`, topic: c.topic
+    };
+  });
+}
 
-        setAnswers(prev => ({
-            ...prev,
-            [questionId]: answer
-        }));
-    }
+export default function ConceptQuiz({ concepts: all = [], topics = [], onTopic }) {
+  // A few entries are phrased as questions; they read well in the list but not as an answer.
+  const concepts = useMemo(() => all.filter(c => !c.term.includes("?")), [all]);
+  const [topicId, setTopicId] = useState("");
+  const [size, setSize] = useState(10);
+  const [round, setRound] = useState(0);
+  const questions = useMemo(() => buildRound(concepts, topicId, size), [concepts, topicId, size, round]);
+  const withTerms = topics.map(t => [t, concepts.filter(c => c.topic?.id === t.id).length]).filter(x => x[1]);
 
-    const score = questions.filter(
-        q => answers[q.id] === q.answer
-    ).length;
-
-    if (concepts.length < 2) {
-        return <p>אין מספיק מושגים ליצירת תרגול.</p>;
-    }
-
-    return (
-        <div className="quiz-section" dir="rtl">
-            <h2>תרגול מושגים</h2>
-            <p>
-                קראי את ההגדרה ובחרי את המושג המתאים.
-            </p>
-
-            {questions.map((q, index) => {
-                const selected = answers[q.id];
-                const answered = selected !== undefined;
-
-                return (
-                    <article
-                        key={q.id}
-                        className="study-card quiz-card"
-                    >
-                        <div className="eyebrow">
-                            שאלה {index + 1} מתוך {questions.length}
-                        </div>
-
-                        <h2><Rich text={q.question} /></h2>
-
-                        <div className="options-list">
-                            {q.options.map((option, i) => {
-                                const isCorrect = option === q.answer;
-                                const isSelected = selected === option;
-
-                                let optionClass = "quiz-option";
-
-                                if (isSelected) {
-                                    optionClass += " chosen";
-                                }
-
-                                if (answered) {
-                                    if (isCorrect) {
-                                        optionClass += " answer-correct";
-                                    } else if (isSelected) {
-                                        optionClass += " answer-wrong";
-                                    }
-                                }
-
-                                return (
-                                    <label
-                                        key={option}
-                                        className={optionClass}
-                                    >
-                                        <input
-                                            type="radio"
-                                            name={`concept-${q.id}`}
-                                            checked={isSelected}
-                                            disabled={answered}
-                                            onChange={() =>
-                                                selectAnswer(q.id, option)
-                                            }
-                                        />
-
-                                        <span dir="auto">
-                                            {String.fromCharCode(1488 + i)}. {option}
-                                        </span>
-                                    </label>
-                                );
-                            })}
-                        </div>
-
-                        {answered && (
-                            <div
-                                className={
-                                    "quiz-feedback " +
-                                    (selected === q.answer ? "correct" : "")
-                                }
-                            >
-                                <strong>
-                                    {selected === q.answer
-                                        ? "✓ תשובה נכונה!"
-                                        : "✗ תשובה לא נכונה"}
-                                </strong>
-
-                                <p>
-                                    המושג הנכון: <strong dir="auto">{q.answer}</strong>
-                                </p>
-                            </div>
-                        )}
-                    </article>
-                );
-            })}
-
-            <div className="quiz-actions">
-                <button
-                    className="outline-button"
-                    onClick={() => setAnswers({})}
-                >
-                    <RotateCcw size={16} />
-                    להתחיל מחדש
-                </button>
-
-                <strong>
-                    {/* <CheckCircle2 size={16} /> */}
-                    תשובות נכונות: {score} מתוך {questions.length}
-                </strong>
-            </div>
-        </div>
-    );
+  return (
+    <section className="pr-wrap" aria-label="תרגול מושגים">
+      <div className="pr-setup">
+        <p>קראי את ההגדרה ובחרי את המושג שמתאים לה.</p>
+        <label className="pr-select">
+          <span>נושא</span>
+          <select value={topicId} onChange={e => setTopicId(e.target.value)}>
+            <option value="">{`כל הנושאים (${concepts.length})`}</option>
+            {withTerms.map(([t, n]) => <option key={t.id} value={t.id}>{isolateLtr(`${t.label} (${n})`)}</option>)}
+          </select>
+        </label>
+        <Seg label="כמה שאלות?" value={size} onChange={setSize} options={[{ value: 10, label: "עד 10" }, { value: 20, label: "עד 20" }, { value: 0, label: "הכול" }]} />
+      </div>
+      <QuestionRunner key={`${topicId}-${size}-${round}`} questions={questions} onTopic={onTopic} onAgain={() => setRound(round + 1)} againLabel="סבב חדש" />
+    </section>
+  );
 }
