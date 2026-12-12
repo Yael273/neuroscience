@@ -3,173 +3,198 @@
   "subjectId": "applied_genetics",
   "type": "lecture",
   "number": 4,
-  "title": "הרצאה 4 — AFLP, SNP, ריצוף ומיפוי גנטי",
-  "description": "AFLP, חישוב שיתוף פסים, SNP, ריצוף Illumina, GWAS, תאחיזה ואוכלוסיות מיפוי F2, BC, NIL, RIL ו־IL.",
+  "title": "הרצאה 4 — AFLP, SNP, GWAS ואוכלוסיות מיפוי",
+  "description": "AFLP, ‏SNP וריצוף, GWAS, מיון כל הסמנים, ואוכלוסיות המיפוי F2, ‏BC, ‏NIL, ‏RIL ו־IL.",
   "language": "he",
   "direction": "rtl",
   "duration": {
-    "estimatedStudyMinutes": 115
+    "estimatedStudyMinutes": 110
   },
-  "slides": 46,
+  "slides": {
+    "file": "Slide 4, 2026–2027 (46 שקופיות)",
+    "pages": 46
+  },
   "sections": [
     {
       "id": "applied-genetics-lecture04-01",
-      "title": "AFLP — סמן DNA רב־אתרי",
+      "title": "מה עושים כשאין שום מידע על הגנום?",
+      "shortTitle": "AFLP: הרעיון",
       "slidePages": [
         1,
         2,
-        3
+        12
       ],
-      "summary": "AFLP (Amplified Fragment Length Polymorphism) היא שיטה ליצירת טביעת אצבע גנטית מתוך דגם של מקטעי DNA מוגברים. דפוס הנוכחות וההיעדר של פסים מאפשר השוואה בין פרטים, זנים ואוכלוסיות.",
-      "details": [
+      "bottomLine": "**AFLP** משלב את שני העולמות: **חותכים** עם אנזימי הגבלה (כמו RFLP) ואז **מגבירים** ב־PCR (כמו RAPD). מתקבל סמן **רב־אתרי**, אמין, בלי צורך בידע קודם.",
+      "figures": [
         {
-          "term": "AFLP",
-          "explanation": "סמן רב־אתרי המבוסס על חיתוך DNA באנזימי הגבלה, קישור מתאמים והגברה סלקטיבית."
-        },
-        {
-          "term": "סמן רב־אתרי",
-          "explanation": "בדיקה שבה מתקבלים פסים ממספר אתרים גנומיים באותו ניסוי."
+          "src": "/images/applied-l4/aflp-gel.jpg",
+          "slide": 2,
+          "alt": "ג׳ל AFLP של 16 פרטים",
+          "caption": "**ג׳ל AFLP.** 16 פרטים. פס שיש אצל כולם הוא מונומורפי. פס שיש רק אצל חלק הוא פולימורפי, וממנו לומדים."
         }
       ],
-      "visualBlocks": [
-        {
-          "type": "image",
-          "title": "הצגת השיטה והדגם הגנטי",
-          "src": "images/applied-genetics-lecture04/slide-01.png",
-          "alt": "איור מתוך שקופית 1 במצגת הרצאה 4"
-        },
-        {
-          "type": "image",
-          "title": "דוגמאות לדפוסי AFLP",
-          "src": "images/applied-genetics-lecture04/slide-02.png",
-          "alt": "איור מתוך שקופית 2 במצגת הרצאה 4"
-        }
-      ],
+      "table": {
+        "title": "AFLP מול קרוביו",
+        "columns": [
+          "",
+          "RFLP",
+          "RAPD",
+          "AFLP"
+        ],
+        "rows": [
+          [
+            "חיתוך באנזים",
+            "כן",
+            "לא",
+            "**כן, שניים**"
+          ],
+          [
+            "PCR",
+            "לא",
+            "כן",
+            "**כן**"
+          ],
+          [
+            "אתרים",
+            "אחד",
+            "הרבה",
+            "**הרבה**"
+          ],
+          [
+            "חזרתיות",
+            {
+              "text": "גבוהה",
+              "tone": "good"
+            },
+            {
+              "text": "נמוכה",
+              "tone": "warn"
+            },
+            {
+              "text": "גבוהה",
+              "tone": "good"
+            }
+          ],
+          [
+            "מקור השונות",
+            "אתר חיתוך",
+            "התאמה לפריימר",
+            "**אתר חיתוך**"
+          ]
+        ]
+      },
       "check": {
-        "question": "מה מתאר דגם AFLP?",
+        "question": "למה תוצאות AFLP חוזרות על עצמן טוב יותר מ־RAPD?",
         "options": [
-          "רצף של גן יחיד בלבד",
-          "דפוס פסים ממספר מקטעי DNA",
-          "ביטוי חלבון בתא"
+          "כי אין בו PCR",
+          "הפריימרים ארוכים ונצמדים למתאמים ברצף ידוע",
+          "כי בודקים רק אתר אחד"
         ],
         "correctAnswer": 1,
-        "explanation": "AFLP (Amplified Fragment Length Polymorphism) היא שיטה ליצירת טביעת אצבע גנטית מתוך דגם של מקטעי DNA מוגברים. דפוס הנוכחות וההיעדר של פסים מאפשר השוואה בין פרטים, זנים ואוכלוסיות."
-      }
+        "explanation": "ב־RAPD הפריימר קצר ונצמד בקירוב. ב־AFLP הרצף שהוא נצמד אליו הודבק על ידינו."
+      },
+      "terms": [
+        {
+          "term": "AFLP",
+          "definition": "Amplified Fragment Length Polymorphism: חיתוך, חיבור מתאמים והגברה סלקטיבית."
+        }
+      ]
     },
     {
       "id": "applied-genetics-lecture04-02",
-      "title": "שלושת השלבים של AFLP",
+      "title": "איך מגיעים ממיליון מקטעים למאה פסים?",
+      "shortTitle": "שלושת השלבים",
       "slidePages": [
         3,
         4,
         5,
         6
       ],
-      "summary": "תחילה חותכים DNA בשני אנזימי הגבלה ומחברים מתאמים; אחר כך מגבירים ב־PCR מקטעים בעלי הקצוות המתאימים; ולבסוף מבצעים PCR סלקטיבי שמצמצם את מספר המקטעים ומאפשר להבחין בדפוס הפסים.",
-      "details": [
+      "bottomLine": "**חיתוך והדבקת מתאמים** ← **PCR מקדים** (+1 בסיס בכל צד) ← **PCR סלקטיבי** (+3 בסיסים). כל בסיס נוסף משאיר בערך **רבע** מהמקטעים.",
+      "visual": {
+        "type": "lab",
+        "widget": "aflp",
+        "title": "כמה בסיסים סלקטיביים צריך?",
+        "lead": "הוסיפי בסיסים עד שאפשר לקרוא את הג׳ל."
+      },
+      "figures": [
         {
-          "term": "Restriction–Ligation",
-          "explanation": "חיתוך באנדונוקלאזות וקישור מתאמי DNA לקצוות המקטעים."
+          "src": "/images/applied-l4/fragments.jpg",
+          "slide": 3,
+          "alt": "סוגי המקטעים אחרי החיתוך",
+          "caption": "**אחרי החיתוך.** MseI חותך הרבה יותר, ולכן רוב המקטעים הם MseI–MseI. העיגול הכחול הוא הסימון בצד EcoRI: רק מקטעים עם צד כזה ייראו."
         },
         {
-          "term": "Pre-selective PCR",
-          "explanation": "הגברה ראשונית של מקטעים שנושאים מתאמים."
+          "src": "/images/applied-l4/step1.jpg",
+          "slide": 4,
+          "alt": "שלב 1: חיתוך והדבקה",
+          "caption": "**שלב 1.** מדביקים לכל קצה **מתאם** (adapter) ברצף ידוע."
         },
         {
-          "term": "Selective PCR",
-          "explanation": "הגברה של תת־קבוצה בעזרת בסיסים סלקטיביים נוספים בפריימרים."
+          "src": "/images/applied-l4/step2.jpg",
+          "slide": 5,
+          "alt": "שלב 2: PCR מקדים",
+          "caption": "**שלב 2.** הפריימר = מתאם + אתר + **בסיס אחד** (ירוק). מוגבר רק מי שהבסיס הבא שלו מתאים."
         },
         {
-          "term": "EcoRI",
-          "explanation": "אנזים הגבלה המכיר אתר באורך 6 בסיסים; בשקופית מוצג ערך תוחלת של 1/4096."
-        },
-        {
-          "term": "MseI",
-          "explanation": "אנזים הגבלה המכיר אתר באורך 4 בסיסים; בשקופית מוצג ערך תוחלת של 1/256."
+          "src": "/images/applied-l4/step3.jpg",
+          "slide": 6,
+          "alt": "שלב 3: PCR סלקטיבי",
+          "caption": "**שלב 3.** עוד **שני בסיסים** (אדום). פריימר ה־EcoRI מסומן בצבע FAM, ולכן רואים את התוצר."
         }
       ],
-      "visualBlocks": [
-        {
-          "type": "process",
-          "title": "כיצד AFLP יוצר דפוס פסים?",
-          "interactiveDemo": "applied-genetics-lecture04",
-          "demoKind": "aflp",
-          "steps": [
-            {
-              "title": "חיתוך ה־DNA",
-              "description": "EcoRI ו־MseI יוצרים מקטעים עם קצוות אופייניים.",
-              "demo": {
-                "phase": 0,
-                "caption": "EcoRI ו־MseI יוצרים מקטעים עם קצוות אופייניים."
-              }
-            },
-            {
-              "title": "קישור מתאמים",
-              "description": "אל קצוות המקטעים מחברים רצפי מתאם ידועים.",
-              "demo": {
-                "phase": 1,
-                "caption": "אל קצוות המקטעים מחברים רצפי מתאם ידועים."
-              }
-            },
-            {
-              "title": "PCR קדם־סלקטיבי",
-              "description": "פריימרים למתאמים מגבירים מקטעים מתאימים.",
-              "demo": {
-                "phase": 2,
-                "caption": "פריימרים למתאמים מגבירים מקטעים מתאימים."
-              }
-            },
-            {
-              "title": "PCR סלקטיבי",
-              "description": "בסיסים נוספים בפריימרים מצמצמים את קבוצת המקטעים.",
-              "demo": {
-                "phase": 3,
-                "caption": "בסיסים נוספים בפריימרים מצמצמים את קבוצת המקטעים."
-              }
-            },
-            {
-              "title": "הפרדה וזיהוי",
-              "description": "מפרידים מקטעים לפי אורך ומתקבל דפוס פסים שניתן להשוות.",
-              "demo": {
-                "phase": 4,
-                "caption": "מפרידים מקטעים לפי אורך ומתקבל דפוס פסים שניתן להשוות."
-              }
-            }
+      "table": {
+        "title": "שני האנזימים",
+        "columns": [
+          "אנזים",
+          "סוג",
+          "חותך כל"
+        ],
+        "rows": [
+          [
+            "EcoRI",
+            "6-cutter, נדיר",
+            "4096 bp"
+          ],
+          [
+            "MseI",
+            "4-cutter, תכוף",
+            "256 bp"
           ]
-        },
+        ],
+        "caption": "בכותרת של שקופית 3 כתוב MspI, אבל בציור ובשאר השקופיות האנזים הוא MseI."
+      },
+      "flow": [
         {
-          "type": "image",
-          "title": "Restriction–Ligation במצגת",
-          "src": "images/applied-genetics-lecture04/slide-04.png",
-          "alt": "איור מתוך שקופית 4 במצגת הרצאה 4"
-        },
-        {
-          "type": "image",
-          "title": "Pre-selective PCR",
-          "src": "images/applied-genetics-lecture04/slide-05.png",
-          "alt": "איור מתוך שקופית 5 במצגת הרצאה 4"
-        },
-        {
-          "type": "image",
-          "title": "Selective PCR",
-          "src": "images/applied-genetics-lecture04/slide-06.png",
-          "alt": "איור מתוך שקופית 6 במצגת הרצאה 4"
+          "kind": "para",
+          "text": "חישוב: מ־+1/+1 מוגבר 1/4² = 1/16 מהמקטעים. מ־+3/+3 מוגבר 1/4⁶ = 1/4096."
         }
       ],
       "check": {
-        "question": "מה תפקיד ה־PCR הסלקטיבי ב־AFLP?",
+        "question": "עוברים מ־+1/+1 ל־+2/+2. מה יקרה למספר הפסים?",
         "options": [
-          "להקטין את קבוצת המקטעים המוגברים",
-          "להסיר את המתאמים",
-          "לבטל את הצורך באנזימי הגבלה"
+          "יקטן פי 4",
+          "יגדל פי 2",
+          "יקטן פי 16"
         ],
-        "correctAnswer": 0,
-        "explanation": "תחילה חותכים DNA בשני אנזימי הגבלה ומחברים מתאמים; אחר כך מגבירים ב־PCR מקטעים בעלי הקצוות המתאימים; ולבסוף מבצעים PCR סלקטיבי שמצמצם את מספר המקטעים ומאפשר להבחין בדפוס הפסים."
-      }
+        "correctAnswer": 2,
+        "explanation": "הוספנו שני בסיסים, וכל אחד משאיר רבע: ¼ × ¼ = 1/16."
+      },
+      "terms": [
+        {
+          "term": "מתאם (adapter)",
+          "definition": "קטע DNA ברצף ידוע שמודבק לקצה המקטע, ואליו נצמד הפריימר."
+        },
+        {
+          "term": "בסיסים סלקטיביים",
+          "definition": "בסיסים בקצה 3׳ של הפריימר, שמגבילים אילו מקטעים יוגברו."
+        }
+      ]
     },
     {
       "id": "applied-genetics-lecture04-03",
-      "title": "קריאת פסים ויישומי AFLP",
+      "title": "מה אפשר ללמוד מדגם AFLP?",
+      "shortTitle": "קריאה ויישומים",
       "slidePages": [
         7,
         8,
@@ -177,866 +202,970 @@
         10,
         12
       ],
-      "summary": "לאחר הפרדת המקטעים ניתן להשוות דפוסים של פרטים וזנים. המצגת מציגה שימוש בזיהוי טוהר זנים (למשל בזני מכלוא) והשוואת שונות גנטית בדגים. ניתן לבודד פס אופייני ולפתח ממנו סמן SCAR.",
-      "details": [
+      "bottomLine": "שלושה שימושים: **טוהר זנים**, **השוואת שונות** בין אוכלוסיות, ו**גילוי סמן** לתכונה, שאותו אפשר להפוך ל־**SCAR**.",
+      "figures": [
         {
-          "term": "טביעת אצבע גנטית",
-          "explanation": "דפוס פסים אופייני של מקטעי DNA."
+          "src": "/images/applied-l4/purity.jpg",
+          "slide": 9,
+          "alt": "בדיקת טוהר זנים",
+          "caption": "**טוהר זנים.** שמונה צמחים מכל זן. אם כל העמודות זהות, הזן אחיד. החץ מראה מקום שבו פס שיש רק בחלק מצמחי HA44 חסר ב־HA11."
         },
         {
-          "term": "SCAR",
-          "explanation": "סמן ספציפי המבוסס על רצף של מקטע אופייני, שאפשר לפתח מפס שנמצא ב־AFLP."
+          "src": "/images/applied-l4/koi.jpg",
+          "slide": 10,
+          "alt": "AFLP בקרפיונים ובקוי",
+          "caption": "**תשעה זנים של דגים.** חמישה פרטים מכל זן. בגראס קרפ כל החמישה נראים זהים. בקוי הצבעוני כל אחד שונה."
+        },
+        {
+          "src": "/images/applied-l4/koi-diversity.jpg",
+          "slide": 10,
+          "alt": "Gene diversity לפי זן",
+          "caption": "**אותם דגים במספרים.** גראס קרפ כ־0.05. קוי Showa ו־Sanke כ־0.32."
+        },
+        {
+          "src": "/images/applied-l4/prawn-gel.jpg",
+          "slide": 12,
+          "alt": "סמן לנקבות בחסילון",
+          "caption": "**סמן לנקבות.** (a) AFLP מצא פס שיש רק במין אחד. (b) PCR ספציפי: הפס F.S. מופיע בכל הנקבות ובאף זכר. ‏P.C. היא ביקורת חיובית."
+        },
+        {
+          "src": "/images/applied-l4/peaks.jpg",
+          "slide": 8,
+          "alt": "AFLP במכשיר אוטומטי",
+          "caption": "**קריאה אוטומטית.** במקום פסים רואים פיקים. המיקום הוא אורך המקטע."
         }
       ],
-      "visualBlocks": [
+      "flow": [
         {
-          "type": "image",
-          "title": "פלט DNA analyzer",
-          "src": "images/applied-genetics-lecture04/slide-08.png",
-          "alt": "איור מתוך שקופית 8 במצגת הרצאה 4"
-        },
-        {
-          "type": "image",
-          "title": "השוואת דפוסים לזיהוי טוהר זנים",
-          "src": "images/applied-genetics-lecture04/slide-09.png",
-          "alt": "איור מתוך שקופית 9 במצגת הרצאה 4"
-        },
-        {
-          "type": "image",
-          "title": "שונות גנטית בדגים",
-          "src": "images/applied-genetics-lecture04/slide-10.png",
-          "alt": "איור מתוך שקופית 10 במצגת הרצאה 4"
-        },
-        {
-          "type": "image",
-          "title": "מעבר מ־AFLP ל־SCAR",
-          "src": "images/applied-genetics-lecture04/slide-12.png",
-          "alt": "איור מתוך שקופית 12 במצגת הרצאה 4"
+          "kind": "note",
+          "title": "למה צריך ביקורת חיובית (P.C.)?",
+          "text": "אצל הזכרים **אין** את הפס. איך יודעים שה־PCR לא פשוט נכשל? בגלל פס נוסף שמופיע **אצל כולם**."
         }
       ],
       "check": {
-        "question": "איזה יישום של AFLP מופיע במצגת?",
+        "question": "בזן מכלוא, 8 צמחים נבדקו ואחד מהם עם דגם פסים אחר. מה המשמעות?",
         "options": [
-          "כימות ATP",
-          "זיהוי טוהר זנים",
-          "הדמיית מוח"
+          "הזרעים לא טהורים",
+          "הזן פולימורפי וזה רצוי",
+          "ה־AFLP נכשל"
         ],
-        "correctAnswer": 1,
-        "explanation": "לאחר הפרדת המקטעים ניתן להשוות דפוסים של פרטים וזנים. המצגת מציגה שימוש בזיהוי טוהר זנים (למשל בזני מכלוא) והשוואת שונות גנטית בדגים. ניתן לבודד פס אופייני ולפתח ממנו סמן SCAR."
-      }
+        "correctAnswer": 0,
+        "explanation": "בזן מסחרי מצפים לדגם אחיד. צמח חריג מעיד על ערבוב או האבקה זרה."
+      },
+      "terms": [
+        {
+          "term": "מונומורפי",
+          "definition": "פס שמופיע אצל כל הפרטים."
+        },
+        {
+          "term": "ביקורת חיובית",
+          "definition": "תוצר שחייב להופיע אם הניסוי עבד."
+        }
+      ]
     },
     {
       "id": "applied-genetics-lecture04-04",
-      "title": "חישוב דמיון על פי דפוסי הפסים",
+      "title": "איך מחשבים דמיון בין שני פרטים לפי AFLP?",
+      "shortTitle": "Band sharing",
       "slidePages": [
         11
       ],
-      "summary": "בסמנים רב־אתריים ניתן לחשב את שיעור הפסים המשותפים בין שני דגמים: BS = 2Nab/(Na+Nb). במצגת מוצג גם מדד המבוסס על הפסים השונים: P = Nd/(Na+Nb).",
-      "details": [
+      "bottomLine": "**כמו ב־DFP**, כי שניהם רב־אתריים: **BS** לפי הפסים המשותפים, או **P** לפי הפסים השונים.",
+      "visual": {
+        "type": "lab",
+        "widget": "bands",
+        "title": "חשבי דמיון",
+        "lead": "נסי את שלוש הדוגמאות, ואז שני פסים בעצמך."
+      },
+      "flow": [
         {
-          "term": "Band sharing (BS)",
-          "explanation": "מדד של פסים משותפים: 2Nab/(Na+Nb)."
-        },
-        {
-          "term": "Nab",
-          "explanation": "מספר הפסים המשותפים לשני הדגמים."
-        },
-        {
-          "term": "Na, Nb",
-          "explanation": "מספר הפסים הכולל בכל אחד מהדגמים."
-        },
-        {
-          "term": "Nd",
-          "explanation": "מספר הפסים השונים בין הדגמים."
+          "kind": "note",
+          "title": "הנוסחאות",
+          "text": "**BS = 2·Nab / (Na + Nb)** ו־**P = Nd / (Na + Nb)**. Nab: משותפים. Nd: שונים. Na ו־Nb: סך הפסים בכל פרט."
         }
       ],
-      "visualBlocks": [
-        {
-          "type": "table",
-          "title": "נוסחאות מהמצגת",
-          "headers": [
-            "מדד",
-            "נוסחה",
-            "משמעות"
-          ],
-          "rows": [
-            [
-              "Band sharing",
-              "BS = 2Nab / (Na + Nb)",
-              "שיתוף פסים"
-            ],
-            [
-              "P",
-              "P = Nd / (Na + Nb)",
-              "שיעור פסים שונים"
-            ]
-          ]
-        },
-        {
-          "type": "image",
-          "title": "הנוסחאות המקוריות",
-          "src": "images/applied-genetics-lecture04/slide-11.png",
-          "alt": "איור מתוך שקופית 11 במצגת הרצאה 4"
-        }
-      ],
+      "pitfall": "ב־SSR או RFLP מודדים שונות ב־**H** (יש אללים ותדירויות). בסמן רב־אתרי לא יודעים מי אלל של מי, ולכן משתמשים ב־**BS או P**.",
       "check": {
-        "question": "בדגמים עם Na=8, Nb=10 ו־Nab=6, מהו BS?",
+        "question": "Na = 20, Nb = 20, ויש 8 פסים שונים (Nd). מה P?",
         "options": [
-          "1/3",
-          "2/3",
-          "3/4"
+          "0.4",
+          "0.2",
+          "0.8"
         ],
         "correctAnswer": 1,
-        "explanation": "BS = 2×6/(8+10) = 12/18 = 2/3."
+        "explanation": "8 / 40 = 0.2. ולכן BS = 0.8, כלומר 16 פסים משותפים."
       }
     },
     {
       "id": "applied-genetics-lecture04-05",
-      "title": "SNP — שונות של נוקלאוטיד יחיד",
+      "title": "מה הסמן הקטן ביותר שיש?",
+      "shortTitle": "SNP",
       "slidePages": [
         13,
         14
       ],
-      "summary": "SNP הוא שינוי של נוקלאוטיד אחד בין רצפי DNA. באמצעות ריצוף והשוואה בין פרטים אפשר לזהות את העמדות שבהן יש הבדלים, ולהשתמש בהן כסמנים גנטיים.",
-      "details": [
+      "bottomLine": "**SNP** הוא הבדל ב**בסיס אחד**. זה הסוג הנפוץ ביותר של שונות בגנום, ולכן יש מיליוני סמנים כאלה. מוצאים אותם ב**ריצוף**.",
+      "figures": [
+        {
+          "src": "/images/applied-l4/snp.jpg",
+          "slide": 13,
+          "alt": "SNP אחד בין שני רצפים",
+          "caption": "**GGC הפך ל־GAC.** כל שאר הרצף זהה. שימי לב: גם הבסיס בגדיל השני התחלף, מ־C ל־T."
+        },
+        {
+          "src": "/images/applied-l4/snp-trace.jpg",
+          "slide": 14,
+          "alt": "ריצוף לזיהוי SNP",
+          "caption": "**ריצוף.** כל צבע הוא בסיס. אצל הטרוזיגוט ל־SNP יופיעו **שני פיקים** באותה עמדה."
+        }
+      ],
+      "table": {
+        "title": "SNP מול SSR",
+        "columns": [
+          "",
+          "SNP",
+          "SSR"
+        ],
+        "rows": [
+          [
+            "אללים בלוקוס",
+            "לרוב 2",
+            {
+              "text": "הרבה",
+              "tone": "good"
+            }
+          ],
+          [
+            "Hmax",
+            "0.5",
+            {
+              "text": "גבוה",
+              "tone": "good"
+            }
+          ],
+          [
+            "כמה יש בגנום",
+            {
+              "text": "מיליונים",
+              "tone": "good"
+            },
+            "מאות אלפים"
+          ],
+          [
+            "שניהם",
+            "חד־אתרי, קו־דומיננטי",
+            "חד־אתרי, קו־דומיננטי"
+          ]
+        ]
+      },
+      "check": {
+        "question": "SNP אחד פחות אינפורמטיבי מ־SSR אחד. למה בכל זאת עברו להשתמש ב־SNP?",
+        "options": [
+          "יש מהם כל כך הרבה, והריצוף זול",
+          "כי ל־SNP יש יותר אללים",
+          "כי SSR לא עובר בתורשה"
+        ],
+        "correctAnswer": 0,
+        "explanation": "כמות מפצה על כך שלכל אחד יש רק שני אללים."
+      },
+      "terms": [
         {
           "term": "SNP",
-          "explanation": "Single Nucleotide Polymorphism — שונות בעמדת נוקלאוטיד יחידה."
-        },
-        {
-          "term": "Sequencing",
-          "explanation": "קביעת סדר הנוקלאוטידים ב־DNA לצורך איתור הבדלים בין רצפים."
+          "definition": "הבדל בנוקלאוטיד יחיד בין פרטים."
         }
-      ],
-      "visualBlocks": [
-        {
-          "type": "image",
-          "title": "המחשה של SNP ברצף DNA",
-          "src": "images/applied-genetics-lecture04/slide-13.png",
-          "alt": "איור מתוך שקופית 13 במצגת הרצאה 4"
-        },
-        {
-          "type": "image",
-          "title": "איתור SNP באמצעות ריצוף",
-          "src": "images/applied-genetics-lecture04/slide-14.png",
-          "alt": "איור מתוך שקופית 14 במצגת הרצאה 4"
-        }
-      ],
-      "check": {
-        "question": "מה משתנה ב־SNP?",
-        "options": [
-          "מיקום של כרומוזום שלם",
-          "נוקלאוטיד אחד ברצף",
-          "מספר הכרומוזומים בתא"
-        ],
-        "correctAnswer": 1,
-        "explanation": "SNP הוא שינוי של נוקלאוטיד אחד בין רצפי DNA. באמצעות ריצוף והשוואה בין פרטים אפשר לזהות את העמדות שבהן יש הבדלים, ולהשתמש בהן כסמנים גנטיים."
-      }
+      ]
     },
     {
       "id": "applied-genetics-lecture04-06",
-      "title": "ריצוף מהדור הבא — הכנת ספרייה ו־Flow cell",
+      "title": "איך מכינים גנום שלם לריצוף בבת אחת?",
+      "shortTitle": "ספרייה ו־bridge PCR",
       "slidePages": [
         15,
         16,
-        17
+        17,
+        18
       ],
-      "summary": "במהלך ריצוף Illumina, DNA מפורק למקטעים ומחברים אליהם מתאמים. מקטעים נקשרים למשטח ה־flow cell, ונוצרים צברים של עותקים בעקבות הגברה על גבי המשטח.",
-      "details": [
+      "bottomLine": "שוברים את ה־DNA, מדביקים **מתאמים** לשני הקצוות, ומניחים על **flow cell**. כל מקטע משוכפל במקום ל**אשכול** (cluster) של עותקים זהים, כדי שהאור שלו ייראה.",
+      "figures": [
         {
-          "term": "NGS",
-          "explanation": "Next-generation sequencing — ריצוף בתפוקה גבוהה."
+          "src": "/images/applied-l4/library.jpg",
+          "slide": 16,
+          "alt": "הכנת הספרייה",
+          "caption": "**שלב 1.** DNA נשבר באקראי, ומתאם סגול וּורוד מודבק לכל קצה."
         },
         {
-          "term": "Flow cell",
-          "explanation": "משטח שאליו נקשרים מקטעי DNA לקראת הגברה וקריאה."
+          "src": "/images/applied-l4/flow-cell.jpg",
+          "slide": 16,
+          "alt": "Flow cell",
+          "caption": "**Flow cell.** לוח זכוכית עם תעלות דקות. בכל תעלה נוצרים מיליוני אשכולות."
         },
         {
-          "term": "Bridge amplification",
-          "explanation": "הגברה על משטח ה־flow cell היוצרת צברים של עותקים מאותו מקטע."
+          "src": "/images/applied-l4/bridge.jpg",
+          "slide": 17,
+          "alt": "Bridge amplification",
+          "caption": "**שלב 2: גשר.** המקטע מתכופף ונצמד לפריימר שכן, משתכפל, מופרד, וחוזר חלילה."
         }
       ],
-      "visualBlocks": [
+      "flow": [
         {
-          "type": "process",
-          "title": "איך נוצרים צברי DNA ל־Illumina?",
-          "interactiveDemo": "applied-genetics-lecture04",
-          "demoKind": "illumina",
-          "steps": [
-            {
-              "title": "הכנת DNA",
-              "description": "מפרקים DNA למקטעים ומחברים מתאמים.",
-              "demo": {
-                "phase": 0,
-                "caption": "מפרקים DNA למקטעים ומחברים מתאמים."
+          "kind": "visual",
+          "block": {
+            "type": "process",
+            "static": true,
+            "title": "הסדר",
+            "steps": [
+              {
+                "title": "שבירה",
+                "description": "אקראית של ה־DNA."
+              },
+              {
+                "title": "הדבקת מתאמים",
+                "description": "לשני הקצוות."
+              },
+              {
+                "title": "קישור",
+                "description": "של גדילים בודדים ללוח."
+              },
+              {
+                "title": "Bridge amplification",
+                "description": "כל מקטע הופך לאשכול."
+              },
+              {
+                "title": "ריצוף",
+                "description": "של כל האשכולות במקביל."
               }
-            },
-            {
-              "title": "קישור למשטח",
-              "description": "מקטעים חד־גדיליים נקשרים לאוליגונוקלאוטידים ב־flow cell.",
-              "demo": {
-                "phase": 1,
-                "caption": "מקטעים חד־גדיליים נקשרים לאוליגונוקלאוטידים ב־flow cell."
-              }
-            },
-            {
-              "title": "יצירת גשר",
-              "description": "הגדיל מתקפל ונקשר לאתר סמוך על המשטח.",
-              "demo": {
-                "phase": 2,
-                "caption": "הגדיל מתקפל ונקשר לאתר סמוך על המשטח."
-              }
-            },
-            {
-              "title": "הגברה",
-              "description": "מחזורי הגברה יוצרים צבר עותקים של אותו המקטע.",
-              "demo": {
-                "phase": 3,
-                "caption": "מחזורי הגברה יוצרים צבר עותקים של אותו המקטע."
-              }
-            }
-          ]
+            ]
+          }
         },
         {
-          "type": "image",
-          "title": "הכנת המקטעים",
-          "src": "images/applied-genetics-lecture04/slide-16.png",
-          "alt": "איור מתוך שקופית 16 במצגת הרצאה 4"
-        },
-        {
-          "type": "image",
-          "title": "Bridge amplification",
-          "src": "images/applied-genetics-lecture04/slide-17.png",
-          "alt": "איור מתוך שקופית 17 במצגת הרצאה 4"
+          "kind": "note",
+          "title": "המהפכה",
+          "text": "בפרויקט הגנום האנושי עבדו אולמות שלמים של מכשירים. ב־Next-generation sequencing מכשיר אחד קורא יותר מ־**3 Gb תוך ימים**: בערך אורך של גנום אנושי."
         }
       ],
       "check": {
-        "question": "מה נוצר בעקבות bridge amplification?",
+        "question": "למה חייבים אשכול, ולא מספיקה מולקולה אחת?",
         "options": [
-          "אשכול של עותקים מאותו מקטע",
-          "כרומוזום חדש",
-          "פס AFLP בודד"
+          "כדי לקבל רצפים שונים",
+          "כדי שהמקטע יהיה ארוך יותר",
+          "האור של מולקולה אחת חלש מדי לצילום"
         ],
-        "correctAnswer": 0,
-        "explanation": "במהלך ריצוף Illumina, DNA מפורק למקטעים ומחברים אליהם מתאמים. מקטעים נקשרים למשטח ה־flow cell, ונוצרים צברים של עותקים בעקבות הגברה על גבי המשטח."
-      }
+        "correctAnswer": 2,
+        "explanation": "כל העותקים באשכול מוארים יחד באותו צבע, ולכן המצלמה רואה נקודה ברורה."
+      },
+      "terms": [
+        {
+          "term": "Flow cell",
+          "definition": "לוח זכוכית שעליו מתבצע הריצוף."
+        },
+        {
+          "term": "Cluster",
+          "definition": "אשכול של עותקים זהים של מקטע אחד."
+        },
+        {
+          "term": "Bridge amplification",
+          "definition": "שכפול מקטע על גבי הלוח, דרך גשר לפריימר שכן."
+        }
+      ]
     },
     {
       "id": "applied-genetics-lecture04-07",
-      "title": "Sequencing by synthesis — זיהוי בסיסים",
+      "title": "איך המכשיר קורא את הבסיסים?",
+      "shortTitle": "Sequencing by synthesis",
       "slidePages": [
         18,
         19,
         20,
         21
       ],
-      "summary": "לאחר יצירת צברים, מוסיפים נוקלאוטידים המסומנים פלואורסצנטית. בכל מחזור נקלט אות המזהה את הבסיס שנוסף; חזרה על התהליך מאפשרת לקרוא את הרצף ולהשוות אותו לרצף ייחוס.",
-      "details": [
+      "bottomLine": "בכל מחזור נכנס **בסיס אחד בלבד**, מסומן בצבע וחוסם את ההמשך. **מצלמים**, מסירים את הצבע והחסימה, וחוזרים. סדרת הצבעים היא הרצף.",
+      "visual": {
+        "type": "lab",
+        "widget": "sbs",
+        "title": "רצפי חמישה בסיסים",
+        "lead": "לחצי על מחזור נוסף, ועקבי אחרי כל אשכול."
+      },
+      "figures": [
         {
-          "term": "Sequencing by synthesis",
-          "explanation": "קריאת רצף בעזרת הוספת נוקלאוטידים במחזורי סינתזה."
+          "src": "/images/applied-l4/cycles.jpg",
+          "slide": 19,
+          "alt": "חמישה מחזורי ריצוף",
+          "caption": "**תמונה לכל מחזור.** עקבי אחרי נקודה אחת לאורך התמונות: ‏G, C, T, G, A."
         },
         {
-          "term": "Reference sequence",
-          "explanation": "רצף ייחוס להשוואה ולזיהוי הבדלים בריצוף."
+          "src": "/images/applied-l4/images.jpg",
+          "slide": 20,
+          "alt": "צילום אמיתי של flow cell",
+          "caption": "**כך זה נראה באמת.** כל נקודה צבעונית היא אשכול, ויש מיליונים."
+        },
+        {
+          "src": "/images/applied-l4/align.jpg",
+          "slide": 21,
+          "alt": "יישור לרצף ייחוס",
+          "caption": "**השוואה לרצף הייחוס.** בעמודה הימנית: SNP ידוע (T במקום G). בשמאלית: שינוי שלא היה מוכר, חלק מהקריאות G וחלק A."
         }
       ],
-      "visualBlocks": [
+      "flow": [
         {
-          "type": "process",
-          "title": "איך מתקבל רצף DNA?",
-          "interactiveDemo": "applied-genetics-lecture04",
-          "demoKind": "sequencing",
-          "steps": [
-            {
-              "title": "הכנת צברים",
-              "description": "ב־flow cell קיימים צברים של מקטעים מועתקים.",
-              "demo": {
-                "phase": 0,
-                "caption": "ב־flow cell קיימים צברים של מקטעים מועתקים."
-              }
-            },
-            {
-              "title": "הוספת בסיס",
-              "description": "בסיס מסומן מתווסף לגדיל החדש.",
-              "demo": {
-                "phase": 1,
-                "caption": "בסיס מסומן מתווסף לגדיל החדש."
-              }
-            },
-            {
-              "title": "צילום",
-              "description": "המערכת קולטת את הצבע ומזהה את הבסיס.",
-              "demo": {
-                "phase": 2,
-                "caption": "המערכת קולטת את הצבע ומזהה את הבסיס."
-              }
-            },
-            {
-              "title": "מחזור נוסף",
-              "description": "הסימון מוסר והמחזור חוזר לבסיס הבא.",
-              "demo": {
-                "phase": 3,
-                "caption": "הסימון מוסר והמחזור חוזר לבסיס הבא."
-              }
-            },
-            {
-              "title": "השוואת רצפים",
-              "description": "קוראים את הרצף ומשווים לרצף ייחוס כדי לזהות שונות.",
-              "demo": {
-                "phase": 4,
-                "caption": "קוראים את הרצף ומשווים לרצף ייחוס כדי לזהות שונות."
-              }
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "title": "מחזורי ריצוף",
-          "src": "images/applied-genetics-lecture04/slide-18.png",
-          "alt": "איור מתוך שקופית 18 במצגת הרצאה 4"
-        },
-        {
-          "type": "image",
-          "title": "הצטברות קריאת בסיסים",
-          "src": "images/applied-genetics-lecture04/slide-19.png",
-          "alt": "איור מתוך שקופית 19 במצגת הרצאה 4"
-        },
-        {
-          "type": "image",
-          "title": "השוואה לרצף הייחוס",
-          "src": "images/applied-genetics-lecture04/slide-21.png",
-          "alt": "איור מתוך שקופית 21 במצגת הרצאה 4"
+          "kind": "note",
+          "title": "איך מבחינים בין SNP לטעות ריצוף?",
+          "text": "**חוזרים על הקריאה.** אם רק קריאה אחת מתוך 30 שונה, זו כנראה טעות. אם **כחצי** מהקריאות שונות, הפרט הטרוזיגוט. אם כולן שונות, הוא הומוזיגוט לאלל אחר."
         }
       ],
       "check": {
-        "question": "כיצד מזהים בסיס חדש בריצוף Illumina המתואר במצגת?",
+        "question": "מה יקרה אם החסימה בקצה ה־3׳ לא תעבוד?",
         "options": [
-          "מדידת אורך פס בג׳ל",
-          "צילום אות פלואורסצנטי בכל מחזור",
-          "שקילת חלבונים"
+          "הריצוף יהיה מהיר ומדויק יותר",
+          "ייכנסו כמה בסיסים במחזור אחד, והצבעים יתערבבו",
+          "לא ייכנס אף בסיס"
         ],
         "correctAnswer": 1,
-        "explanation": "לאחר יצירת צברים, מוסיפים נוקלאוטידים המסומנים פלואורסצנטית. בכל מחזור נקלט אות המזהה את הבסיס שנוסף; חזרה על התהליך מאפשרת לקרוא את הרצף ולהשוות אותו לרצף ייחוס."
-      }
+        "explanation": "החסימה היא מה שמבטיח בסיס אחד לכל תמונה."
+      },
+      "terms": [
+        {
+          "term": "Reversible terminator",
+          "definition": "נוקלאוטיד מסומן שעוצר את השכפול, ואפשר לבטל את העצירה."
+        },
+        {
+          "term": "רצף ייחוס (reference)",
+          "definition": "רצף מוכר של המין, שאליו משווים את הקריאות."
+        }
+      ]
     },
     {
       "id": "applied-genetics-lecture04-08",
-      "title": "GBS ו־GWAS — שימוש בנתוני SNP",
+      "title": "איך מוצאים SNP שקשור למחלה?",
+      "shortTitle": "GBS ו־GWAS",
       "slidePages": [
         22,
         23,
-        24,
-        25
+        24
       ],
-      "summary": "Genotyping by sequencing (GBS) מאפשר לזהות שונות גנטית בין פרטים באמצעות ריצוף. GWAS משווה שכיחויות של וריאנטים בקבוצות בעלי תכונה או מחלה לעומת ביקורות, כדי לזהות קשרים סטטיסטיים בין סמן לתכונה.",
-      "details": [
+      "bottomLine": "**GWAS**: משווים **חולים** מול **ביקורת** במאות אלפי SNPs. SNP ששכיח יותר אצל החולים נותן p קטן, ובולט כ**שיא** ב־Manhattan plot.",
+      "visual": {
+        "type": "lab",
+        "widget": "gwas",
+        "title": "ערכי GWAS",
+        "lead": "שני את גודל המדגם ואת ההבדל בין הקבוצות. מתי השיא עובר את הסף?"
+      },
+      "figures": [
         {
-          "term": "GBS",
-          "explanation": "Genotyping by sequencing — אפיון גנוטיפים באמצעות ריצוף."
+          "src": "/images/applied-l4/gbs.jpg",
+          "slide": 22,
+          "alt": "SNP בין ארבעה אנשים",
+          "caption": "**GBS.** מרצפים כמה אנשים ומשווים. בשתי עמדות יש הבדל, וכל השאר זהה."
         },
+        {
+          "src": "/images/applied-l4/snp-disease.jpg",
+          "slide": 23,
+          "alt": "מ־SNP למחלה",
+          "caption": "**ההיגיון.** באוכלוסייה הרגילה 5 מתוך 20 נושאים את SNP‏ G (ירוק). אצל החולים 9 מתוך 20. זה יותר מהצפוי."
+        },
+        {
+          "src": "/images/applied-l4/gwas.jpg",
+          "slide": 24,
+          "alt": "GWAS מהדגימה לגרף",
+          "caption": "**Manhattan plot.** כל נקודה היא SNP. ציר x: המקום בגנום. ציר y: ‏‎−log10(p), ולכן גבוה = מובהק."
+        }
+      ],
+      "pitfall": "SNP מוביל ב־GWAS הוא **סמן**, ולא בהכרח הגורם. הוא מצביע על אזור, ובתוכו צריך לחפש.",
+      "check": {
+        "question": "למה ב־GWAS לא משתמשים בסף p < .05?",
+        "options": [
+          "בודקים מאות אלפי SNPs, ואלפים יעברו במקרה",
+          "כי המדגמים קטנים",
+          "כי p לא קיים ב־GWAS"
+        ],
+        "correctAnswer": 0,
+        "explanation": "5% מ־500,000 הם 25,000 תוצאות שווא. לכן הסף המקובל הוא 5×10⁻⁸."
+      },
+      "terms": [
         {
           "term": "GWAS",
-          "explanation": "Genome-wide association study — בדיקת קשר סטטיסטי של וריאנטים גנטיים לתכונה ברחבי הגנום."
+          "definition": "Genome-Wide Association Study: חיפוש קשר בין סמנים בכל הגנום לבין תכונה."
         },
         {
-          "term": "Cases / Controls",
-          "explanation": "קבוצת פרטים בעלי תכונה לעומת קבוצת ביקורת."
+          "term": "Manhattan plot",
+          "definition": "גרף של ‎−log10(p) לכל SNP לפי מיקומו."
+        },
+        {
+          "term": "Cases / controls",
+          "definition": "קבוצת חולים וקבוצת ביקורת בריאה."
         }
-      ],
-      "visualBlocks": [
-        {
-          "type": "process",
-          "title": "כיצד GWAS מזהה סמן קשור לתכונה?",
-          "interactiveDemo": "applied-genetics-lecture04",
-          "demoKind": "gwas",
-          "steps": [
-            {
-              "title": "קבוצות השוואה",
-              "description": "בוחרים פרטים בעלי תכונה וביקורות.",
-              "demo": {
-                "phase": 0,
-                "caption": "בוחרים פרטים בעלי תכונה וביקורות."
-              }
-            },
-            {
-              "title": "גנוטיפים",
-              "description": "מודדים SNPs אצל כל הפרטים.",
-              "demo": {
-                "phase": 1,
-                "caption": "מודדים SNPs אצל כל הפרטים."
-              }
-            },
-            {
-              "title": "השוואת שכיחויות",
-              "description": "בודקים האם אלל שכיח יותר באחת הקבוצות.",
-              "demo": {
-                "phase": 2,
-                "caption": "בודקים האם אלל שכיח יותר באחת הקבוצות."
-              }
-            },
-            {
-              "title": "תוצאת קשר",
-              "description": "מזהים סמן בעל קשר סטטיסטי; אין בכך הוכחה לסיבתיות.",
-              "demo": {
-                "phase": 3,
-                "caption": "מזהים סמן בעל קשר סטטיסטי; אין בכך הוכחה לסיבתיות."
-              }
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "title": "GBS — השוואת פרטים",
-          "src": "images/applied-genetics-lecture04/slide-22.png",
-          "alt": "איור מתוך שקופית 22 במצגת הרצאה 4"
-        },
-        {
-          "type": "image",
-          "title": "SNP ותכונות גנטיות",
-          "src": "images/applied-genetics-lecture04/slide-23.png",
-          "alt": "איור מתוך שקופית 23 במצגת הרצאה 4"
-        },
-        {
-          "type": "image",
-          "title": "תרשים GWAS במצגת",
-          "src": "images/applied-genetics-lecture04/slide-24.png",
-          "alt": "איור מתוך שקופית 24 במצגת הרצאה 4"
-        }
-      ],
-      "check": {
-        "question": "מה מראה תוצאה מובהקת ב־GWAS?",
-        "options": [
-          "בהכרח שה־SNP גורם לתכונה",
-          "קשר סטטיסטי בין סמן לתכונה",
-          "שהגן נמצא במיטוכונדריה"
-        ],
-        "correctAnswer": 1,
-        "explanation": "Genotyping by sequencing (GBS) מאפשר לזהות שונות גנטית בין פרטים באמצעות ריצוף. GWAS משווה שכיחויות של וריאנטים בקבוצות בעלי תכונה או מחלה לעומת ביקורות, כדי לזהות קשרים סטטיסטיים בין סמן לתכונה."
-      }
+      ]
     },
     {
-      "id": "applied-genetics-lecture04-09",
-      "title": "דוגמאות GWAS וסיווג סמני DNA",
+      "id": "applied-genetics-lecture04-08b",
+      "title": "כמה גנים התגלו ב\"בהלה לזהב\" הגנומית?",
+      "shortTitle": "קטלוג GWAS",
       "slidePages": [
+        25,
         26,
         27,
         28,
         29,
         30,
-        31,
-        32,
-        33
+        31
       ],
-      "summary": "המצגת מציגה דוגמאות היסטוריות של זיהוי אזורים גנומיים הקשורים לתכונות ומחלות, ומסכמת שימושים בסמנים: DFP לזיהוי ומרחקים גנטיים, AFLP בגנומים ללא מידע מוקדם, ו־SSR ו־SNP לתאחיזה לתכונות.",
-      "details": [
-        {
-          "term": "RFLP",
-          "explanation": "סמן המבוסס על שונות באתרי חיתוך."
-        },
-        {
-          "term": "DFP",
-          "explanation": "DNA fingerprinting — טביעת אצבע גנטית."
-        },
-        {
-          "term": "SSR",
-          "explanation": "Simple sequence repeat — שונות במספר חזרות קצרות."
-        },
-        {
-          "term": "RAPD",
-          "explanation": "סמן PCR רב־אתרי המבוסס על הגברה באמצעות פריימרים אקראיים."
-        }
-      ],
-      "visualBlocks": [
-        {
-          "type": "image",
-          "title": "טבלת סיווג הסמנים מהמצגת",
-          "src": "images/applied-genetics-lecture04/slide-32.png",
-          "alt": "איור מתוך שקופית 32 במצגת הרצאה 4"
-        },
-        {
-          "type": "table",
-          "title": "התאמת סוג סמן לשימוש",
-          "headers": [
-            "סמן",
-            "שימוש המוצג במצגת"
+      "bottomLine": "בתוך פחות משנתיים (2007–2008) פורסמו **עשרות** קשרים בין לוקוסים למחלות. אין צורך לשנן את הטבלאות. חשוב להבין **שני דפוסים** שחוזרים בהן.",
+      "table": {
+        "title": "דוגמאות מהטבלאות",
+        "columns": [
+          "מחלה או תכונה",
+          "גן או לוקוס",
+          "מתי"
+        ],
+        "rows": [
+          [
+            "השמנה",
+            "FTO, MC4R, PCSK1",
+            "2007–2008"
           ],
-          "rows": [
-            [
-              "DFP",
-              "טוהר זנים, זיהוי, מרחקים גנטיים"
-            ],
-            [
-              "AFLP",
-              "גנומים ללא מידע גנטי קודם"
-            ],
-            [
-              "SSR / SNP",
-              "תאחיזה לתכונות חשובות"
-            ]
+          [
+            "סוכרת סוג 2",
+            "CDKAL1, WFS1, KCNQ1",
+            "2007–2008"
+          ],
+          [
+            "התקף לב",
+            "9p21",
+            "2007"
+          ],
+          [
+            "מחלת קרוהן",
+            "IRGM, JAK2, CDKAL1",
+            "2007–2008"
+          ],
+          [
+            "סרטן ערמונית",
+            "8q24, TCF2, HNF1B",
+            "2007–2008"
+          ],
+          [
+            "סכיזופרניה",
+            "ERBB4, 1q21, 15q13",
+            "2008"
           ]
+        ]
+      },
+      "flow": [
+        {
+          "kind": "note",
+          "title": "דפוס 1: מחלה אחת, הרבה לוקוסים",
+          "text": "סוכרת, קרוהן וסרטן ערמונית מופיעים שוב ושוב עם גנים שונים. כל אחד תורם מעט. זו **תכונה מורכבת**."
+        },
+        {
+          "kind": "note",
+          "title": "דפוס 2: לוקוס אחד, כמה מחלות",
+          "text": "האזור **8q24** מופיע בסרטן ערמונית, במעי הגס ובשלפוחית. **CDKAL1** מופיע גם בסוכרת וגם בקרוהן."
+        },
+        {
+          "kind": "para",
+          "text": "לפעמים רשום **גן** (FTO) ולפעמים רק **אזור** (9p21). אזור אומר שהסמן נמצא, אבל עוד לא היה ידוע איזה גן אחראי."
         }
       ],
       "check": {
-        "question": "איזה זוג סמנים מוצג במצגת לשימוש בתאחיזה לתכונות?",
+        "question": "בטבלה רשום 16p12 ליד הפרעה דו־קוטבית. מה המשמעות?",
         "options": [
-          "SSR ו־SNP",
-          "ATP ו־RNA",
-          "EcoRI ו־DNA ligase"
+          "גן בשם 16p12 גורם למחלה",
+          "16% מהחולים נושאים את הגן",
+          "אזור בזרוע הקצרה של כרומוזום 16 קשור למחלה"
         ],
-        "correctAnswer": 0,
-        "explanation": "המצגת מציגה דוגמאות היסטוריות של זיהוי אזורים גנומיים הקשורים לתכונות ומחלות, ומסכמת שימושים בסמנים: DFP לזיהוי ומרחקים גנטיים, AFLP בגנומים ללא מידע מוקדם, ו־SSR ו־SNP לתאחיזה לתכונות."
+        "correctAnswer": 2,
+        "explanation": "16 = כרומוזום, p = הזרוע הקצרה, 12 = הפס. זה מיקום, לא שם של גן."
+      },
+      "terms": [
+        {
+          "term": "סימון מיקום (9p21)",
+          "definition": "כרומוזום, זרוע (p קצרה, q ארוכה) ומספר הפס."
+        }
+      ]
+    },
+    {
+      "id": "applied-genetics-lecture04-09",
+      "title": "איך זוכרים את כל הסמנים?",
+      "shortTitle": "מיון כולל של הסמנים",
+      "slidePages": [
+        32,
+        33
+      ],
+      "bottomLine": "שלוש שאלות ממקמות כל סמן: **PCR או Southern?** **אתר אחד או הרבה?** **מה מקור השונות?**",
+      "table": {
+        "title": "מיון כולל של סמני DNA (שקופית 32)",
+        "columns": [
+          "שיטה",
+          "אתרים",
+          "אתר החיתוך",
+          "הומולוגיה לתחל",
+          "מספר החזרות"
+        ],
+        "rows": [
+          [
+            "**Southern blot**",
+            "חד־אתרי",
+            {
+              "text": "RFLP",
+              "tone": "good"
+            },
+            "",
+            ""
+          ],
+          [
+            "**Southern blot**",
+            "רב־אתרי",
+            "",
+            "",
+            {
+              "text": "DFP",
+              "tone": "good"
+            }
+          ],
+          [
+            "**PCR**",
+            "חד־אתרי",
+            "",
+            {
+              "text": "SCAR",
+              "tone": "good"
+            },
+            {
+              "text": "SSR",
+              "tone": "good"
+            }
+          ],
+          [
+            "**PCR**",
+            "רב־אתרי",
+            {
+              "text": "AFLP",
+              "tone": "good"
+            },
+            {
+              "text": "RAPD",
+              "tone": "good"
+            },
+            ""
+          ]
+        ],
+        "caption": "SNP לא מופיע בטבלה: הוא חד־אתרי, ומזהים אותו בריצוף."
+      },
+      "visual": {
+        "type": "lab",
+        "widget": "quiz",
+        "title": "איזה סמן זה?",
+        "lead": "מיון מהיר לפי שלוש השאלות.",
+        "items": [
+          {
+            "q": "PCR, אתר אחד, ההבדל הוא במספר החזרות.",
+            "choices": [
+              "SSR",
+              "DFP",
+              "SCAR"
+            ],
+            "answer": 0,
+            "why": "חזרות + אתר אחד + PCR."
+          },
+          {
+            "q": "Southern, הרבה אתרים, הגלאי הוא החזרה עצמה.",
+            "choices": [
+              "RFLP",
+              "DFP",
+              "AFLP"
+            ],
+            "answer": 1,
+            "why": "טביעת אצבע גנטית."
+          },
+          {
+            "q": "שני אנזימי חיתוך, מתאמים ו־PCR סלקטיבי.",
+            "choices": [
+              "RAPD",
+              "RFLP",
+              "AFLP"
+            ],
+            "answer": 2,
+            "why": "רב־אתרי, ומקור השונות הוא אתר החיתוך."
+          },
+          {
+            "q": "פריימר אחד אקראי וקצר.",
+            "choices": [
+              "RAPD",
+              "SCAR",
+              "SSR"
+            ],
+            "answer": 0,
+            "why": "רב־אתרי, דומיננטי, חזרתיות נמוכה."
+          },
+          {
+            "q": "גלאי ייחודי, ולרוב שני אללים בלוקוס.",
+            "choices": [
+              "DFP",
+              "RFLP",
+              "SNP"
+            ],
+            "answer": 1,
+            "why": "האתר נחתך או לא נחתך."
+          },
+          {
+            "q": "פס RAPD שרוצף וקיבל פריימרים ספציפיים.",
+            "choices": [
+              "SSR",
+              "AFLP",
+              "SCAR"
+            ],
+            "answer": 2,
+            "why": "חד־אתרי, יש פס או אין פס."
+          }
+        ]
+      },
+      "flow": [
+        {
+          "kind": "table",
+          "table": {
+            "title": "איזה סמן בוחרים? (שקופית 33)",
+            "columns": [
+              "המטרה",
+              "הסמן",
+              "למה"
+            ],
+            "rows": [
+              [
+                "טוהר זנים, זיהוי, מרחק גנטי",
+                "**DFP**",
+                "הרבה אתרים בבת אחת, דגם ייחודי"
+              ],
+              [
+                "גנום חדש, אין שום מידע",
+                "**AFLP**",
+                "לא צריך רצף מראש"
+              ],
+              [
+                "תאחיזה לתכונה חשובה",
+                "**SNP, SSR**",
+                "חד־אתריים, קו־דומיננטיים, מיקום ידוע"
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "para",
+          "text": "אפשר להשתמש בסמן חד־אתרי (כמו SNP) גם לזיהוי, **אם משתמשים בהרבה סמנים** יחד."
+        }
+      ],
+      "examTip": "ציירי את הטבלה מהזיכרון כמה פעמים. היא עוזרת בכל שאלה שמבקשת להשוות בין סמנים.",
+      "check": {
+        "question": "איזה זוג סמנים חולק אותו מקור שונות?",
+        "options": [
+          "RFLP ו־SSR",
+          "RFLP ו־AFLP",
+          "RAPD ו־DFP"
+        ],
+        "correctAnswer": 1,
+        "explanation": "שניהם תלויים באתר חיתוך. ההבדל הוא בשיטה ובמספר האתרים."
       }
     },
     {
       "id": "applied-genetics-lecture04-10",
-      "title": "סמן ותכונה — מה אפשר ללמוד מאסוציאציה?",
+      "title": "מצאנו הבדל מובהק. האם הסמן אחוז לגן?",
+      "shortTitle": "אסוציאציה מול תאחיזה",
       "slidePages": [
         34
       ],
-      "summary": "הבדל מובהק בשכיחות של אלל בין קבוצות אינו מוכיח לבדו שהסמן בתאחיזה לגן האחראי לתכונה. המצגת מדגישה שבאין Linkage disequilibrium, יש לעבוד עם משפחה מתפצלת כדי לאמוד תאחיזה ולעקוב אחר רקומבינציה.",
-      "details": [
+      "bottomLine": "**לא בהכרח.** הבדל בשכיחות בין קבוצות הוא קשר סטטיסטי. כדי להוכיח **תאחיזה** עובדים עם **משפחה מתפצלת**, ועוקבים אחרי הרקומבינציה.",
+      "flow": [
         {
-          "term": "Linkage",
-          "explanation": "תאחיזה: נטייה של סמנים ואתרים קרובים להיות מורשים יחד."
+          "kind": "note",
+          "title": "השאלה מהשקופית",
+          "text": "10 צמחי קיקיון עם הרבה שמן ו־10 עם מעט. נבדקו **55** סמני SSR, ובאלל S007 נמצא הבדל מובהק (P = 0.05). האם הסמן אחוז לגן של תכולת השמן?"
         },
         {
-          "term": "Linkage disequilibrium",
-          "explanation": "קשר לא אקראי בין אללים באתרים שונים באוכלוסייה."
-        },
-        {
-          "term": "רקומבינציה",
-          "explanation": "יצירת צירופי אללים חדשים, המאפשרת לאמוד מרחק ותאחיזה."
+          "kind": "visual",
+          "block": {
+            "type": "process",
+            "static": true,
+            "title": "למה זה לא מספיק?",
+            "steps": [
+              {
+                "title": "מדגם קטן",
+                "description": "רק 10 בכל קבוצה."
+              },
+              {
+                "title": "הרבה מבחנים",
+                "description": "עם 55 סמנים ב־P = 0.05 מצפים לכ־3 הבדלים במקרה (55 × 0.05 = 2.75)."
+              },
+              {
+                "title": "מבנה אוכלוסייה",
+                "description": "אולי שתי הקבוצות באו מזנים שונים, ונבדלות בהרבה אתרים."
+              },
+              {
+                "title": "הפתרון",
+                "description": "מכליאים, ובודקים אם הסמן והתכונה עוברים יחד לצאצאים."
+              }
+            ]
+          }
         }
       ],
-      "visualBlocks": [
-        {
-          "type": "process",
-          "title": "מבחן תאחיזה בסמן גנטי",
-          "interactiveDemo": "applied-genetics-lecture04",
-          "demoKind": "mapping",
-          "steps": [
-            {
-              "title": "השוואת קבוצות",
-              "description": "מזהים הבדל בתדירות סמן בין שתי קבוצות.",
-              "demo": {
-                "phase": 0,
-                "caption": "מזהים הבדל בתדירות סמן בין שתי קבוצות."
-              }
-            },
-            {
-              "title": "זיהוי מגבלה",
-              "description": "הבדל בשכיחויות לבדו לא מוכיח תאחיזה לגן התכונה.",
-              "demo": {
-                "phase": 1,
-                "caption": "הבדל בשכיחויות לבדו לא מוכיח תאחיזה לגן התכונה."
-              }
-            },
-            {
-              "title": "משפחה מתפצלת",
-              "description": "מגדלים צאצאים שבהם סמנים ותכונות מתפצלים.",
-              "demo": {
-                "phase": 2,
-                "caption": "מגדלים צאצאים שבהם סמנים ותכונות מתפצלים."
-              }
-            },
-            {
-              "title": "מעקב אחר רקומביננטים",
-              "description": "בודקים אילו צאצאים מפרידים בין הסמן לתכונה.",
-              "demo": {
-                "phase": 3,
-                "caption": "בודקים אילו צאצאים מפרידים בין הסמן לתכונה."
-              }
-            }
-          ]
-        }
-      ],
+      "examTip": "המשפט האדום בשקופית: **בהיעדר LD, חייבים לעבוד במבנה משפחתי** כדי לאמוד תאחיזה. אותה שאלה מופיעה בתרגול 1 עם חתולים.",
       "check": {
-        "question": "האם הבדל מובהק בשכיחות סמן מוכיח לבדו תאחיזה לגן התכונה?",
+        "question": "מה משפחה נותנת, שמדגם מהאוכלוסייה לא נותן?",
         "options": [
-          "כן, תמיד",
-          "לא; נדרשת בדיקה מתאימה של תאחיזה",
-          "רק כאשר הסמן הוא AFLP"
+          "יש בה יותר פרטים",
+          "אין בה מוטציות",
+          "אפשר לספור רקומביננטים ולמדוד מרחק"
         ],
-        "correctAnswer": 1,
-        "explanation": "הבדל מובהק בשכיחות של אלל בין קבוצות אינו מוכיח לבדו שהסמן בתאחיזה לגן האחראי לתכונה. המצגת מדגישה שבאין Linkage disequilibrium, יש לעבוד עם משפחה מתפצלת כדי לאמוד תאחיזה ולעקוב אחר רקומבינציה."
-      }
+        "correctAnswer": 2,
+        "explanation": "ידוע מה היה אצל ההורים, ולכן רואים איפה התרחש שחלוף."
+      },
+      "terms": [
+        {
+          "term": "אסוציאציה",
+          "definition": "קשר סטטיסטי בין סמן לתכונה באוכלוסייה."
+        },
+        {
+          "term": "משפחה מתפצלת",
+          "definition": "צאצאים של הכלאה, שבהם הסמן והתכונה מתפצלים."
+        }
+      ]
     },
     {
       "id": "applied-genetics-lecture04-11",
-      "title": "אוכלוסיית F2 למיפוי",
+      "title": "איזו אוכלוסייה הכי קלה למיפוי?",
+      "shortTitle": "F2 ו־Backcross",
       "slidePages": [
-        35
+        35,
+        36
       ],
-      "summary": "מקבלים דור F1 הטרוזיגוטי משני הורים טהורים ושונים, ואז מכליאים את F1 בעצמו לקבלת F2. בדור F2 מתקבלים צירופים גנטיים מגוונים ורקומביננטים רבים, ולכן הוא מתאים למיפוי.",
-      "details": [
+      "bottomLine": "**F2**: הכלאה עצמית של F1. הכי הרבה רקומבינציה, כי **שני** העותקים עברו מיוזה ב־F1. **Backcross (BC)**: ‏F1 מוכלא עם אחד ההורים, ורק עותק אחד עבר רקומבינציה.",
+      "visual": {
+        "type": "lab",
+        "widget": "mappop",
+        "title": "הסתכלי לתוך הכרומוזומים",
+        "lead": "השווי בין F2 ל־BC1. איפה רואים החלפות צבע?",
+        "start": "f2",
+        "types": [
+          "f2",
+          "bc"
+        ]
+      },
+      "figures": [
         {
-          "term": "F2",
-          "explanation": "דור צאצאי הכלאה בין פרטים מדור F1."
+          "src": "/images/applied-l4/f2.jpg",
+          "slide": 35,
+          "alt": "יצירת F2",
+          "caption": "**F2.** ההורים טהורים ושונים (AAbb × aaBB). כל ה־F1 זהים (AaBb). ב־F2 יש 16 משבצות, וכל פרט שונה מאחיו."
         },
         {
-          "term": "Segregating population",
-          "explanation": "אוכלוסייה שבה האללים מתפצלים בין הצאצאים ויוצרים שונות."
-        }
-      ],
-      "visualBlocks": [
-        {
-          "type": "process",
-          "title": "יצירת אוכלוסיית F2",
-          "interactiveDemo": "applied-genetics-lecture04",
-          "demoKind": "f2",
-          "steps": [
-            {
-              "title": "הורים טהורים",
-              "description": "P1: AAbb × P2: aaBB.",
-              "demo": {
-                "phase": 0,
-                "caption": "P1: AAbb × P2: aaBB."
-              }
-            },
-            {
-              "title": "דור F1",
-              "description": "כל צאצאי F1 הם AaBb.",
-              "demo": {
-                "phase": 1,
-                "caption": "כל צאצאי F1 הם AaBb."
-              }
-            },
-            {
-              "title": "הכלאה עצמית",
-              "description": "AaBb × AaBb מייצר גמטות מסוג AB, Ab, aB, ab.",
-              "demo": {
-                "phase": 2,
-                "caption": "AaBb × AaBb מייצר גמטות מסוג AB, Ab, aB, ab."
-              }
-            },
-            {
-              "title": "דור F2",
-              "description": "מתקבלים גנוטיפים מגוונים שאפשר להשוות לצורך מיפוי.",
-              "demo": {
-                "phase": 3,
-                "caption": "מתקבלים גנוטיפים מגוונים שאפשר להשוות לצורך מיפוי."
-              }
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "title": "תרשים אוכלוסיית F2",
-          "src": "images/applied-genetics-lecture04/slide-35.png",
-          "alt": "איור מתוך שקופית 35 במצגת הרצאה 4"
+          "src": "/images/applied-l4/bc.jpg",
+          "slide": 36,
+          "alt": "יצירת Backcross",
+          "caption": "**Backcross.** ה־F1 חוזר אל **הקו המקבל** P1. מתקבלים רק ארבעה גנוטיפים: AABb, AAbb, AaBb, Aabb."
         }
       ],
       "check": {
-        "question": "מהו הגנוטיפ של F1 ב־AAbb × aaBB?",
+        "question": "איזה גנוטיפ **לא** יכול להופיע ב־BC1 של F1 (AaBb) עם AAbb?",
         "options": [
-          "AABB",
-          "AaBb",
-          "aabb"
+          "aaBb",
+          "AABb",
+          "Aabb"
         ],
-        "correctAnswer": 1,
-        "explanation": "מקבלים דור F1 הטרוזיגוטי משני הורים טהורים ושונים, ואז מכליאים את F1 בעצמו לקבלת F2. בדור F2 מתקבלים צירופים גנטיים מגוונים ורקומביננטים רבים, ולכן הוא מתאים למיפוי."
-      }
+        "correctAnswer": 0,
+        "explanation": "כל צאצא מקבל Ab מ־P1, ולכן תמיד יש לו לפחות A אחד."
+      },
+      "terms": [
+        {
+          "term": "F2",
+          "definition": "דור שני: תוצאה של הכלאה עצמית של F1."
+        },
+        {
+          "term": "Backcross (BC)",
+          "definition": "הכלאה חוזרת של F1 עם אחד ההורים."
+        },
+        {
+          "term": "קו מקבל / קו תורם",
+          "definition": "המקבל: הזן שרוצים לשפר. התורם: הזן שממנו מביאים את הגן."
+        }
+      ]
     },
     {
       "id": "applied-genetics-lecture04-12",
-      "title": "Backcross וקווים כמעט איזוגניים (NIL)",
+      "title": "איך מעבירים גן אחד לזן טוב, בלי לקלקל אותו?",
+      "shortTitle": "NIL",
       "slidePages": [
-        36,
         37,
         38
       ],
-      "summary": "Backcross הוא הכלאה חוזרת של הצאצא עם אחד ההורים. לצורך יצירת Nearly Isogenic Lines (NIL) מבצעים מספר מחזורים של הכלאות חוזרות לקו מקבל, כך שרוב הגנום דומה לקו המקבל ונשאר אזור קטן שמקורו בתורם. המצגת מציינת 6–8 הכלאות חוזרות.",
-      "details": [
+      "bottomLine": "**Nearly Isogenic Lines**: מכליאים שוב ושוב עם הקו המקבל, ובכל דור בוחרים את מי שנושא את הגן הרצוי. אחרי **6–8** הכלאות חוזרות נשאר מהתורם כמעט רק **הקטע סביב הגן**.",
+      "visual": {
+        "type": "lab",
+        "widget": "mappop",
+        "title": "הכליאי שוב ושוב",
+        "lead": "הזיזי את מספר ההכלאות החוזרות. מה קורה לכתום?",
+        "start": "nil",
+        "types": [
+          "nil"
+        ]
+      },
+      "figures": [
         {
-          "term": "Backcross (BC)",
-          "explanation": "הכלאת צאצא עם אחד מקווי ההורים."
-        },
-        {
-          "term": "NIL",
-          "explanation": "Nearly isogenic line — קו שכמעט כל הגנום שלו זהה לקו המקבל, מלבד אזור מצומצם."
-        },
-        {
-          "term": "קו מקבל",
-          "explanation": "ההורה שאליו חוזרים שוב ושוב בהכלאות."
-        },
-        {
-          "term": "קו תורם",
-          "explanation": "ההורה שממנו רוצים להעביר אזור או תכונה."
+          "src": "/images/applied-l4/nil.jpg",
+          "slide": 37,
+          "alt": "תהליך ה־NIL",
+          "caption": "**המסלול.** בעיגול: הצמחים שבהם נשאר B, הגן של התורם. רק אותם ממשיכים. בסוף Selfing, כדי לקבל BB."
         }
       ],
-      "visualBlocks": [
-        {
-          "type": "process",
-          "title": "כיצד נוצרים קווים כמעט איזוגניים?",
-          "interactiveDemo": "applied-genetics-lecture04",
-          "demoKind": "nil",
-          "steps": [
+      "table": {
+        "title": "יתרונות וחסרונות",
+        "columns": [
+          "בעד",
+          "נגד"
+        ],
+        "rows": [
+          [
+            "הקווים נבדלים ב**לוקוס אחד**, ולכן קל למצוא סמנים אחוזים אליו",
             {
-              "title": "הורים",
-              "description": "קו מקבל AAbb וקו תורם aaBB.",
-              "demo": {
-                "phase": 0,
-                "caption": "קו מקבל AAbb וקו תורם aaBB."
-              }
-            },
+              "text": "לוקח הרבה דורות",
+              "tone": "warn"
+            }
+          ],
+          [
+            "בחקלאות: העברת תכונה רצויה לזן קיים",
             {
-              "title": "F1",
-              "description": "מתקבל F1 הטרוזיגוטי AaBb.",
-              "demo": {
-                "phase": 1,
-                "caption": "מתקבל F1 הטרוזיגוטי AaBb."
-              }
-            },
-            {
-              "title": "Backcross",
-              "description": "מכליאים שוב עם הקו המקבל ובוחרים את הצאצאים הרצויים.",
-              "demo": {
-                "phase": 2,
-                "caption": "מכליאים שוב עם הקו המקבל ובוחרים את הצאצאים הרצויים."
-              }
-            },
-            {
-              "title": "חזרה על BC",
-              "description": "בכל מחזור קטן חלקו של גנום התורם, פרט לאזור הנבחר.",
-              "demo": {
-                "phase": 3,
-                "caption": "בכל מחזור קטן חלקו של גנום התורם, פרט לאזור הנבחר."
-              }
-            },
-            {
-              "title": "קיבוע",
-              "description": "מבצעים הכלאה עצמית ליצירת קו הקרוב גנטית לקו המקבל.",
-              "demo": {
-                "phase": 4,
-                "caption": "מבצעים הכלאה עצמית ליצירת קו הקרוב גנטית לקו המקבל."
-              }
+              "text": "קטע מהתורם נגרר יחד עם הגן",
+              "tone": "warn"
             }
           ]
-        },
+        ]
+      },
+      "flow": [
         {
-          "type": "image",
-          "title": "תהליך יצירת NIL",
-          "src": "images/applied-genetics-lecture04/slide-37.png",
-          "alt": "איור מתוך שקופית 37 במצגת הרצאה 4"
-        },
-        {
-          "type": "image",
-          "title": "יתרונות וחסרונות",
-          "src": "images/applied-genetics-lecture04/slide-38.png",
-          "alt": "איור מתוך שקופית 38 במצגת הרצאה 4"
+          "kind": "note",
+          "title": "החישוב",
+          "text": "בכל הכלאה חוזרת הגנום של התורם יורד בחצי. אחרי n הכלאות נשאר (½)ⁿ⁺¹. אחרי 6: (½)⁷ = 0.8%."
         }
       ],
       "check": {
-        "question": "מה מאפיין NIL?",
+        "question": "שני קווי NIL נבדלים רק בסמן אחד, ורק אחד מהם עמיד למחלה. מה המסקנה?",
         "options": [
-          "שונות גדולה בכל רחבי הגנום",
-          "רוב הגנום דומה לקו המקבל",
-          "רק DNA מיטוכונדריאלי"
+          "הסמן גורם לעמידות",
+          "הסמן קרוב לגן העמידות",
+          "אין קשר, כי הקווים דומים"
         ],
         "correctAnswer": 1,
-        "explanation": "Backcross הוא הכלאה חוזרת של הצאצא עם אחד ההורים. לצורך יצירת Nearly Isogenic Lines (NIL) מבצעים מספר מחזורים של הכלאות חוזרות לקו מקבל, כך שרוב הגנום דומה לקו המקבל ונשאר אזור קטן שמקורו בתורם. המצגת מציינת 6–8 הכלאות חוזרות."
-      }
+        "explanation": "כל שאר הגנום זהה, ולכן הגן חייב להיות באזור שבו הם נבדלים."
+      },
+      "terms": [
+        {
+          "term": "NIL",
+          "definition": "Nearly Isogenic Lines: קווים כמעט זהים, שנבדלים רק באזור של גן אחד."
+        },
+        {
+          "term": "Linkage drag",
+          "definition": "קטע מהתורם שנגרר יחד עם הגן הרצוי."
+        }
+      ]
     },
     {
       "id": "applied-genetics-lecture04-13",
-      "title": "Recombinant Inbred Lines (RIL)",
+      "title": "איך מקבלים אוכלוסייה שאפשר לזרוע שוב ושוב?",
+      "shortTitle": "RIL",
       "slidePages": [
         39,
         40,
         41
       ],
-      "summary": "קווי RIL נוצרים מהורים טהורים שונים באמצעות הכלאת F1 והמשך הכלאות עצמיות לאורך דורות. תדירות ההומוזיגוטיות עולה: בשקופיות מופיעים 50% בדור F2, ‏75% בדור F3 ו־87.5% בדור F4 (בלוקוס יחיד). יתרון מרכזי הוא האפשרות לחזור על מדידות באותו גנוטיפ ולבחון שונות סביבתית.",
-      "details": [
+      "bottomLine": "**Recombinant Inbred Lines**: מכליאים כל צמח F2 **עם עצמו** לאורך 8–10 דורות, זרע אחד בכל דור. ההטרוזיגוטיות יורדת **בחצי** בכל דור, עד שכל קו כמעט הומוזיגוטי.",
+      "visual": {
+        "type": "lab",
+        "widget": "mappop",
+        "title": "הריצי את הדורות",
+        "lead": "ב־F2 יש הרבה אזורים עם שני צבעים. מתי הם נעלמים?",
+        "start": "ril",
+        "types": [
+          "ril"
+        ]
+      },
+      "figures": [
         {
-          "term": "RIL",
-          "explanation": "Recombinant inbred lines — קווים רקומביננטיים שהופכים להומוזיגוטיים עם דורות הכלאה עצמית."
+          "src": "/images/applied-l4/ril.jpg",
+          "slide": 39,
+          "alt": "מ־F1 ל־F3",
+          "caption": "**0%, ‏50%, ‏75%.** בעיגולים: ההומוזיגוטים. AA נותן רק AA, אבל Aa ממשיך להתפצל."
         },
         {
-          "term": "Selfing",
-          "explanation": "הכלאה עצמית המעלה את שיעור ההומוזיגוטיות לאורך דורות."
-        },
-        {
-          "term": "הומוזיגוטיות",
-          "explanation": "מצב שבו שני האללים באתר מסוים זהים."
+          "src": "/images/applied-l4/ril-f4.jpg",
+          "slide": 40,
+          "alt": "מ־F3 ל־F4",
+          "caption": "**87.5%.** 56 מתוך 64 הומוזיגוטים. ‏F4:5 = זרע אחד עד F4, ואז מרבים יחד ל־F5."
         }
       ],
-      "visualBlocks": [
-        {
-          "type": "process",
-          "title": "עליית ההומוזיגוטיות בדורות RIL",
-          "interactiveDemo": "applied-genetics-lecture04",
-          "demoKind": "ril",
-          "steps": [
+      "table": {
+        "title": "הומוזיגוטיות בכל דור: 1 − (½)ⁿ⁻¹",
+        "columns": [
+          "דור",
+          "הומוזיגוטים"
+        ],
+        "rows": [
+          [
+            "F1",
+            "0%"
+          ],
+          [
+            "F2",
+            "50%"
+          ],
+          [
+            "F3",
+            "75%"
+          ],
+          [
+            "F4",
+            "87.5%"
+          ],
+          [
+            "F8",
             {
-              "title": "F1",
-              "description": "באתר הטרוזיגוטי: 0% הומוזיגוטיות.",
-              "demo": {
-                "phase": 0,
-                "caption": "באתר הטרוזיגוטי: 0% הומוזיגוטיות."
-              }
-            },
-            {
-              "title": "F2",
-              "description": "לאחר הכלאה עצמית: 50% הומוזיגוטיות.",
-              "demo": {
-                "phase": 1,
-                "caption": "לאחר הכלאה עצמית: 50% הומוזיגוטיות."
-              }
-            },
-            {
-              "title": "F3",
-              "description": "לאחר הכלאה נוספת: 75% הומוזיגוטיות.",
-              "demo": {
-                "phase": 2,
-                "caption": "לאחר הכלאה נוספת: 75% הומוזיגוטיות."
-              }
-            },
-            {
-              "title": "F4",
-              "description": "לאחר הכלאה נוספת: 87.5% הומוזיגוטיות.",
-              "demo": {
-                "phase": 3,
-                "caption": "לאחר הכלאה נוספת: 87.5% הומוזיגוטיות."
-              }
-            },
-            {
-              "title": "דורות נוספים",
-              "description": "הקווים נעשים יציבים ומתאימים למדידות חוזרות.",
-              "demo": {
-                "phase": 4,
-                "caption": "הקווים נעשים יציבים ומתאימים למדידות חוזרות."
-              }
+              "text": "99.2%",
+              "tone": "good"
             }
           ]
-        },
+        ]
+      },
+      "flow": [
         {
-          "type": "image",
-          "title": "חישוב הומוזיגוטיות ב־RIL",
-          "src": "images/applied-genetics-lecture04/slide-39.png",
-          "alt": "איור מתוך שקופית 39 במצגת הרצאה 4"
-        },
-        {
-          "type": "image",
-          "title": "יתרונות וחסרונות",
-          "src": "images/applied-genetics-lecture04/slide-41.png",
-          "alt": "איור מתוך שקופית 41 במצגת הרצאה 4"
+          "kind": "note",
+          "title": "למה זה שווה את הזמן?",
+          "text": "כל קו נשאר **זהה לעצמו**. אפשר לזרוע את אותו גנוטיפ בכמה שדות ושנים. אם אותו גנוטיפ נראה אחרת, ההבדל הוא **מהסביבה**. כך מחשבים את **Ve**."
         }
       ],
       "check": {
-        "question": "מה שיעור ההומוזיגוטיות בדור F3 בדוגמה שבמצגת?",
+        "question": "באיזה דור 93.75% מהאתרים הומוזיגוטים?",
         "options": [
-          "25%",
-          "75%",
-          "100%"
+          "F5",
+          "F4",
+          "F6"
         ],
-        "correctAnswer": 1,
-        "explanation": "קווי RIL נוצרים מהורים טהורים שונים באמצעות הכלאת F1 והמשך הכלאות עצמיות לאורך דורות. תדירות ההומוזיגוטיות עולה: בשקופיות מופיעים 50% בדור F2, ‏75% בדור F3 ו־87.5% בדור F4 (בלוקוס יחיד). יתרון מרכזי הוא האפשרות לחזור על מדידות באותו גנוטיפ ולבחון שונות סביבתית."
-      }
+        "correctAnswer": 0,
+        "explanation": "1 − (½)⁴ = 93.75%, כלומר n − 1 = 4."
+      },
+      "terms": [
+        {
+          "term": "RIL",
+          "definition": "קווים הומוזיגוטיים שכל אחד מהם פסיפס אחר של שני ההורים."
+        },
+        {
+          "term": "Single seed descent",
+          "definition": "זרע אחד בלבד מכל צמח ממשיך לדור הבא."
+        },
+        {
+          "term": "Selfing",
+          "definition": "הכלאה עצמית."
+        }
+      ]
     },
     {
       "id": "applied-genetics-lecture04-14",
-      "title": "Introgression Lines (IL) ומפת סמנים",
+      "title": "ומה אם כמעט אין שונות במין שחוקרים?",
+      "shortTitle": "Introgression Lines",
       "slidePages": [
         42,
         43,
@@ -1044,98 +1173,143 @@
         45,
         46
       ],
-      "summary": "ב־Introgression Lines מעבירים מקטע כרומוזומלי מתורם לרקע גנטי של קו מקבל באמצעות הכלאות חוזרות וברירה בעזרת סמנים. המצגת מציגה סדרת קווי עגבנייה שבה בכל קו קטע ממין בר, לשם מיפוי תכונות לאזורי כרומוזום.",
-      "details": [
+      "bottomLine": "**IL**: סדרה של קווים, שבכל אחד **קטע אחד** הומוזיגוטי ממין בר, וכל השאר מהזן התרבותי. יחד הם מכסים את כל הגנום. אם קו מסוים נראה שונה, **הגן נמצא בקטע שלו**.",
+      "visual": {
+        "type": "lab",
+        "widget": "ilbins",
+        "title": "מצאי את הגן",
+        "lead": "איזה bin מסביר את כל התוצאות?"
+      },
+      "figures": [
         {
-          "term": "Introgression Lines (IL)",
-          "explanation": "קווים שבהם מקטעים שמקורם בקו תורם מוטמעים ברקע גנטי של קו מקבל."
+          "src": "/images/applied-l4/tomato.jpg",
+          "slide": 43,
+          "alt": "עגבנייה תרבותית ועגבניית בר",
+          "caption": "**ההורים.** Solanum lycopersicum התרבותית, ו־Solanum pennellii, מין בר עם פירות קטנים וירוקים."
         },
         {
-          "term": "Marker-assisted selection",
-          "explanation": "בחירה של צאצאים לפי סמנים גנטיים המקושרים לאזור רצוי."
+          "src": "/images/applied-l4/il-set.jpg",
+          "slide": 44,
+          "alt": "סט קווי IL בעגבנייה",
+          "caption": "**12 כרומוזומים.** ב־IL1-1 רק קצה של כרומוזום 1 ירוק (מהבר). ב־IL12-4 קצה של כרומוזום 12."
         },
         {
-          "term": "מפה גנטית",
-          "explanation": "ייצוג הסדר והמרחק היחסי בין סמנים/אתרים גנטיים."
+          "src": "/images/applied-l4/il-bins.jpg",
+          "slide": 42,
+          "alt": "מיפוי לפי bins",
+          "caption": "**חופפים בכוונה.** הקטעים של קווים שכנים חופפים, וכך מצמצמים את הגן לקטע קטן יותר מכל קו בודד."
         }
       ],
-      "visualBlocks": [
+      "flow": [
         {
-          "type": "process",
-          "title": "כיצד משתמשים בקווי IL למיפוי?",
-          "interactiveDemo": "applied-genetics-lecture04",
-          "demoKind": "il",
-          "steps": [
+          "kind": "para",
+          "text": "מתי משתמשים? כשבמין הנחקר רמת הפולימורפיזם **נמוכה מאוד** (highly inbred), וקשה למצוא סמנים. קטע ממין אחר מביא איתו הרבה הבדלים."
+        },
+        {
+          "kind": "figures",
+          "items": [
             {
-              "title": "בחירת הורים",
-              "description": "קו עגבנייה מתורבת וקו תורם ממין בר.",
-              "demo": {
-                "phase": 0,
-                "caption": "קו עגבנייה מתורבת וקו תורם ממין בר."
-              }
-            },
-            {
-              "title": "הכלאה",
-              "description": "מפיקים צאצאי F1.",
-              "demo": {
-                "phase": 1,
-                "caption": "מפיקים צאצאי F1."
-              }
-            },
-            {
-              "title": "הכלאות חוזרות",
-              "description": "מכליאים לקו המתורבת ומבצעים ברירה לסגמנט תורם.",
-              "demo": {
-                "phase": 2,
-                "caption": "מכליאים לקו המתורבת ומבצעים ברירה לסגמנט תורם."
-              }
-            },
-            {
-              "title": "יצירת קווי IL",
-              "description": "כל קו נושא אזור תורם שונה על רקע דומה.",
-              "demo": {
-                "phase": 3,
-                "caption": "כל קו נושא אזור תורם שונה על רקע דומה."
-              }
-            },
-            {
-              "title": "מדידת תכונות",
-              "description": "השוואת הקווים מאפשרת לקשר תכונה לאזור תורם.",
-              "demo": {
-                "phase": 4,
-                "caption": "השוואת הקווים מאפשרת לקשר תכונה לאזור תורם."
-              }
+              "src": "/images/applied-l4/tomato-map.jpg",
+              "slide": 46,
+              "alt": "מפת AFLP של העגבנייה",
+              "caption": "**מפת סמנים.** 12 כרומוזומים. הקווים השחורים משמאל לכל כרומוזום הם קטעי ה־IL. הסמנים מימין הם AFLP."
             }
           ]
-        },
-        {
-          "type": "image",
-          "title": "תרשים Introgression Lines",
-          "src": "images/applied-genetics-lecture04/slide-42.png",
-          "alt": "איור מתוך שקופית 42 במצגת הרצאה 4"
-        },
-        {
-          "type": "image",
-          "title": "הכלאות בעגבנייה",
-          "src": "images/applied-genetics-lecture04/slide-43.png",
-          "alt": "איור מתוך שקופית 43 במצגת הרצאה 4"
-        },
-        {
-          "type": "image",
-          "title": "מקטעי התורם בקווי IL",
-          "src": "images/applied-genetics-lecture04/slide-44.png",
-          "alt": "איור מתוך שקופית 44 במצגת הרצאה 4"
         }
       ],
       "check": {
-        "question": "מה משתנה בין קווי IL שונים?",
+        "question": "קווים IL3-1 ו־IL3-2 חופפים בקטע קטן. רק IL3-1 מראה תכונה חדשה. איפה הגן?",
         "options": [
-          "אזורי הגנום שמקורם בקו התורם",
-          "סוג האורגניזם בכל קו",
-          "כל רצף הגנום באופן אקראי"
+          "בחלק החופף",
+          "בכרומוזום אחר",
+          "בחלק של IL3-1 שלא חופף ל־IL3-2"
         ],
-        "correctAnswer": 0,
-        "explanation": "ב־Introgression Lines מעבירים מקטע כרומוזומלי מתורם לרקע גנטי של קו מקבל באמצעות הכלאות חוזרות וברירה בעזרת סמנים. המצגת מציגה סדרת קווי עגבנייה שבה בכל קו קטע ממין בר, לשם מיפוי תכונות לאזורי כרומוזום."
+        "correctAnswer": 2,
+        "explanation": "אם הגן היה בחלק החופף, גם IL3-2 היה מושפע."
+      },
+      "terms": [
+        {
+          "term": "Introgression line (IL)",
+          "definition": "קו עם קטע כרומוזומלי אחד ממין אחר."
+        },
+        {
+          "term": "Bin",
+          "definition": "קטע כרומוזום שנקבע לפי גבולות הקווים החופפים."
+        }
+      ]
+    },
+    {
+      "id": "applied-genetics-lecture04-15",
+      "title": "איזו אוכלוסייה מתאימה לאיזו מטרה?",
+      "shortTitle": "השוואת אוכלוסיות",
+      "slidePages": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        45
+      ],
+      "bottomLine": "**מהר?** F2 או BC. **גן אחד לתוך זן טוב?** NIL. **ניסויים חוזרים ומדידת סביבה?** RIL. **מעט פולימורפיזם?** IL.",
+      "table": {
+        "title": "חמש האוכלוסיות",
+        "columns": [
+          "",
+          "איך מקבלים",
+          "הומוזיגוטיות",
+          "הכי טוב ל־",
+          "חיסרון"
+        ],
+        "rows": [
+          [
+            "**F2**",
+            "F1 עם עצמו",
+            "50%",
+            "מיפוי ראשוני, הרבה רקומבינציה",
+            "כל פרט חד־פעמי"
+          ],
+          [
+            "**BC1**",
+            "F1 × הורה",
+            "50%",
+            "מיפוי פשוט",
+            "רקומבינציה בעותק אחד"
+          ],
+          [
+            "**NIL**",
+            "6–8 הכלאות חוזרות + בחירה",
+            "כמעט מלאה",
+            "סמנים לגן אחד, שיפור זנים",
+            "הרבה דורות"
+          ],
+          [
+            "**RIL**",
+            "8–10 דורות selfing",
+            "כמעט מלאה",
+            "חזרות של אותו גנוטיפ, חישוב Ve",
+            "הרבה דורות"
+          ],
+          [
+            "**IL**",
+            "הכלאות חוזרות ממין בר + סמנים",
+            "כמעט מלאה",
+            "מין עם מעט שונות, מיפוי קל",
+            "עבודה רבה"
+          ]
+        ]
+      },
+      "check": {
+        "question": "רוצים לבדוק איך אותו גנוטיפ מגיב לחמש טמפרטורות. איזו אוכלוסייה?",
+        "options": [
+          "F2",
+          "RIL",
+          "BC1"
+        ],
+        "correctAnswer": 1,
+        "explanation": "צריך הרבה צמחים זהים גנטית. פרט F2 לא משחזר את עצמו."
       }
     }
   ],
@@ -1307,223 +1481,322 @@
     {
       "term": "מפה גנטית",
       "definition": "ייצוג הסדר והמרחק היחסי בין סמנים/אתרים גנטיים."
+    },
+    {
+      "term": "מתאם (adapter)",
+      "definition": "קטע DNA ברצף ידוע שמודבק לקצה המקטע, ואליו נצמד הפריימר."
+    },
+    {
+      "term": "בסיסים סלקטיביים",
+      "definition": "בסיסים בקצה 3׳ של הפריימר, שמגבילים אילו מקטעים יוגברו."
+    },
+    {
+      "term": "מונומורפי",
+      "definition": "פס שמופיע אצל כל הפרטים."
+    },
+    {
+      "term": "ביקורת חיובית",
+      "definition": "תוצר שחייב להופיע אם הניסוי עבד."
+    },
+    {
+      "term": "Cluster",
+      "definition": "אשכול של עותקים זהים של מקטע אחד."
+    },
+    {
+      "term": "Reversible terminator",
+      "definition": "נוקלאוטיד מסומן שעוצר את השכפול, ואפשר לבטל את העצירה."
+    },
+    {
+      "term": "רצף ייחוס (reference)",
+      "definition": "רצף מוכר של המין, שאליו משווים את הקריאות."
+    },
+    {
+      "term": "Manhattan plot",
+      "definition": "גרף של ‎−log10(p) לכל SNP לפי מיקומו."
+    },
+    {
+      "term": "Cases / controls",
+      "definition": "קבוצת חולים וקבוצת ביקורת בריאה."
+    },
+    {
+      "term": "סימון מיקום (9p21)",
+      "definition": "כרומוזום, זרוע (p קצרה, q ארוכה) ומספר הפס."
+    },
+    {
+      "term": "אסוציאציה",
+      "definition": "קשר סטטיסטי בין סמן לתכונה באוכלוסייה."
+    },
+    {
+      "term": "משפחה מתפצלת",
+      "definition": "צאצאים של הכלאה, שבהם הסמן והתכונה מתפצלים."
+    },
+    {
+      "term": "קו מקבל / קו תורם",
+      "definition": "המקבל: הזן שרוצים לשפר. התורם: הזן שממנו מביאים את הגן."
+    },
+    {
+      "term": "Linkage drag",
+      "definition": "קטע מהתורם שנגרר יחד עם הגן הרצוי."
+    },
+    {
+      "term": "Single seed descent",
+      "definition": "זרע אחד בלבד מכל צמח ממשיך לדור הבא."
+    },
+    {
+      "term": "Introgression line (IL)",
+      "definition": "קו עם קטע כרומוזומלי אחד ממין אחר."
+    },
+    {
+      "term": "Bin",
+      "definition": "קטע כרומוזום שנקבע לפי גבולות הקווים החופפים."
     }
   ],
-  "readings": [],
   "quiz": [
     {
       "id": "applied-genetics-lecture04-q01",
       "type": "single",
       "question": "מה מתאר דגם AFLP?",
       "options": [
-        "רצף של גן יחיד בלבד",
-        "דפוס פסים ממספר מקטעי DNA",
-        "ביטוי חלבון בתא"
+        "פסים מהרבה מקטעי DNA",
+        "רצף של גן יחיד",
+        "כמות חלבון בתא"
       ],
-      "correctAnswer": 1,
       "correctAnswers": [
-        1
+        0
       ],
-      "explanation": "AFLP (Amplified Fragment Length Polymorphism) היא שיטה ליצירת טביעת אצבע גנטית מתוך דגם של מקטעי DNA מוגברים. דפוס הנוכחות וההיעדר של פסים מאפשר השוואה בין פרטים, זנים ואוכלוסיות."
+      "explanation": "AFLP הוא סמן רב־אתרי: כל פס מגיע מאתר אחר בגנום.",
+      "source": "שקופית 1–2"
     },
     {
       "id": "applied-genetics-lecture04-q02",
       "type": "single",
-      "question": "מה תפקיד ה־PCR הסלקטיבי ב־AFLP?",
+      "question": "מה התפקיד של ה־PCR הסלקטיבי?",
       "options": [
-        "להקטין את קבוצת המקטעים המוגברים",
         "להסיר את המתאמים",
-        "לבטל את הצורך באנזימי הגבלה"
+        "להחליף את אנזימי ההגבלה",
+        "להקטין את מספר המקטעים שמוגברים"
       ],
-      "correctAnswer": 0,
       "correctAnswers": [
-        0
+        2
       ],
-      "explanation": "תחילה חותכים DNA בשני אנזימי הגבלה ומחברים מתאמים; אחר כך מגבירים ב־PCR מקטעים בעלי הקצוות המתאימים; ולבסוף מבצעים PCR סלקטיבי שמצמצם את מספר המקטעים ומאפשר להבחין בדפוס הפסים."
+      "explanation": "כל בסיס סלקטיבי משאיר בערך רבע מהמקטעים.",
+      "source": "שקופית 6"
     },
     {
       "id": "applied-genetics-lecture04-q03",
       "type": "single",
-      "question": "איזה יישום של AFLP מופיע במצגת?",
+      "question": "איזה שימוש של AFLP מופיע בשיעור?",
       "options": [
         "כימות ATP",
-        "זיהוי טוהר זנים",
+        "בדיקת טוהר זנים",
         "הדמיית מוח"
       ],
-      "correctAnswer": 1,
       "correctAnswers": [
         1
       ],
-      "explanation": "לאחר הפרדת המקטעים ניתן להשוות דפוסים של פרטים וזנים. המצגת מציגה שימוש בזיהוי טוהר זנים (למשל בזני מכלוא) והשוואת שונות גנטית בדגים. ניתן לבודד פס אופייני ולפתח ממנו סמן SCAR."
+      "explanation": "בזן טהור כל הצמחים נותנים אותו דגם.",
+      "source": "שקופית 9"
     },
     {
       "id": "applied-genetics-lecture04-q04",
       "type": "single",
-      "question": "בדגמים עם Na=8, Nb=10 ו־Nab=6, מהו BS?",
+      "question": "Na = 8, Nb = 10, Nab = 6. מה BS?",
       "options": [
-        "1/3",
-        "2/3",
-        "3/4"
+        "0.33",
+        "0.75",
+        "0.67"
       ],
-      "correctAnswer": 1,
       "correctAnswers": [
-        1
+        2
       ],
-      "explanation": "BS = 2×6/(8+10) = 12/18 = 2/3."
+      "explanation": "2 × 6 / 18 = 0.67.",
+      "source": "שקופית 11"
     },
     {
       "id": "applied-genetics-lecture04-q05",
       "type": "single",
       "question": "מה משתנה ב־SNP?",
       "options": [
-        "מיקום של כרומוזום שלם",
         "נוקלאוטיד אחד ברצף",
-        "מספר הכרומוזומים בתא"
+        "מספר הכרומוזומים",
+        "מיקום של כרומוזום שלם"
       ],
-      "correctAnswer": 1,
       "correctAnswers": [
-        1
+        0
       ],
-      "explanation": "SNP הוא שינוי של נוקלאוטיד אחד בין רצפי DNA. באמצעות ריצוף והשוואה בין פרטים אפשר לזהות את העמדות שבהן יש הבדלים, ולהשתמש בהן כסמנים גנטיים."
+      "explanation": "זה ההבדל הקטן ביותר האפשרי.",
+      "source": "שקופית 13"
     },
     {
       "id": "applied-genetics-lecture04-q06",
       "type": "single",
-      "question": "מה נוצר בעקבות bridge amplification?",
+      "question": "מה נוצר ב־bridge amplification?",
       "options": [
-        "אשכול של עותקים מאותו מקטע",
-        "כרומוזום חדש",
-        "פס AFLP בודד"
+        "פס אחד בג׳ל",
+        "אשכול של עותקים זהים",
+        "כרומוזום חדש"
       ],
-      "correctAnswer": 0,
       "correctAnswers": [
-        0
+        1
       ],
-      "explanation": "במהלך ריצוף Illumina, DNA מפורק למקטעים ומחברים אליהם מתאמים. מקטעים נקשרים למשטח ה־flow cell, ונוצרים צברים של עותקים בעקבות הגברה על גבי המשטח."
+      "explanation": "האשכול מגביר את האות, כך שאפשר לצלם אותו.",
+      "source": "שקופית 17–18"
     },
     {
       "id": "applied-genetics-lecture04-q07",
       "type": "single",
-      "question": "כיצד מזהים בסיס חדש בריצוף Illumina המתואר במצגת?",
+      "question": "איך מזהים את הבסיס בכל מחזור ב־Illumina?",
       "options": [
-        "מדידת אורך פס בג׳ל",
-        "צילום אות פלואורסצנטי בכל מחזור",
-        "שקילת חלבונים"
+        "לפי צבע האור שנפלט",
+        "לפי אורך הפס",
+        "לפי משקל המקטע"
       ],
-      "correctAnswer": 1,
       "correctAnswers": [
-        1
+        0
       ],
-      "explanation": "לאחר יצירת צברים, מוסיפים נוקלאוטידים המסומנים פלואורסצנטית. בכל מחזור נקלט אות המזהה את הבסיס שנוסף; חזרה על התהליך מאפשרת לקרוא את הרצף ולהשוות אותו לרצף ייחוס."
+      "explanation": "לכל בסיס צבע אחר, ונכנס רק אחד בכל מחזור.",
+      "source": "שקופית 18–19"
     },
     {
       "id": "applied-genetics-lecture04-q08",
       "type": "single",
-      "question": "מה מראה תוצאה מובהקת ב־GWAS?",
+      "question": "מה מראה שיא מובהק ב־GWAS?",
       "options": [
-        "בהכרח שה־SNP גורם לתכונה",
-        "קשר סטטיסטי בין סמן לתכונה",
-        "שהגן נמצא במיטוכונדריה"
+        "את המוטציה הגורמת, בוודאות",
+        "שהמחלה תורשתית לגמרי",
+        "אזור שקשור סטטיסטית לתכונה"
       ],
-      "correctAnswer": 1,
       "correctAnswers": [
-        1
+        2
       ],
-      "explanation": "Genotyping by sequencing (GBS) מאפשר לזהות שונות גנטית בין פרטים באמצעות ריצוף. GWAS משווה שכיחויות של וריאנטים בקבוצות בעלי תכונה או מחלה לעומת ביקורות, כדי לזהות קשרים סטטיסטיים בין סמן לתכונה."
+      "explanation": "ה־SNP המוביל יכול להיות רק ב־LD עם הגורם האמיתי.",
+      "source": "שקופית 24"
     },
     {
       "id": "applied-genetics-lecture04-q09",
       "type": "single",
-      "question": "איזה זוג סמנים מוצג במצגת לשימוש בתאחיזה לתכונות?",
+      "question": "אילו סמנים מומלצים לתאחיזה לתכונות חשובות?",
       "options": [
-        "SSR ו־SNP",
-        "ATP ו־RNA",
-        "EcoRI ו־DNA ligase"
+        "RAPD ו־DFP",
+        "SNP ו־SSR",
+        "AFLP ו־DFP"
       ],
-      "correctAnswer": 0,
       "correctAnswers": [
-        0
+        1
       ],
-      "explanation": "המצגת מציגה דוגמאות היסטוריות של זיהוי אזורים גנומיים הקשורים לתכונות ומחלות, ומסכמת שימושים בסמנים: DFP לזיהוי ומרחקים גנטיים, AFLP בגנומים ללא מידע מוקדם, ו־SSR ו־SNP לתאחיזה לתכונות."
+      "explanation": "שניהם חד־אתריים וקו־דומיננטיים.",
+      "source": "שקופית 33"
     },
     {
       "id": "applied-genetics-lecture04-q10",
       "type": "single",
-      "question": "האם הבדל מובהק בשכיחות סמן מוכיח לבדו תאחיזה לגן התכונה?",
+      "question": "הבדל מובהק בשכיחות אלל בין קבוצות מוכיח תאחיזה?",
       "options": [
+        "לא, צריך לבדוק במשפחה מתפצלת",
         "כן, תמיד",
-        "לא; נדרשת בדיקה מתאימה של תאחיזה",
-        "רק כאשר הסמן הוא AFLP"
+        "כן, אם הסמן הוא SSR"
       ],
-      "correctAnswer": 1,
       "correctAnswers": [
-        1
+        0
       ],
-      "explanation": "הבדל מובהק בשכיחות של אלל בין קבוצות אינו מוכיח לבדו שהסמן בתאחיזה לגן האחראי לתכונה. המצגת מדגישה שבאין Linkage disequilibrium, יש לעבוד עם משפחה מתפצלת כדי לאמוד תאחיזה ולעקוב אחר רקומבינציה."
+      "explanation": "הקשר יכול לנבוע ממקרה או ממבנה האוכלוסייה.",
+      "source": "שקופית 34"
     },
     {
       "id": "applied-genetics-lecture04-q11",
       "type": "single",
-      "question": "מהו הגנוטיפ של F1 ב־AAbb × aaBB?",
+      "question": "מה ה־F1 של AAbb × aaBB?",
       "options": [
         "AABB",
-        "AaBb",
-        "aabb"
+        "aabb",
+        "AaBb"
       ],
-      "correctAnswer": 1,
       "correctAnswers": [
-        1
+        2
       ],
-      "explanation": "מקבלים דור F1 הטרוזיגוטי משני הורים טהורים ושונים, ואז מכליאים את F1 בעצמו לקבלת F2. בדור F2 מתקבלים צירופים גנטיים מגוונים ורקומביננטים רבים, ולכן הוא מתאים למיפוי."
+      "explanation": "כל הורה תורם גמטה אחת בלבד: Ab ו־aB.",
+      "source": "שקופית 35"
     },
     {
       "id": "applied-genetics-lecture04-q12",
       "type": "single",
       "question": "מה מאפיין NIL?",
       "options": [
-        "שונות גדולה בכל רחבי הגנום",
-        "רוב הגנום דומה לקו המקבל",
-        "רק DNA מיטוכונדריאלי"
+        "חצי מהגנום מכל הורה",
+        "כמעט כל הגנום מהקו המקבל, חוץ מאזור אחד",
+        "הטרוזיגוטיות גבוהה"
       ],
-      "correctAnswer": 1,
       "correctAnswers": [
         1
       ],
-      "explanation": "Backcross הוא הכלאה חוזרת של הצאצא עם אחד ההורים. לצורך יצירת Nearly Isogenic Lines (NIL) מבצעים מספר מחזורים של הכלאות חוזרות לקו מקבל, כך שרוב הגנום דומה לקו המקבל ונשאר אזור קטן שמקורו בתורם. המצגת מציינת 6–8 הכלאות חוזרות."
+      "explanation": "זו התוצאה של הכלאות חוזרות עם בחירה.",
+      "source": "שקופית 37"
     },
     {
       "id": "applied-genetics-lecture04-q13",
       "type": "single",
-      "question": "מה שיעור ההומוזיגוטיות בדור F3 בדוגמה שבמצגת?",
+      "question": "מה שיעור ההומוזיגוטיות ב־F3 בהכלאה עצמית?",
       "options": [
-        "25%",
-        "75%",
-        "100%"
+        "50%",
+        "87.5%",
+        "75%"
       ],
-      "correctAnswer": 1,
       "correctAnswers": [
-        1
+        2
       ],
-      "explanation": "קווי RIL נוצרים מהורים טהורים שונים באמצעות הכלאת F1 והמשך הכלאות עצמיות לאורך דורות. תדירות ההומוזיגוטיות עולה: בשקופיות מופיעים 50% בדור F2, ‏75% בדור F3 ו־87.5% בדור F4 (בלוקוס יחיד). יתרון מרכזי הוא האפשרות לחזור על מדידות באותו גנוטיפ ולבחון שונות סביבתית."
+      "explanation": "1 − (½)² = 75%.",
+      "source": "שקופית 39"
     },
     {
       "id": "applied-genetics-lecture04-q14",
       "type": "single",
-      "question": "מה משתנה בין קווי IL שונים?",
+      "question": "במה קווי IL שונים זה מזה?",
       "options": [
-        "אזורי הגנום שמקורם בקו התורם",
-        "סוג האורגניזם בכל קו",
-        "כל רצף הגנום באופן אקראי"
+        "באיזה קטע מהתורם הם נושאים",
+        "במספר הכרומוזומים",
+        "במין של הקו המקבל"
       ],
-      "correctAnswer": 0,
       "correctAnswers": [
         0
       ],
-      "explanation": "ב־Introgression Lines מעבירים מקטע כרומוזומלי מתורם לרקע גנטי של קו מקבל באמצעות הכלאות חוזרות וברירה בעזרת סמנים. המצגת מציגה סדרת קווי עגבנייה שבה בכל קו קטע ממין בר, לשם מיפוי תכונות לאזורי כרומוזום."
+      "explanation": "יחד הקטעים מכסים את כל הגנום.",
+      "source": "שקופית 42–44"
+    },
+    {
+      "id": "applied-genetics-lecture04-q15",
+      "type": "single",
+      "question": "גנום לא מוכר, אין רצף. איזה סמן הרצאה 4 ממליצה?",
+      "options": [
+        "SSR",
+        "AFLP",
+        "SCAR"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "explanation": "לא צריך ידע קודם: הפריימרים נצמדים למתאמים.",
+      "source": "שקופית 33"
+    },
+    {
+      "id": "applied-genetics-lecture04-q16",
+      "type": "single",
+      "question": "איזו אוכלוסייה מאפשרת לחשב את השונות הסביבתית?",
+      "options": [
+        "RIL",
+        "F2",
+        "BC1"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "explanation": "אפשר לגדל הרבה חזרות של אותו גנוטיפ.",
+      "source": "שקופית 41"
     }
   ],
   "quizAnswerNote": "השאלות מבוססות על המצגת ונועדו לבדיקת הבנה אחרי כל נושא.",
   "sources": [
-    "Slide  4.pdf — גנטיקה יישומית, הרצאה 4 (46 שקופיות)"
-  ]
+    "Slide 4, 2026–2027"
+  ],
+  "layout": "v2",
+  "shortTitle": "AFLP, SNP ואוכלוסיות מיפוי"
 }

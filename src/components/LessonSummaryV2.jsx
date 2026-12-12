@@ -6,6 +6,7 @@ import ProcessFlow from "./ProcessFlow";
 import GeneticsLab from "./GeneticsLab";
 import NeuroLab, { NEURO_WIDGETS } from "./NeuroLab";
 import ImagingLab, { IMAGING_WIDGETS } from "./ImagingLab";
+import AppliedLab, { APPLIED_WIDGETS } from "./AppliedLab";
 import LessonVisual from "./LessonVisual";
 import InteractiveImage from "./InteractiveImage";
 import MathLessonContent from "./MathLessonContent";
@@ -81,7 +82,7 @@ function CheckQuestion({ check, answer, onAnswer, onReset }) {
       </div>
       {answered && (
         <div className={`v2-check-feedback ${correct ? "is-correct" : "is-wrong"}`} role="status">
-          <strong>{correct ? "נכון." : "לא בדיוק."}</strong> {check.explanation}
+          <strong>{correct ? "נכון." : "לא בדיוק."}</strong> <Rich text={check.explanation} />
           <button type="button" className="v2-check-retry" onClick={onReset}>
             <RotateCcw size={14} aria-hidden="true" /> ניסיון נוסף
           </button>
@@ -133,6 +134,7 @@ function Visual({ block }) {
   return (
     <div className="v2-visual">
       {block.type === "lab" ? (IMAGING_WIDGETS[block.widget] ? <ImagingLab block={block} />
+        : APPLIED_WIDGETS[block.widget] ? <AppliedLab block={block} />
         : NEURO_WIDGETS[block.widget] ? <NeuroLab block={block} /> : <GeneticsLab block={block} />)
         : block.type === "process" ? <ProcessFlow block={block} /> : <LessonVisual block={block} />}
     </div>
@@ -327,7 +329,7 @@ export default function LessonSummaryV2({
                     <span className="v2-rail-title">מונחים בנושא</span>
                     <dl>
                       {section.terms.map(t => (
-                        <div key={t.term}><dt dir="auto">{t.term}</dt><dd>{t.definition}</dd></div>
+                        <div key={t.term}><dt dir="auto">{t.term}</dt><dd>{isolateLtr(t.definition)}</dd></div>
                       ))}
                     </dl>
                   </div>

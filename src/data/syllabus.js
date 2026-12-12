@@ -48,6 +48,8 @@ import geneticsLecture06 from "./lessons/genetics-lecture06.json";
 import geneticsTutorial05 from "./lessons/genetics-tutorial05.json";
 import geneticsTutorial06 from "./lessons/genetics-tutorial06.json";
 import appliedGeneticsLecture04 from "./lessons/applied-genetics-lecture04.json";
+import appliedGeneticsTutorial02 from "./lessons/applied-genetics-tutorial02.json";
+import appliedGeneticsTutorial03 from "./lessons/applied-genetics-tutorial03.json";
 
 // Only subjects with real uploaded material appear here.
 // Progress is calculated automatically using useStudyProgress.
@@ -554,13 +556,13 @@ export const subjects = [
     symbol: "🧬",
     color: "#8B5CF6",
     soft: "#F3EEFF",
-    subtitle: "שונות גנטית, גנטיקה של אוכלוסיות וסמנים גנטיים",
+    subtitle: "שונות גנטית, סמני DNA, תאחיזה וזיהוי",
     search: "חיפוש בגנטיקה יישומית",
     chapters: [
       {
         id: "applied-genetics-lecture-1",
         group: "lectures",
-        name: "הרצאה 1 — מבוא לגנטיקה יישומית",
+        name: "הרצאה 1 — מבוא, שונות גנטית ואוכלוסיות",
         description: appliedGenetics.description,
         lessonIds: [appliedGenetics.id],
         lessons: 1,
@@ -570,30 +572,17 @@ export const subjects = [
       {
         id: "applied-genetics-lecture-2",
         group: "lectures",
-        name: "הרצאה 2 — סמנים גנטיים ותאחיזה",
-        description: "סמנים גנטיים, משפחות אינפורמטיביות, שיטות לזיהוי שונות ב-DNA, PCR, RFLP, RAPD ו-SCAR",
-        lessons: 1,
-        duration: 0,
+        name: "הרצאה 2 — סמנים, תאחיזה, RFLP ו־RAPD",
+        description: appliedGeneticsLecture02.description,
         lessonIds: [appliedGeneticsLecture02.id],
-        topics: appliedGeneticsLecture02.sections.map(section => section.title)
-      },
-      {
-        id: "applied-genetics-chapter-tutorial-01",
-        group: "tutorials",
-        name: "תרגול 1 — סמנים גנטיים, תאחיזה ושונות גנטית",
-        description:
-          "סמנים גנטיים, משפחות אינפורמטיביות, Gene Diversity, תאחיזה והרדי–ויינברג",
         lessons: 1,
-        duration: null,
-        lessonIds: [appliedGeneticsTutorial01.id],
-        topics: appliedGeneticsTutorial01.sections.map(
-          (section) => section.title
-        ),
+        duration: appliedGeneticsLecture02.duration?.estimatedStudyMinutes ?? null,
+        topics: appliedGeneticsLecture02.sections.map(section => section.title)
       },
       {
         id: "applied-genetics-lecture-3",
         group: "lectures",
-        name: "הרצאה 3 — סמנים גנטיים וטביעת אצבע גנטית",
+        name: "הרצאה 3 — SSR, בדיקות הורות וטביעת אצבע גנטית",
         description: appliedGeneticsLecture03.description,
         lessonIds: [appliedGeneticsLecture03.id],
         lessons: 1,
@@ -603,14 +592,42 @@ export const subjects = [
       {
         id: "applied-genetics-lecture-4",
         group: "lectures",
-        name: "הרצאה 4 — AFLP, SNP, ריצוף ומיפוי גנטי",
+        name: "הרצאה 4 — AFLP, SNP, GWAS ואוכלוסיות מיפוי",
         description: appliedGeneticsLecture04.description,
         lessonIds: [appliedGeneticsLecture04.id],
         lessons: 1,
         duration: appliedGeneticsLecture04.duration?.estimatedStudyMinutes ?? null,
-        topics: appliedGeneticsLecture04.sections.map(
-          section => section.title
-        )
+        topics: appliedGeneticsLecture04.sections.map(section => section.title)
+      },
+      {
+        id: "applied-genetics-chapter-tutorial-01",
+        group: "tutorials",
+        name: "תרגול 1 — סמנים, תאחיזה ו־Gene Diversity",
+        description: appliedGeneticsTutorial01.description,
+        lessonIds: [appliedGeneticsTutorial01.id],
+        lessons: 1,
+        duration: appliedGeneticsTutorial01.duration?.estimatedStudyMinutes ?? null,
+        topics: appliedGeneticsTutorial01.sections.map(section => section.title)
+      },
+      {
+        id: "applied-genetics-chapter-tutorial-02",
+        group: "tutorials",
+        name: "תרגול 2 — RFLP, RAPD ו־SCAR במחקר",
+        description: appliedGeneticsTutorial02.description,
+        lessonIds: [appliedGeneticsTutorial02.id],
+        lessons: 1,
+        duration: appliedGeneticsTutorial02.duration?.estimatedStudyMinutes ?? null,
+        topics: appliedGeneticsTutorial02.sections.map(section => section.title)
+      },
+      {
+        id: "applied-genetics-chapter-tutorial-03",
+        group: "tutorials",
+        name: "תרגול 3 — SSR, אבהות וזיהוי פלילי",
+        description: appliedGeneticsTutorial03.description,
+        lessonIds: [appliedGeneticsTutorial03.id],
+        lessons: 1,
+        duration: appliedGeneticsTutorial03.duration?.estimatedStudyMinutes ?? null,
+        topics: appliedGeneticsTutorial03.sections.map(section => section.title)
       },
     ]
   },

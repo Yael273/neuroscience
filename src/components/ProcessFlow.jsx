@@ -1,8 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { ArrowLeft, BookOpen, Check, CircleHelp, FileText, Flag } from "lucide-react";
 import "../styles/process-flow.css";
-import AppliedGeneticsLecture4Demo from "./AppliedGeneticsLecture4Demo";
-
+import { isolateLtr } from "../utils/bidi";
 
 const icons = [BookOpen, FileText, CircleHelp, Flag];
 
@@ -23,13 +22,13 @@ export default function ProcessFlow({ block }) {
   if (block?.static) {
     return (
       <section className="process-flow process-flow--static" dir="rtl" aria-label={block?.title || "שלבי הפתרון"}>
-        <h4 className="process-flow-title">{block?.title || "שלבי הפתרון"}</h4>
+        <h4 className="process-flow-title">{isolateLtr(block?.title || "שלבי הפתרון")}</h4>
         <ol className="process-flow-list">
           {steps.map((step, index) => (
             <li key={index}>
-              <strong>{step.title || `שלב ${index + 1}`}</strong>
+              <strong>{isolateLtr(step.title || `שלב ${index + 1}`)}</strong>
               {(step.description || step.text) && (step.description || step.text) !== step.title && (
-                <span>{step.description || step.text}</span>
+                <span>{isolateLtr(step.description || step.text)}</span>
               )}
             </li>
           ))}
@@ -77,14 +76,6 @@ export default function ProcessFlow({ block }) {
             );
           })}
         </div>
-        {block?.interactiveDemo === "applied-genetics-lecture04" && (
-          <AppliedGeneticsLecture4Demo
-            step={steps[activeStep]}
-            stepIndex={activeStep}
-            kind={block.demoKind || "aflp"}
-          />
-        )}
-
 
         {/* ניווט מינימלי, ללא כרטיס הסבר כפול, הרחבה, פס או הפעלה אוטומטית. */}
         <div className="process-flow-current">

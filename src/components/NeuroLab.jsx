@@ -506,11 +506,13 @@ function Msp() {
 
 /* ---------------------------------------------------------------- quiz: identify (optionally from a picture) */
 
-function Quiz({ choices = [], items = [] }) {
+// Choices are shared by all items, unless an item brings its own.
+function Quiz({ choices: shared = [], items = [] }) {
   const [i, setI] = useState(0);
   const [answers, setAnswers] = useState({});
   const item = items[i];
   if (!item) return null;
+  const choices = item.choices || shared;
   const right = [].concat(item.answer);
   const picked = answers[i];
   const done = Object.keys(answers).length;

@@ -51,7 +51,7 @@ function wrap(run) {
   const body = run.slice(lead.length);
   const core = trimEnd(body);
   const tail = body.slice(core.length);
-  if (!/[A-Za-z\d\u0370-\u03FF]/.test(core)) return run;
+  if (!/[A-Za-z\d\u0370-\u03FF¼½¾⅓⅔]/.test(core)) return run;
 
   const bad = firstUnbalanced(core);
   if (bad >= 0) return lead + wrap(core.slice(0, bad)) + core[bad] + wrap(core.slice(bad + 1)) + tail;
@@ -61,7 +61,9 @@ function wrap(run) {
   const rest = num && core.slice(num[0].length);
   if (num && !UNIT.test(rest) && /^(?:\(.*|\S+|[A-Za-z][A-Za-z .&'’-]*)$/.test(rest)) return lead + num[0] + wrap(rest) + tail;
 
-  return lead + LRI + core + PDI + tail;
+  // A short formula stays on one line: "P = Nd / (Na + Nb)".
+  const line = core.length <= 24 && /[=×<>≤≥]/.test(core) ? core.replace(/ /g, "\u00a0") : core;
+  return lead + LRI + line + PDI + tail;
 }
 
 export const isolateLtr = (text) => String(text ?? "").replace(/[\u200e\u200f]/g, "").replace(RUN, (run, at, all) =>

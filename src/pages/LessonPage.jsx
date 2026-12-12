@@ -52,6 +52,8 @@ import geneticsLecture06 from "../data/lessons/genetics-lecture06.json";
 import geneticsTutorial05 from "../data/lessons/genetics-tutorial05.json";
 import geneticsTutorial06 from "../data/lessons/genetics-tutorial06.json";
 import appliedGeneticsLecture04 from "../data/lessons/applied-genetics-lecture04.json";
+import appliedGeneticsTutorial02 from "../data/lessons/applied-genetics-tutorial02.json";
+import appliedGeneticsTutorial03 from "../data/lessons/applied-genetics-tutorial03.json";
 
 
 import { Rich } from "../components/labKit";
@@ -109,6 +111,8 @@ const lessonMap = {
   [geneticsTutorial05.id]: geneticsTutorial05,
   [geneticsTutorial06.id]: geneticsTutorial06,
   [appliedGeneticsLecture04.id]: appliedGeneticsLecture04,
+  [appliedGeneticsTutorial02.id]: appliedGeneticsTutorial02,
+  [appliedGeneticsTutorial03.id]: appliedGeneticsTutorial03,
 };
 
 // A question's source is either plain text or { presentation, pages }.

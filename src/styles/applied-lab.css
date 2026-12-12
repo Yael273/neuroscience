@@ -1,0 +1,72 @@
+/* Interactive applied-genetics models. The shell comes from genetics-lab.css and imaging-lab.css. */
+.alab-gel { width: 100%; justify-self: center; }
+.alab-gel svg { max-height: none; }
+
+/* Clickable repeats inside a long sequence */
+.alab-seq { padding: 14px; background: #fff; border: 1px solid #e3ebe6; border-radius: 12px; font: 14px/2 ui-monospace, Consolas, monospace; color: #4d6358; word-break: break-all; }
+.alab-seq button { display: inline; padding: 2px 3px; border: 2px solid #257de0; border-radius: 5px; background: #eaf3fd; color: #163c2b; font: inherit; font-weight: 700; line-height: 1.5; cursor: pointer; white-space: normal; word-break: break-all; }
+.alab-seq button.is-on { background: #0b5f35; border-color: #0b5f35; color: #fff; }
+.alab-seq button:focus-visible { outline: 3px solid #9ed9b6; outline-offset: 2px; }
+
+.alab-table { width: 100%; border-collapse: collapse; background: #fff; font-size: 15px; }
+.alab-table th, .alab-table td { padding: 9px 12px; text-align: right; border-bottom: 1px solid #e6eee9; white-space: nowrap; }
+.alab-table thead th { background: #f1f5f3; font-size: 13px; color: #4d6358; white-space: normal; }
+.alab-table tr.is-bad td, .alab-table tr.is-bad th { background: #fff4e8; color: #5a2a0c; }
+
+/* Two lanes of bands that switch on and off */
+.alab-lanes { display: flex; justify-content: center; gap: 12px; }
+.alab-lane { display: flex; flex-direction: column; width: 92px; padding: 4px 8px 8px; background: #edf1ef; border: 1px solid #cfdcd5; border-radius: 8px; }
+.alab-lane > b { text-align: center; color: #163c2b; }
+.alab-lane button { height: 26px; padding: 0; display: grid; align-items: center; border: 0; background: none; cursor: pointer; }
+.alab-lane i { display: block; height: 4px; border-radius: 2px; background: #d8e1dc; }
+.alab-lane .is-shared i { height: 9px; background: #0b8a63; }
+.alab-lane .is-only i { height: 9px; background: #f47230; }
+.alab-lane button:focus-visible { outline: 3px solid #9ed9b6; outline-offset: -2px; border-radius: 4px; }
+
+.alab-primer { display: flex; flex-direction: column; gap: 6px; padding: 12px; background: #fff; border: 1px solid #e3ebe6; border-radius: 12px; font: 13px/1.6 ui-monospace, Consolas, monospace; color: #4d6358; }
+.alab-primer span { overflow-wrap: anywhere; }
+.alab-primer span + span { text-align: right; }
+.alab-primer u { text-decoration: none; color: #257de0; font-weight: 700; }
+.alab-primer b { padding: 0 3px; border-radius: 4px; background: #f47230; color: #10261b; }
+
+.alab-reads { display: flex; flex-direction: column; gap: 10px; }
+.alab-reads > div { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; font-size: 14px; color: #4d6358; }
+.alab-reads code { display: flex; gap: 5px; }
+.alab-reads code b { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 8px; font: 700 16px ui-monospace, Consolas, monospace; }
+
+.alab-var { display: flex; height: 30px; border-radius: 8px; overflow: hidden; gap: 2px; }
+.alab-var span { display: grid; place-items: center; min-width: 4px; color: #fff; font-size: 13px; font-weight: 700; flex-basis: 0; }
+
+/* Haplotype counters */
+.alab-hap { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.alab-hap > div { display: flex; flex-direction: column; align-items: center; gap: 5px; padding: 10px; background: #fff; border: 1px solid #e3ebe6; border-radius: 12px; }
+.alab-hap small { font-size: 12.5px; color: #4d6358; }
+.alab-step { display: flex; align-items: center; gap: 10px; }
+.alab-step em { min-width: 24px; text-align: center; font-style: normal; font-size: 20px; font-weight: 800; color: #163c2b; }
+.alab-step button { width: 34px; height: 34px; border: 1px solid #cfdcd5; border-radius: 50%; background: #fff; color: #0b5f35; font-size: 18px; font-weight: 700; cursor: pointer; }
+.alab-step button:disabled { opacity: .35; cursor: default; }
+
+/* Families drawn as pairs of chromosomes */
+.alab-family { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px; }
+.alab-family > span { font-size: 22px; font-weight: 700; color: #4d6358; }
+.alab-kids { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.alab-pair { display: flex; flex-direction: column; gap: 4px; align-items: center; padding: 10px 12px; background: #fff; border: 2px solid #cfdcd5; border-radius: 12px; }
+.alab-pair.is-sick { border-color: #f47230; background: #fff6ef; }
+.alab-pair small { font-size: 13px; font-weight: 700; color: #2a4338; text-align: center; }
+.alab-pair.is-sick small { color: #9a3412; }
+.alab-chrom { display: flex; align-items: center; gap: 6px; padding: 2px 0; font-weight: 700; font-size: 14px; color: #163c2b; }
+.alab-chrom i { width: 34px; height: 4px; border-radius: 2px; background: #163c2b; }
+.alab-chrom b { width: 16px; text-align: center; }
+.alab-chrom b.is-low { color: #257de0; }
+.alab-chrom button { min-width: 40px; min-height: 32px; border: 1px solid #0b5f35; border-radius: 8px; background: #e9f8ef; color: #0b5f35; font: inherit; cursor: pointer; }
+.alab-chrom button:focus-visible, .alab-step button:focus-visible { outline: 3px solid #9ed9b6; outline-offset: 2px; }
+
+.alab-loci { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+.alab-loci > div { display: flex; flex-direction: column; gap: 4px; padding: 10px 14px; background: #fff; border: 1px solid #e3ebe6; border-radius: 12px; font-size: 14px; color: #2a4338; }
+.alab-loci .glab-slider { min-width: 0; }
+
+@media (max-width: 640px) {
+  .alab-kids { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .alab-table th, .alab-table td { padding: 8px; font-size: 14px; }
+  .alab .ilab-side > .ilab-fig { max-width: 100%; }
+}
