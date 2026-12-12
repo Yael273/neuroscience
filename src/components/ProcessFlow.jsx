@@ -1,8 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { ArrowLeft, BookOpen, Check, CircleHelp, FileText, Flag } from "lucide-react";
 import "../styles/process-flow.css";
-import NeuroStepDemo from "./NeuroStepDemo";
-import MRIStepDemo from "./MRIStepDemo";
 import AppliedGeneticsLecture4Demo from "./AppliedGeneticsLecture4Demo";
 
 
@@ -79,27 +77,12 @@ export default function ProcessFlow({ block }) {
             );
           })}
         </div>
-        {block?.interactiveDemo === "neuro4" && (
-          <NeuroStepDemo
-            step={steps[activeStep]}
-            stepIndex={activeStep}
-            totalSteps={steps.length}
-            title={block.title}
-            kind={block.demoKind || "flow"}
-          />
-        )}
-
-
         {block?.interactiveDemo === "applied-genetics-lecture04" && (
           <AppliedGeneticsLecture4Demo
             step={steps[activeStep]}
             stepIndex={activeStep}
             kind={block.demoKind || "aflp"}
           />
-        )}
-
-        {block?.interactiveDemo === "mri" && (
-          <MRIStepDemo step={steps[activeStep]} stepIndex={activeStep} kind={block.demoKind || "image"} />
         )}
 
 

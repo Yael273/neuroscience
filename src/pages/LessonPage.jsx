@@ -39,9 +39,12 @@ import appliedGeneticsLecture03 from "../data/lessons/applied-genetics-lecture03
 import geneticsLecture03 from "../data/lessons/genetics-lecture03.json";
 import geneticsLecture04 from "../data/lessons/genetics-lecture04.json";
 import neuroLesson04 from "../data/lessons/neuro-lesson04.json";
+import neuroLesson05 from "../data/lessons/neuro-lesson05.json";
 import neuro4Practice from "../data/lessons/neuro4-interactive-practice.json";
 import brainImaging5 from "../data/lessons/brain-imaging-lecture05.json";
 import brainImaging6 from "../data/lessons/brain-imaging-lecture06.json";
+import brainImaging7 from "../data/lessons/brain-imaging-lecture07.json";
+import brainImaging8 from "../data/lessons/brain-imaging-lecture08.json";
 import geneticsTutorial4 from "../data/lessons/genetics-tutorial04.json";
 import geneticsStudyGuide from "../data/lessons/genetics-study-guide-site-ready.json";
 import geneticsLecture05 from "../data/lessons/genetics-lecture05.json";
@@ -51,6 +54,8 @@ import geneticsTutorial06 from "../data/lessons/genetics-tutorial06.json";
 import appliedGeneticsLecture04 from "../data/lessons/applied-genetics-lecture04.json";
 
 
+import { Rich } from "../components/labKit";
+import { assetUrl } from "../utils/assetUrl";
 import "../styles/interactive-summary.css";
 
 
@@ -91,9 +96,12 @@ const lessonMap = {
   [geneticsLecture03.id]: geneticsLecture03,
   [geneticsLecture04.id]: geneticsLecture04,
   [neuroLesson04.id]: neuroLesson04,
+  [neuroLesson05.id]: neuroLesson05,
   [neuro4Practice.id]: neuro4Practice,
   [brainImaging5.id]: brainImaging5,
   [brainImaging6.id]: brainImaging6,
+  [brainImaging7.id]: brainImaging7,
+  [brainImaging8.id]: brainImaging8,
   [geneticsTutorial4.id]: geneticsTutorial4,
   [geneticsStudyGuide.id]: geneticsStudyGuide,
   [geneticsLecture05.id]: geneticsLecture05,
@@ -102,6 +110,13 @@ const lessonMap = {
   [geneticsTutorial06.id]: geneticsTutorial06,
   [appliedGeneticsLecture04.id]: appliedGeneticsLecture04,
 };
+
+// A question's source is either plain text or { presentation, pages }.
+function sourceText(source) {
+  if (typeof source !== "object") return source;
+  const pages = source.pages || [];
+  return `${pages.length > 1 ? "שקופיות" : "שקופית"} ${pages.join(", ")}`;
+}
 
 export default function LessonPage({
   onBack, studyProgress, lessonId, subjectName,
@@ -177,7 +192,7 @@ export default function LessonPage({
               {lesson.concepts.map(c => (
                 <article key={c.term} className="study-card">
                   <h2 dir="right">{c.term}</h2>
-                  <p>{c.definition}</p>
+                  <p><Rich text={c.definition} /></p>
                 </article>
               ))}
             </div>
@@ -212,11 +227,11 @@ export default function LessonPage({
                     <div className="eyebrow">
                       שאלה {index + 1} מתוך {lesson.quiz.length} · {q.type === 'multiple' ? 'בחירה מרובה' : 'בחירה יחידה'}
                     </div>
-                    <h2>{q.question}</h2>
+                    <h2><Rich text={q.question} /></h2>
                     {q.image && (
                       <img
                         className="quiz-figure"
-                        src={q.image}
+                        src={assetUrl(q.image)}
                         alt="איור מתוך צילום שאלת הבוחן: MSP ביחס לנפח המוח"
                       />
                     )}
@@ -252,7 +267,7 @@ export default function LessonPage({
                             />
     
                             <span>
-                              {String.fromCharCode(1488 + i)}. {option}
+                              {String.fromCharCode(1488 + i)}. <Rich text={option} />
                             </span>
                           </label>
                         );
@@ -297,15 +312,13 @@ export default function LessonPage({
     
                             <p>
                               התשובה הנכונה:{" "}
-                              {q.correctAnswers
-                                .map(i => q.options[i])
-                                .join(" / ")}
+                              <Rich text={q.correctAnswers.map(i => q.options[i]).join(" / ")} />
                             </p>
                           </>
                         )}
     
-                        <p>{q.explanation}</p>
-                        <small>מקור: {q.source}</small>
+                        <p><Rich text={q.explanation} /></p>
+                        {q.source && <small>מקור: {sourceText(q.source)}</small>}
                       </div>
                     )}
     

@@ -1,0 +1,108 @@
+/* Interactive neuroanatomy models (NeuroLab.jsx). The shell (.glab) comes from genetics-lab.css. */
+
+/* Lesion map */
+.nlab-paths { display: flex; flex-direction: column; gap: 8px; }
+.nlab-path { padding: 10px 12px; background: #fff; border: 1px solid #e3ebe6; border-radius: 12px; display: flex; flex-direction: column; gap: 8px; }
+.nlab-path.is-hit { border-color: #f0b48a; background: #fffaf5; }
+.nlab-path-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; font-size: 15px; color: #163c2b; }
+.nlab-tag { font-size: 13px; font-weight: 700; padding: 2px 10px; border-radius: 999px; background: #e3f6ea; color: #0b5f35; }
+.nlab-tag--warn { background: #ffe8d6; color: #9a3412; }
+.nlab-stops { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px; align-items: stretch; }
+.nlab-stops li {
+  position: relative; display: flex; flex-direction: column; justify-content: center; gap: 1px;
+  padding: 4px 10px; border-radius: 8px; background: #f1f5f3; color: #2a4338; font-size: 13px; line-height: 1.35;
+}
+.nlab-stops li + li::before { content: "←"; position: absolute; inset-inline-start: -11px; top: 50%; transform: translateY(-50%); font-size: 11px; color: #8a9a92; }
+.nlab-stops li + li { margin-inline-start: 8px; }
+.nlab-stops li small { font-size: 11px; color: #5b7066; }
+.nlab-stops li.is-cross { background: #fff; border: 1px dashed #9db3a7; color: #4d6358; }
+.nlab-stops li.is-cut { background: #c2410c; color: #fff; font-weight: 700; }
+.nlab-stops li.is-cut small { color: #ffe8d6; }
+
+/* Figures */
+.nlab-figure { margin: 0; display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 12px 18px; align-items: center; }
+.nlab-figure svg { width: 100%; height: auto; display: block; background: #fff; border: 1px solid #e3ebe6; border-radius: 12px; }
+.nlab-blood { transition: d .3s; }
+.nlab-key { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: #2a4338; }
+.nlab-key li { display: flex; align-items: center; gap: 8px; }
+.nlab-key i { flex: none; width: 14px; height: 14px; border-radius: 3px; border: 1px solid rgba(0, 0, 0, .15); }
+@media (max-width: 640px) { .nlab-figure { grid-template-columns: 1fr; } }
+
+.nlab-facts { margin: 0; display: grid; gap: 6px; }
+.nlab-facts div { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 10px; padding: 8px 12px; background: #fff; border: 1px solid #e3ebe6; border-radius: 10px; }
+.nlab-facts dt { font-weight: 800; color: #163c2b; font-size: 14px; }
+.nlab-facts dd { margin: 0; font-size: 14px; line-height: 1.65; color: #2a4338; }
+
+/* CSF flow */
+.nlab-flow { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; align-items: stretch; }
+.nlab-room {
+  flex: 1 1 110px; min-width: 0; display: flex; flex-direction: column; gap: 2px; justify-content: center;
+  padding: 10px; border-radius: 12px; background: #e8f3fb; border: 2px solid #b9d8ee; font-size: 14px; color: #163c2b;
+  transition: transform .25s, background .25s;
+}
+.nlab-room small { font-size: 12px; color: #4d6358; }
+.nlab-room em { font-style: normal; font-size: 12px; font-weight: 800; color: #9a3412; }
+.nlab-room.is-big { background: #ffe8d6; border-color: #f0a37a; transform: scale(1.04); }
+.nlab-twin { display: flex; gap: 4px; margin-bottom: 4px; }
+.nlab-twin b { flex: 1; font-size: 11px; padding: 2px 4px; border-radius: 6px; background: #e8f3fb; border: 1px solid #b9d8ee; text-align: center; }
+.nlab-twin b.is-big { background: #ffd2b0; border-color: #f0a37a; }
+.nlab-gate {
+  flex: 0 1 92px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+  padding: 4px; font-size: 11px; color: #5b7066; text-align: center; line-height: 1.3;
+}
+.nlab-gate-mark { font-size: 18px; color: #3a6fb0; }
+.nlab-gate.is-blocked { color: #9a3412; font-weight: 700; }
+.nlab-gate.is-blocked .nlab-gate-mark { color: #c2410c; font-size: 22px; }
+@media (max-width: 640px) {
+  .nlab-flow { flex-direction: column; }
+  .nlab-room, .nlab-gate { flex: none; }
+  .nlab-gate { flex-direction: row; gap: 8px; font-size: 13px; }
+  .nlab-gate:not(.is-blocked) .nlab-gate-mark { transform: rotate(-90deg); }
+  .nlab-room.is-big { transform: none; }
+}
+.nlab-timer { display: flex; flex-direction: column; gap: 8px; }
+.nlab-timer p { margin: 0; font-size: 14px; line-height: 1.7; color: #2a4338; }
+
+/* Neural tube */
+.nlab-tube { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 12px 18px; }
+.nlab-tube figure { margin: 0; display: flex; flex-direction: column; gap: 6px; }
+.nlab-tube svg { width: 100%; height: auto; background: #fff; border: 1px solid #e3ebe6; border-radius: 12px; }
+.nlab-tube figcaption { font-size: 13px; color: #4d6358; }
+.nlab-zip { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 10px; background: #fff; border: 1px solid #e3ebe6; border-radius: 12px; }
+.nlab-zip i { width: 46px; height: 7px; border-radius: 4px; background: repeating-linear-gradient(90deg, #f3d0a8 0 20px, transparent 20px 26px, #f3d0a8 26px 46px); }
+.nlab-zip i.is-closed { background: #9b8bd6; }
+.nlab-zip i.is-open-bad { background: repeating-linear-gradient(90deg, #e8590c 0 20px, transparent 20px 26px, #e8590c 26px 46px); }
+.nlab-zip-end { font-size: 11px; color: #5b7066; }
+@media (max-width: 640px) { .nlab-tube { grid-template-columns: 1fr; } }
+
+/* Vesicles */
+.nlab-ves { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 14px; align-items: start; }
+.nlab-ves-tube { display: flex; flex-direction: column; align-items: center; gap: 3px; }
+.nlab-ves-tube button {
+  width: 100%; min-height: 44px; border: 2px solid transparent; border-radius: 22px; color: #10261b;
+  font: inherit; font-size: 13px; font-weight: 700; cursor: pointer;
+}
+.nlab-ves-tube button.is-on { border-color: #163c2b; box-shadow: 0 0 0 2px #fff inset; }
+.nlab-ves-tube button:focus-visible { outline: 3px solid #9ed9b6; outline-offset: 2px; }
+.nlab-ves-cord { width: 34%; padding: 18px 0 6px; border-radius: 0 0 12px 12px; background: #a8784e; color: #fff; font-size: 11px; text-align: center; }
+.nlab-ves-card { padding: 12px 14px; background: #fff; border: 1px solid #e3ebe6; border-radius: 12px; }
+.nlab-ves-card h5 { margin: 0 0 6px; font-size: 17px; color: #163c2b; text-align: right; }
+.nlab-ves-card p { margin: 4px 0 0; font-size: 14px; line-height: 1.7; color: #2a4338; }
+@media (max-width: 560px) { .nlab-ves { grid-template-columns: 1fr; } }
+
+/* Network */
+.nlab-net svg { max-height: 220px; }
+.nlab-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 8px; }
+.nlab-stats div { display: flex; flex-direction: column; gap: 2px; padding: 10px 14px; background: #fff; border: 1px solid #e3ebe6; border-radius: 12px; }
+.nlab-stats small { font-size: 12px; color: #5b7066; }
+.nlab-stats b { font-size: 24px; color: #163c2b; }
+
+/* Quiz */
+.nlab-quiz-top { display: flex; justify-content: space-between; font-size: 13px; color: #5b7066; font-weight: 700; }
+.nlab-quiz-img { margin: 0; background: #f6f4ee; border: 1px solid #e3ebe6; border-radius: 12px; overflow: hidden; }
+.nlab-quiz-img img { display: block; width: 100%; max-height: 380px; object-fit: contain; }
+.nlab-quiz-q { margin: 0; font-size: 16px; line-height: 1.7; color: #163c2b; font-weight: 700; }
+.nlab-quiz-choices button.is-right { background: #2f9e44; border-color: #2f9e44; color: #fff; font-weight: 700; opacity: 1; }
+.nlab-quiz-choices button.is-wrong { background: #c2410c; border-color: #c2410c; color: #fff; opacity: 1; }
+.nlab-quiz-choices button:disabled { cursor: default; }
+.nlab-quiz-choices button:disabled:not(.is-right):not(.is-wrong) { opacity: .55; }

@@ -1,5 +1,6 @@
 import React, { useMemo, useState } from "react";
 import { CheckCircle2, RotateCcw } from "lucide-react";
+import { Rich } from "./labKit";
 
 // Create questions from the lesson's existing concepts.
 function createQuestions(concepts) {
@@ -72,7 +73,7 @@ export default function ConceptQuiz({ concepts = [] }) {
                             שאלה {index + 1} מתוך {questions.length}
                         </div>
 
-                        <h2>{q.question}</h2>
+                        <h2><Rich text={q.question} /></h2>
 
                         <div className="options-list">
                             {q.options.map((option, i) => {

@@ -2,941 +2,870 @@
   "id": "neuro4-interactive-practice",
   "subjectId": "neuro",
   "type": "tutorial",
-  "title": "תרגול אינטראקטיבי — מבטים, אונות, חתכי מוח ודגם מוח",
-  "description": "תרגול חזותי מבוסס על מודול האנטומיה הכללית ועל מצגת Brain Slices. בכל נושא מופיעה תמונת מקור לשיוך מבנים, הסבר קצר ושאלת בדיקה.",
+  "title": "תרגול — אונות המוח, חתכי מוח ודגם מוח",
+  "description": "חריצים וגבולות, ארבע האונות והאונה הלימבית עם התפקידים, ותרגול זיהוי על חתכי המוח ודגם המוח של הקורס.",
   "number": 4,
   "duration": {
-    "estimatedStudyMinutes": null
+    "estimatedStudyMinutes": 60
   },
   "sections": [
     {
-      "id": "neuro4-pr-01",
-      "title": "כיווני התמצאות במוח: Anterior, Posterior, Dorsal, Ventral",
-      "summary": "לפני שמזהים אונה או חריץ צריך להתמצא במבט על המוח: לטרלי הוא מבט מן הצד, מדיאלי מציג את המשטח הפנימי, ובשקופית מוצגים צירי הכיוון הבסיסיים.",
+      "id": "neuro-pr-01",
+      "title": "מה רואים במבט לטרלי ומה במבט מדיאלי?",
+      "shortTitle": "שני המבטים",
       "slidePages": [
         2,
         3
       ],
-      "details": [
-        {
-          "term": "Lateral view",
-          "explanation": "מבט מן הצד החיצוני על ההמיספרה."
-        },
-        {
-          "term": "Medial view",
-          "explanation": "מבט על הצד הפנימי של ההמיספרה."
-        },
-        {
-          "term": "Anterior / Posterior",
-          "explanation": "קדמי / אחורי."
-        },
-        {
-          "term": "Dorsal / Ventral",
-          "explanation": "גבי־עליון / גחוני־תחתון בקירוב במבטי המוח המוצגים."
-        }
-      ],
-      "visualBlocks": [
-        {
-          "type": "image",
-          "title": "מוח במבט לטרלי וצירי כיוון",
-          "src": "images/neuro4/anatomy-slide-02.webp",
-          "alt": "מוח במבט לטרלי וצירי כיוון",
-          "caption": "מוח במבט לטרלי וצירי כיוון — מתוך מצגת מודול אנטומי, עמוד 2"
-        },
-        {
-          "type": "image",
-          "title": "מוח במבט מדיאלי",
-          "src": "images/neuro4/anatomy-slide-03.webp",
-          "alt": "מוח במבט מדיאלי",
-          "caption": "מוח במבט מדיאלי — מתוך מצגת מודול אנטומי, עמוד 3"
-        }
-      ],
-      "check": {
-        "question": "באיזה מבט רואים בבירור את קורפוס קלוסום על פני המשטח הפנימי?",
-        "options": [
-          "Medial",
-          "Lateral בלבד",
-          "Inferior בלבד"
+      "bottomLine": "**מבט לטרלי** (מהצד) מראה את ארבע האונות, את ה־central sulcus ואת ה־lateral sulcus. **מבט מדיאלי** (חתך באמצע) מראה את ה־corpus callosum, החדרים, גזע המוח והאונה הלימבית.",
+      "table": {
+        "title": "מה נראה היכן",
+        "columns": [
+          "",
+          "לטרלי",
+          "מדיאלי"
         ],
-        "correctAnswer": 0,
-        "explanation": "Corpus callosum מודגם בבירור במבט על המשטח המדיאלי של ההמיספרה."
-      }
-    },
-    {
-      "id": "neuro4-pr-02",
-      "title": "אונות המוח: היררכיה של ארבע האונות והמערכת הלימבית",
-      "summary": "במבט לטרלי מציגים ארבע אונות עיקריות: פרונטלית, פאריטלית, טמפורלית ואוקסיפיטלית. במבט מדיאלי רואים גם מבנים של המערכת הלימבית, המוצגת במצגת בהקשר של \"אונה חמישית\".",
-      "slidePages": [
-        2,
-        3,
-        5,
-        6,
-        21,
-        22,
-        23
-      ],
-      "details": [
-        {
-          "term": "Frontal lobe",
-          "explanation": "קדמית לחריץ המרכזי; קשורה בין היתר לתכנון ותנועה."
-        },
-        {
-          "term": "Parietal lobe",
-          "explanation": "מאחורי החריץ המרכזי; קשורה לתחושה ולהתמצאות מרחבית."
-        },
-        {
-          "term": "Temporal lobe",
-          "explanation": "מתחת ל־Lateral sulcus; קשורה לשמיעה ולעיבוד מתקדם."
-        },
-        {
-          "term": "Occipital lobe",
-          "explanation": "חלק אחורי של המוח הגדול; קשורה לראייה."
-        },
-        {
-          "term": "Limbic system / lobe",
-          "explanation": "מערכת מבנים הקשורה לרגש, למוטיבציה וללמידה וזיכרון."
-        }
-      ],
-      "visualBlocks": [
-        {
-          "type": "image",
-          "title": "ארבע האונות במבט לטרלי",
-          "src": "images/neuro4/anatomy-slide-02.webp",
-          "alt": "ארבע האונות במבט לטרלי",
-          "caption": "ארבע האונות במבט לטרלי — מתוך מצגת מודול אנטומי, עמוד 2"
-        },
-        {
-          "type": "image",
-          "title": "אונות ומבנים במבט מדיאלי",
-          "src": "images/neuro4/anatomy-slide-03.webp",
-          "alt": "אונות ומבנים במבט מדיאלי",
-          "caption": "אונות ומבנים במבט מדיאלי — מתוך מצגת מודול אנטומי, עמוד 3"
-        },
-        {
-          "type": "comparison",
-          "title": "התמצאות מהירה",
-          "columns": [
-            "אונה",
-            "מיקום ביחס למבנים"
+        "rows": [
+          [
+            "חריצים",
+            "Central sulcus (of Rolando), lateral sulcus (Sylvian fissure), preoccipital notch",
+            "Cingulate, parietooccipital ו־calcarine sulcus, והקצה העליון של ה־central sulcus"
           ],
-          "rows": [
-            [
-              "Frontal",
-              "קדמית ל־Central sulcus"
-            ],
-            [
-              "Parietal",
-              "אחורית ל־Central sulcus"
-            ],
-            [
-              "Temporal",
-              "מתחת ל־Lateral sulcus"
-            ],
-            [
-              "Occipital",
-              "בחלק האחורי"
-            ]
+          [
+            "מבנים פנימיים",
+            "",
+            "Corpus callosum, lamina terminalis, interventricular foramen, cerebral aqueduct, חדר רביעי, דיאנצפלון (דופן החדר השלישי)"
+          ],
+          [
+            "גזע המוח וצרבלום",
+            "נראים מתחת לאונות",
+            "Midbrain, pons, medulla; vermis והמיספרה צרבלרית"
           ]
+        ]
+      },
+      "slides": [
+        {
+          "src": "/images/neuro-practice/m-02.jpg",
+          "slide": 2,
+          "alt": "מבט לטרלי"
+        },
+        {
+          "src": "/images/neuro-practice/m-03.jpg",
+          "slide": 3,
+          "alt": "מבט מדיאלי"
         }
       ],
       "check": {
-        "question": "איזו אונה ממוקמת מתחת ל־Lateral sulcus?",
+        "question": "באיזה מבט רואים את ה־calcarine sulcus?",
         "options": [
-          "Temporal",
-          "Parietal",
-          "Occipital"
+          "מדיאלי",
+          "לטרלי",
+          "באף אחד"
         ],
         "correctAnswer": 0,
-        "explanation": "האונה הטמפורלית ממוקמת מתחת לחריץ הלטרלי."
+        "explanation": "ה־calcarine sulcus נמצא בצד המדיאלי של האונה האוקסיפיטלית."
       }
     },
     {
-      "id": "neuro4-pr-03",
-      "title": "חריצים ומבנים חיצוניים: Central, Lateral ו־Parieto-occipital sulci",
-      "summary": "החריצים המרכזיים עוזרים לתחום אונות ולזהות אזורי תפקוד: Central sulcus מפריד בין אזורים פרונטליים ופאריטליים, Lateral sulcus מפריד חלקים טמפורליים מאזורים מעליהם, ו־Parieto-occipital sulcus בולט במיוחד במבט מדיאלי.",
+      "id": "neuro-pr-02",
+      "title": "לפי מה מחלקים את הקורטקס לאונות?",
+      "shortTitle": "חלוקה לאונות",
       "slidePages": [
-        4,
         5,
         6
       ],
-      "details": [
+      "bottomLine": "הקורטקס מחולק ל־**4 אונות** שקרויות על שם **עצמות הגולגולת** שמעליהן. הגבולות קשורים **במידה מסוימת** לחריצים עיקריים. נהוג להוסיף את **האונה הלימבית** כאונה חמישית.",
+      "table": {
+        "title": "הגבולות העיקריים",
+        "columns": [
+          "חריץ",
+          "מפריד בין"
+        ],
+        "rows": [
+          [
+            "Interhemispheric (longitudinal) fissure",
+            "שתי ההמיספרות"
+          ],
+          [
+            "Central sulcus",
+            "האונה הפרונטלית והפאריטלית"
+          ],
+          [
+            "Lateral sulcus (Sylvian)",
+            "האונה הטמפורלית לבין הפרונטלית והפאריטלית"
+          ],
+          [
+            "Parietooccipital sulcus",
+            "האונה הפאריטלית והאוקסיפיטלית (במבט מדיאלי)"
+          ],
+          [
+            "Cingulate sulcus",
+            "תוחם את האונה הלימבית מלמעלה"
+          ]
+        ]
+      },
+      "pitfall": "החלוקה לאונות אינה חלוקה תפקודית מדויקת: מערכות כמו ראייה ושמיעה יושבות לפי אונות, אבל תפקודים רבים מאורגנים **מעבר** לגבולות האונות.",
+      "slides": [
         {
-          "term": "Central sulcus",
-          "explanation": "גבול מרכזי בין האונה הפרונטלית לפאריטלית."
+          "src": "/images/neuro-practice/m-05.jpg",
+          "slide": 5,
+          "alt": "ארבע האונות"
         },
         {
-          "term": "Lateral / Sylvian sulcus",
-          "explanation": "החריץ המפריד בין האונה הטמפורלית לבין אזורים פרונטליים ופאריטליים."
-        },
-        {
-          "term": "Parieto-occipital sulcus",
-          "explanation": "חריץ סמוך לגבול בין האונות הפאריטלית לאוקסיפיטלית, בולט במבט המדיאלי."
-        },
-        {
-          "term": "Longitudinal fissure",
-          "explanation": "החריץ המפריד בין שתי ההמיספרות הצרברליות."
-        }
-      ],
-      "visualBlocks": [
-        {
-          "type": "image",
-          "title": "מיפוי חריצים מרכזיים על פני המוח",
-          "src": "images/neuro4/anatomy-slide-06.webp",
-          "alt": "מיפוי חריצים מרכזיים על פני המוח",
-          "caption": "מיפוי חריצים מרכזיים על פני המוח — מתוך מצגת מודול אנטומי, עמוד 6"
+          "src": "/images/neuro-practice/m-06.jpg",
+          "slide": 6,
+          "alt": "החריצים המרכזיים"
         }
       ],
       "check": {
-        "question": "איזה חריץ מפריד בין האונה הפרונטלית לפאריטלית?",
+        "question": "איזה חריץ מפריד בין הקורטקס המוטורי לסומטוסנסורי?",
         "options": [
           "Central sulcus",
           "Lateral sulcus",
           "Calcarine sulcus"
         ],
         "correctAnswer": 0,
-        "explanation": "Central sulcus משמש גבול בולט בין האונות הפרונטלית והפאריטלית."
+        "explanation": "Precentral gyrus (מוטורי) לפני ה־central sulcus, ו־postcentral gyrus (סומטוסנסורי) אחריו."
       }
     },
     {
-      "id": "neuro4-pr-04",
-      "title": "Insula ו־Opercula — אונה מוסתרת מתחת לחריץ",
-      "summary": "ה־Insula מצויה בעומק החריץ הלטרלי. חלקי האונות הפרונטלית, הפאריטלית והטמפורלית מכסים אותה מבחוץ; אזורי כיסוי אלו נקראים Opercula.",
+      "id": "neuro-pr-03",
+      "title": "איפה מסתתרת ה־insula?",
+      "shortTitle": "Insula ו־opercula",
       "slidePages": [
         7
       ],
-      "details": [
-        {
-          "term": "Insula",
-          "explanation": "רקמת קורטקס בעומק ה־Lateral sulcus."
-        },
+      "bottomLine": "ה־**insula** נמצאת בעומק ה־**lateral sulcus**. היא מוסתרת על ידי ה־**opercula** (\"מכסים\"): חלקים של האונות הפרונטלית, הפאריטלית והטמפורלית. זה המקום שבו ה־telencephalon וה־diencephalon **התמזגו** בהתפתחות.",
+      "body": [
+        "על ה־insula רואים long gyri ו־short gyri, וה־circular sulcus שמקיף אותה."
+      ],
+      "terms": [
         {
           "term": "Operculum",
-          "explanation": "חלק קורטיקלי המכסה על ה־Insula (מכסה)."
-        },
-        {
-          "term": "Short / Long gyri",
-          "explanation": "קפלי קורטקס על פני ה־Insula המוצגים באיור."
+          "definition": "\"מכסה\": החלק של כל אונה שסוכך על ה־insula."
         }
       ],
-      "visualBlocks": [
+      "slides": [
         {
-          "type": "image",
-          "title": "הסרת האופרקולה וחשיפת האינסולה",
-          "src": "images/neuro4/anatomy-slide-07.webp",
-          "alt": "הסרת האופרקולה וחשיפת האינסולה",
-          "caption": "הסרת האופרקולה וחשיפת האינסולה — מתוך מצגת מודול אנטומי, עמוד 7"
+          "src": "/images/neuro-practice/m-07.jpg",
+          "slide": 7,
+          "alt": "ה־insula וה־opercula"
         }
       ],
       "check": {
-        "question": "היכן ממוקמת ה־Insula?",
+        "question": "איזו אונה אינה שותפה לכיסוי של ה־insula לפי המצגת?",
         "options": [
-          "בעומק ה־Lateral sulcus",
-          "על פני השטח של האונה האוקסיפיטלית",
-          "בתוך החדר הרביעי"
+          "אוקסיפיטלית",
+          "פרונטלית",
+          "טמפורלית"
         ],
         "correctAnswer": 0,
-        "explanation": "האינסולה מוסתרת בעומק החריץ הלטרלי."
+        "explanation": "ה־opercula שייכים לאונות הפרונטלית, הפאריטלית והטמפורלית."
       }
     },
     {
-      "id": "neuro4-pr-05",
-      "title": "אונה פרונטלית — גבולות, אזורים ותפקודים",
-      "summary": "בתרגול מוצגים ה־Precentral gyrus וה־Prefrontal cortex, יחד עם אזורים פרה־מוטוריים ואזור ברוקה. האיורים מדגישים את הקשר בין מיקום קורטיקלי לבין תנועה רצונית, תכנון וביטוי שפה.",
+      "id": "neuro-pr-04",
+      "title": "האונה הפרונטלית: מבנה ותפקידים",
+      "shortTitle": "אונה פרונטלית",
       "slidePages": [
+        4,
         8,
         9,
         10
       ],
-      "details": [
+      "bottomLine": "מהקוטב הקדמי ועד ה־central sulcus. ארבעה תפקידים: **תנועה רצונית** (primary motor, precentral gyrus), **תיאום תנועה** (premotor), **הפקת דיבור** (Broca: opercular + triangular), ו**תכנון, מחשבה ואישיות** (prefrontal).",
+      "table": {
+        "title": "מבנים",
+        "columns": [
+          "מבט",
+          "Gyri ו־sulci"
+        ],
+        "rows": [
+          [
+            "לטרלי",
+            "Superior, middle, inferior frontal gyri; superior ו־inferior frontal sulci; precentral sulcus ו־gyrus. ה־inferior frontal gyrus מחולק ל־orbital, triangular, opercular"
+          ],
+          [
+            "מדיאלי",
+            "Superior frontal gyrus, anterior paracentral lobule, gyrus rectus, orbital gyri, olfactory bulb"
+          ]
+        ]
+      },
+      "slides": [
         {
-          "term": "Precentral gyrus / Primary motor cortex",
-          "explanation": "אזור קורטיקלי קדמי לחריץ המרכזי הקשור לתנועה רצונית."
+          "src": "/images/neuro-practice/m-04.jpg",
+          "slide": 4,
+          "alt": "ה־gyri הפרונטליים"
         },
         {
-          "term": "Premotor cortex",
-          "explanation": "משתתף בתכנון ותיאום תנועות."
+          "src": "/images/neuro-practice/m-08.jpg",
+          "slide": 8,
+          "alt": "מבט לטרלי"
         },
         {
-          "term": "Prefrontal cortex",
-          "explanation": "קשור לתכנון, בקרה וקבלת החלטות."
+          "src": "/images/neuro-practice/m-09.jpg",
+          "slide": 9,
+          "alt": "מבט מדיאלי"
         },
         {
-          "term": "Broca’s area",
-          "explanation": "באזורים מסוימים של הג׳יירוס הפרונטלי התחתון; קשור להפקת שפה."
-        }
-      ],
-      "visualBlocks": [
-        {
-          "type": "image",
-          "title": "האונה הפרונטלית במבט לטרלי",
-          "src": "images/neuro4/anatomy-slide-08.webp",
-          "alt": "האונה הפרונטלית במבט לטרלי",
-          "caption": "האונה הפרונטלית במבט לטרלי — מתוך מצגת מודול אנטומי, עמוד 8"
-        },
-        {
-          "type": "image",
-          "title": "האונה הפרונטלית במבט מדיאלי",
-          "src": "images/neuro4/anatomy-slide-09.webp",
-          "alt": "האונה הפרונטלית במבט מדיאלי",
-          "caption": "האונה הפרונטלית במבט מדיאלי — מתוך מצגת מודול אנטומי, עמוד 9"
-        },
-        {
-          "type": "image",
-          "title": "פונקציות מרכזיות של האונה הפרונטלית",
-          "src": "images/neuro4/anatomy-slide-10.webp",
-          "alt": "פונקציות מרכזיות של האונה הפרונטלית",
-          "caption": "פונקציות מרכזיות של האונה הפרונטלית — מתוך מצגת מודול אנטומי, עמוד 10"
+          "src": "/images/neuro-practice/m-10.jpg",
+          "slide": 10,
+          "alt": "תפקידים"
         }
       ],
       "check": {
-        "question": "איזה אזור קשור לתנועה רצונית?",
+        "question": "אילו חלקים של ה־inferior frontal gyrus מרכיבים את Broca's area?",
         "options": [
-          "Primary motor cortex",
-          "Primary visual cortex",
-          "Cisterna magna"
+          "Opercular ו־triangular",
+          "Orbital בלבד",
+          "Precentral gyrus"
         ],
         "correctAnswer": 0,
-        "explanation": "הקורטקס המוטורי הראשוני נמצא ב־Precentral gyrus."
+        "explanation": "בשקופית 10: Broca's area = opercular + triangular IFG."
       }
     },
     {
-      "id": "neuro4-pr-06",
-      "title": "אונה פאריטלית — תחושה, אינטגרציה וקשב",
-      "summary": "המצגת מדגישה את ה־Postcentral gyrus, ה־Superior/Inferior parietal lobules ואזורי האסוציאציה. תפקודים מרכזיים הם תחושה סומטית, אינטגרציה סנסורית והתמצאות וקשב במרחב.",
+      "id": "neuro-pr-05",
+      "title": "האונה הפאריטלית: מבנה ותפקידים",
+      "shortTitle": "אונה פאריטלית",
       "slidePages": [
         11,
         12,
         13
       ],
-      "details": [
+      "bottomLine": "בין ה־central sulcus ל־parietooccipital sulcus. תפקידים: **תחושה גופנית** (primary somatosensory, postcentral gyrus), **אינטגרציה סנסורית, התמצאות במרחב וקשב**, ו**הבנת שפה** (Wernicke, בגבול עם הטמפורלית).",
+      "table": {
+        "title": "מבנים",
+        "columns": [
+          "מבט",
+          "Gyri ו־sulci"
+        ],
+        "rows": [
+          [
+            "לטרלי",
+            "Postcentral sulcus ו־gyrus, superior parietal lobule, intraparietal sulcus, inferior parietal lobule = supramarginal gyrus + angular gyrus"
+          ],
+          [
+            "מדיאלי",
+            "Posterior paracentral lobule, precuneus, והגבולות: parietooccipital sulcus, cingulate sulcus (marginal branch), subparietal sulcus"
+          ]
+        ]
+      },
+      "slides": [
         {
-          "term": "Postcentral gyrus",
-          "explanation": "מכיל את הקורטקס הסומטוסנסורי הראשוני."
+          "src": "/images/neuro-practice/m-11.jpg",
+          "slide": 11,
+          "alt": "מבט לטרלי"
         },
         {
-          "term": "Inferior parietal lobule",
-          "explanation": "כולל בין היתר את ה־Supramarginal ואת ה־Angular gyrus."
+          "src": "/images/neuro-practice/m-12.jpg",
+          "slide": 12,
+          "alt": "מבט מדיאלי"
         },
         {
-          "term": "Spatial orientation / Attention",
-          "explanation": "תפקודים פאריטליים הקשורים לייצוג מרחב ולניתוב קשב."
-        }
-      ],
-      "visualBlocks": [
-        {
-          "type": "image",
-          "title": "מבנים באונה הפאריטלית במבט לטרלי",
-          "src": "images/neuro4/anatomy-slide-11.webp",
-          "alt": "מבנים באונה הפאריטלית במבט לטרלי",
-          "caption": "מבנים באונה הפאריטלית במבט לטרלי — מתוך מצגת מודול אנטומי, עמוד 11"
-        },
-        {
-          "type": "image",
-          "title": "האונה הפאריטלית במבט מדיאלי",
-          "src": "images/neuro4/anatomy-slide-12.webp",
-          "alt": "האונה הפאריטלית במבט מדיאלי",
-          "caption": "האונה הפאריטלית במבט מדיאלי — מתוך מצגת מודול אנטומי, עמוד 12"
-        },
-        {
-          "type": "image",
-          "title": "פונקציות האונה הפאריטלית",
-          "src": "images/neuro4/anatomy-slide-13.webp",
-          "alt": "פונקציות האונה הפאריטלית",
-          "caption": "פונקציות האונה הפאריטלית — מתוך מצגת מודול אנטומי, עמוד 13"
+          "src": "/images/neuro-practice/m-13.jpg",
+          "slide": 13,
+          "alt": "תפקידים"
         }
       ],
       "check": {
-        "question": "היכן נמצא הקורטקס הסומטוסנסורי הראשוני?",
+        "question": "איזה מבנה הוא חלק מה־inferior parietal lobule?",
         "options": [
-          "Postcentral gyrus",
-          "Precentral gyrus",
-          "Fusiform gyrus"
+          "Angular gyrus",
+          "Precuneus",
+          "Precentral gyrus"
         ],
         "correctAnswer": 0,
-        "explanation": "ה־Postcentral gyrus ממוקם מיד מאחורי החריץ המרכזי."
+        "explanation": "ה־inferior parietal lobule כולל את ה־supramarginal gyrus ואת ה־angular gyrus."
       }
     },
     {
-      "id": "neuro4-pr-07",
-      "title": "אונה טמפורלית — שמיעה, הבנת שפה, ראייה גבוהה וזיכרון",
-      "summary": "המצגת מציגה ג׳יירי טמפורליים ואת האזורים הקשורים לקורטקס השמיעתי הראשוני, אסוציאציה שמיעתית, עיבוד ראייתי מתקדם, הבנת שפה ולמידה וזיכרון.",
+      "id": "neuro-pr-06",
+      "title": "האונה הטמפורלית: מבנה ותפקידים",
+      "shortTitle": "אונה טמפורלית",
       "slidePages": [
         14,
         15,
         16,
         17
       ],
-      "details": [
+      "bottomLine": "מתחת ל־lateral sulcus. ארבעה תפקידים: **שמיעה** (primary auditory ו־association), **הבנת שפה** (Wernicke), **ראייה ברמה גבוהה** (בצד התחתון, כולל fusiform), ו**למידה וזיכרון** (בצד המדיאלי).",
+      "table": {
+        "title": "מבנים",
+        "columns": [
+          "מבט",
+          "Gyri ו־sulci"
+        ],
+        "rows": [
+          [
+            "לטרלי",
+            "Superior, middle, inferior temporal gyri; superior ו־inferior temporal sulci"
+          ],
+          [
+            "מדיאלי ותחתון",
+            "Occipitotemporal gyrus (**fusiform**), occipitotemporal sulcus, collateral sulcus, lingual gyrus"
+          ]
+        ]
+      },
+      "slides": [
         {
-          "term": "Superior / Middle / Inferior temporal gyri",
-          "explanation": "שלושה ג׳יירי עיקריים הנראים על פני השטח הלטרלי."
+          "src": "/images/neuro-practice/m-14.jpg",
+          "slide": 14,
+          "alt": "מבט לטרלי"
         },
         {
-          "term": "Primary auditory cortex",
-          "explanation": "אזור שמיעתי ראשוני באונה הטמפורלית."
+          "src": "/images/neuro-practice/m-15.jpg",
+          "slide": 15,
+          "alt": "מבט מדיאלי"
         },
         {
-          "term": "Wernicke’s area",
-          "explanation": "אזור המקושר להבנת שפה במודלים הקלאסיים של עיבוד שפה."
+          "src": "/images/neuro-practice/m-16.jpg",
+          "slide": 16,
+          "alt": "תפקידים במבט לטרלי"
         },
         {
-          "term": "Fusiform gyrus",
-          "explanation": "מבנה וונטרלי הקשור לעיבוד ראייתי ברמה גבוהה, כולל זיהוי קטגוריות."
-        },
-        {
-          "term": "Learning and memory",
-          "explanation": "המצגת מציינת קשר של מבנים טמפורליים לתהליכי למידה וזיכרון."
-        }
-      ],
-      "visualBlocks": [
-        {
-          "type": "image",
-          "title": "מבנים טמפורליים במבט לטרלי",
-          "src": "images/neuro4/anatomy-slide-14.webp",
-          "alt": "מבנים טמפורליים במבט לטרלי",
-          "caption": "מבנים טמפורליים במבט לטרלי — מתוך מצגת מודול אנטומי, עמוד 14"
-        },
-        {
-          "type": "image",
-          "title": "מבט מדיאלי/ונטרלי על אזורי האונה הטמפורלית",
-          "src": "images/neuro4/anatomy-slide-15.webp",
-          "alt": "מבט מדיאלי/ונטרלי על אזורי האונה הטמפורלית",
-          "caption": "מבט מדיאלי/ונטרלי על אזורי האונה הטמפורלית — מתוך מצגת מודול אנטומי, עמוד 15"
-        },
-        {
-          "type": "image",
-          "title": "פונקציות של האונה הטמפורלית",
-          "src": "images/neuro4/anatomy-slide-16.webp",
-          "alt": "פונקציות של האונה הטמפורלית",
-          "caption": "פונקציות של האונה הטמפורלית — מתוך מצגת מודול אנטומי, עמוד 16"
-        },
-        {
-          "type": "image",
-          "title": "תפקודי עיבוד מתקדם, למידה וזיכרון",
-          "src": "images/neuro4/anatomy-slide-17.webp",
-          "alt": "תפקודי עיבוד מתקדם, למידה וזיכרון",
-          "caption": "תפקודי עיבוד מתקדם, למידה וזיכרון — מתוך מצגת מודול אנטומי, עמוד 17"
+          "src": "/images/neuro-practice/m-17.jpg",
+          "slide": 17,
+          "alt": "תפקידים במבט מדיאלי"
         }
       ],
       "check": {
-        "question": "באיזו אונה נמצא הקורטקס השמיעתי הראשוני?",
+        "question": "איפה, לפי המצגת, נמצאת ראייה ברמה גבוהה?",
         "options": [
-          "Temporal",
-          "Occipital",
-          "Frontal בלבד"
+          "בצד התחתון של האונה הטמפורלית",
+          "ב־precentral gyrus",
+          "ב־insula"
         ],
         "correctAnswer": 0,
-        "explanation": "הקורטקס השמיעתי הראשוני נמצא באונה הטמפורלית."
+        "explanation": "ה־occipitotemporal gyri (כולל fusiform) והאזור התחתון־טמפורלי עוסקים בראייה ברמה גבוהה."
       }
     },
     {
-      "id": "neuro4-pr-08",
-      "title": "אונה אוקסיפיטלית והמערכת הלימבית",
-      "summary": "האונה האוקסיפיטלית ממוקמת מאחור וקשורה בעיבוד ראייתי ראשוני; במבט המדיאלי אפשר לזהות אזורים סביב ה־Calcarine sulcus. המערכת הלימבית, המוצגת במבט המדיאלי, משתתפת בין היתר בתגובות רגשיות, הנעה ולמידה וזיכרון.",
+      "id": "neuro-pr-07",
+      "title": "האונה האוקסיפיטלית: מבנה ותפקידים",
+      "shortTitle": "אונה אוקסיפיטלית",
       "slidePages": [
         18,
         19,
-        20,
+        20
+      ],
+      "bottomLine": "בקוטב האחורי, מאחורי ה־parietooccipital sulcus. תפקיד: **ראייה**: primary visual cortex (סביב ה־**calcarine sulcus**) ו־visual association areas (עיבוד ראייה גבוה).",
+      "table": {
+        "title": "מבנים",
+        "columns": [
+          "מבט",
+          "Gyri ו־sulci"
+        ],
+        "rows": [
+          [
+            "לטרלי",
+            "Lateral occipital gyri"
+          ],
+          [
+            "מדיאלי",
+            "Cuneus (מעל ה־calcarine), lingual gyrus (מתחתיו), calcarine sulcus, occipitotemporal gyrus"
+          ]
+        ]
+      },
+      "slides": [
+        {
+          "src": "/images/neuro-practice/m-18.jpg",
+          "slide": 18,
+          "alt": "מבט לטרלי"
+        },
+        {
+          "src": "/images/neuro-practice/m-19.jpg",
+          "slide": 19,
+          "alt": "מבט מדיאלי"
+        },
+        {
+          "src": "/images/neuro-practice/m-20.jpg",
+          "slide": 20,
+          "alt": "תפקידים"
+        }
+      ],
+      "check": {
+        "question": "איזה gyrus נמצא מעל ה־calcarine sulcus?",
+        "options": [
+          "Cuneus",
+          "Lingual gyrus",
+          "Fusiform gyrus"
+        ],
+        "correctAnswer": 0,
+        "explanation": "ה־cuneus מעל וה־lingual gyrus מתחת. שניהם סביב ה־primary visual cortex."
+      }
+    },
+    {
+      "id": "neuro-pr-08",
+      "title": "האונה הלימבית: מבנה ותפקידים",
+      "shortTitle": "אונה לימבית",
+      "slidePages": [
         21,
         22,
         23
       ],
-      "details": [
+      "bottomLine": "טבעת של קורטקס סביב ה־corpus callosum במבט **מדיאלי**. החלק העליון: **תגובות רגשיות והתנהגות מונעת דחף** (cingulate gyrus). החלק התחתון: **למידה וזיכרון** (parahippocampal gyrus). ה**אמיגדלה** וה**היפוקמפוס** שייכים למערכת הלימבית.",
+      "table": {
+        "title": "מבנים",
+        "columns": [
+          "אזור",
+          "Gyri ו־sulci"
+        ],
+        "rows": [
+          [
+            "עליון",
+            "Cingulate sulcus ו־gyrus, subparietal sulcus, isthmus"
+          ],
+          [
+            "קדמי",
+            "Subcallosal area, paraterminal gyrus"
+          ],
+          [
+            "תחתון",
+            "Parahippocampal gyrus, collateral sulcus, uncus"
+          ]
+        ]
+      },
+      "slides": [
         {
-          "term": "Primary visual cortex",
-          "explanation": "קורטקס ראייתי ראשוני באזור האוקסיפיטלי, סמוך ל־Calcarine sulcus."
+          "src": "/images/neuro-practice/m-21.jpg",
+          "slide": 21,
+          "alt": "מבט מדיאלי"
         },
         {
-          "term": "Calcarine sulcus",
-          "explanation": "חריץ מדיאלי המשמש נקודת ציון לקורטקס הראייתי."
+          "src": "/images/neuro-practice/m-22.jpg",
+          "slide": 22,
+          "alt": "תפקידים"
         },
         {
-          "term": "Cingulate gyrus",
-          "explanation": "מבנה מדיאלי המשתתף ברשתות לימביות."
-        },
-        {
-          "term": "Limbic system",
-          "explanation": "קבוצת מבנים ורשתות הקשורים לרגש, להנעה ולזיכרון."
-        }
-      ],
-      "visualBlocks": [
-        {
-          "type": "image",
-          "title": "האונה האוקסיפיטלית במבט לטרלי",
-          "src": "images/neuro4/anatomy-slide-18.webp",
-          "alt": "האונה האוקסיפיטלית במבט לטרלי",
-          "caption": "האונה האוקסיפיטלית במבט לטרלי — מתוך מצגת מודול אנטומי, עמוד 18"
-        },
-        {
-          "type": "image",
-          "title": "האונה האוקסיפיטלית במבט מדיאלי",
-          "src": "images/neuro4/anatomy-slide-19.webp",
-          "alt": "האונה האוקסיפיטלית במבט מדיאלי",
-          "caption": "האונה האוקסיפיטלית במבט מדיאלי — מתוך מצגת מודול אנטומי, עמוד 19"
-        },
-        {
-          "type": "image",
-          "title": "תפקודים חזותיים",
-          "src": "images/neuro4/anatomy-slide-20.webp",
-          "alt": "תפקודים חזותיים",
-          "caption": "תפקודים חזותיים — מתוך מצגת מודול אנטומי, עמוד 20"
-        },
-        {
-          "type": "image",
-          "title": "האונה הלימבית",
-          "src": "images/neuro4/anatomy-slide-21.webp",
-          "alt": "האונה הלימבית",
-          "caption": "האונה הלימבית — מתוך מצגת מודול אנטומי, עמוד 21"
-        },
-        {
-          "type": "image",
-          "title": "מבנים של המערכת הלימבית",
-          "src": "images/neuro4/anatomy-slide-23.webp",
-          "alt": "מבנים של המערכת הלימבית",
-          "caption": "מבנים של המערכת הלימבית — מתוך מצגת מודול אנטומי, עמוד 23"
+          "src": "/images/neuro-practice/m-23.jpg",
+          "slide": 23,
+          "alt": "המערכת הלימבית מלמטה: אמיגדלה והיפוקמפוס"
         }
       ],
       "check": {
-        "question": "מהו תפקיד מרכזי של האונה האוקסיפיטלית?",
+        "question": "לאיזו פונקציה קשור ה־parahippocampal gyrus לפי המצגת?",
         "options": [
-          "עיבוד חזותי",
-          "הפרשת CSF",
-          "ניקוז ורידי של הקרומים"
+          "למידה וזיכרון",
+          "תנועה רצונית",
+          "שמיעה"
         ],
         "correctAnswer": 0,
-        "explanation": "האונה האוקסיפיטלית מזוהה במיוחד עם עיבוד ראייתי."
+        "explanation": "החלק התחתון של האונה הלימבית קשור ללמידה וזיכרון, והחלק העליון לתגובות רגשיות."
       }
     },
     {
-      "id": "neuro4-pr-09",
-      "title": "חתכי מוח — זיהוי מישור הסריקה",
-      "summary": "המצגת Brain Slices מבוססת בעיקר על תמונות חתכים ללא תוויות. בתרגול מתמקדים תחילה במישור: חתך סגיטלי לאורך קדימה–אחורה, קורונלי המפריד קדמי–אחורי, ואקסיאלי/הוריזונטלי המציג מבט מלמעלה או מלמטה.",
+      "id": "neuro-pr-09",
+      "title": "תרגול: איזו אונה?",
+      "shortTitle": "תרגול אונות",
+      "slidePages": [
+        10,
+        13,
+        16,
+        17,
+        20,
+        22
+      ],
+      "bottomLine": "לפני שממשיכים לחתכים, כדאי לוודא שהקשר **אונה ← תפקיד** יושב. Wernicke מופיעה במצגת גם אצל הפאריטלית וגם אצל הטמפורלית: היא בגבול ביניהן.",
+      "visual": {
+        "type": "lab",
+        "widget": "quiz",
+        "title": "לאיזו אונה זה שייך?",
+        "lead": "בחרי אונה לכל תפקיד או מבנה.",
+        "choices": [
+          "פרונטלית",
+          "פאריטלית",
+          "טמפורלית",
+          "אוקסיפיטלית",
+          "לימבית"
+        ],
+        "items": [
+          {
+            "q": "Broca's area: הפקת דיבור",
+            "answer": 0,
+            "why": "Opercular ו־triangular של ה־inferior frontal gyrus."
+          },
+          {
+            "q": "Postcentral gyrus: קורטקס סומטוסנסורי ראשוני",
+            "answer": 1,
+            "why": "מיד אחרי ה־central sulcus."
+          },
+          {
+            "q": "Primary auditory cortex",
+            "answer": 2,
+            "why": "באונה הטמפורלית, סמוך ל־lateral sulcus."
+          },
+          {
+            "q": "Calcarine sulcus והקורטקס החזותי הראשוני",
+            "answer": 3,
+            "why": "בצד המדיאלי של האונה האוקסיפיטלית."
+          },
+          {
+            "q": "Cingulate gyrus: תגובות רגשיות והתנהגות מונעת דחף",
+            "answer": 4,
+            "why": "החלק העליון של האונה הלימבית."
+          },
+          {
+            "q": "Wernicke's area: הבנת שפה",
+            "answer": [
+              1,
+              2
+            ],
+            "why": "היא בגבול הטמפורו־פאריטלי, והמצגת מסמנת אותה בשתי האונות."
+          },
+          {
+            "q": "Prefrontal cortex: תכנון, מחשבה ואישיות",
+            "answer": 0,
+            "why": "החלק הקדמי של האונה הפרונטלית."
+          },
+          {
+            "q": "Fusiform gyrus: ראייה ברמה גבוהה",
+            "answer": 2,
+            "why": "ה־occipitotemporal gyrus בצד התחתון של האונה הטמפורלית."
+          },
+          {
+            "q": "התמצאות במרחב וקשב",
+            "answer": 1,
+            "why": "אזורי האסוציאציה הסנסוריים של האונה הפאריטלית."
+          },
+          {
+            "q": "Precentral gyrus: תנועה רצונית",
+            "answer": 0,
+            "why": "הקורטקס המוטורי הראשוני, לפני ה־central sulcus."
+          }
+        ]
+      },
+      "table": {
+        "title": "טבלת סיכום",
+        "columns": [
+          "אונה",
+          "תפקידים"
+        ],
+        "rows": [
+          [
+            "פרונטלית",
+            "Primary motor, premotor, Broca, prefrontal (תכנון, מחשבה, אישיות)"
+          ],
+          [
+            "פאריטלית",
+            "Primary somatosensory, אינטגרציה סנסורית, התמצאות במרחב וקשב, Wernicke"
+          ],
+          [
+            "טמפורלית",
+            "שמיעה, Wernicke, ראייה ברמה גבוהה, למידה וזיכרון"
+          ],
+          [
+            "אוקסיפיטלית",
+            "Primary visual ו־visual association"
+          ],
+          [
+            "לימבית",
+            "תגובות רגשיות והתנהגות מונעת דחף; למידה וזיכרון"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "neuro-pr-10",
+      "title": "איך מזהים מישור חיתוך בתמונה?",
+      "shortTitle": "תרגול מישורי חיתוך",
       "slidePages": [
         2,
         3,
-        4,
         5,
-        6,
         7,
-        8,
         9,
-        10,
         11
       ],
-      "details": [
-        {
-          "term": "Sagittal",
-          "explanation": "חתך לאורך ציר קדמי–אחורי; בחתך מדיאלי נראים מבני קו אמצע."
-        },
-        {
-          "term": "Coronal",
-          "explanation": "חתך אנכי המאפשר להשוות את שתי ההמיספרות."
-        },
-        {
-          "term": "Axial / Horizontal",
-          "explanation": "חתך אופקי יחסית; מאפשר לראות היקף קורטיקלי ומבנים פנימיים במישור רוחבי."
-        },
-        {
-          "term": "התבוננות לפני זיהוי",
-          "explanation": "מזהים קו אמצע, סימטריה, חדרים, צרבלום ומבני גזע מוח לפני זיהוי מבנה ספציפי."
-        }
-      ],
-      "visualBlocks": [
-        {
-          "type": "image",
-          "title": "דוגמה לחתך סגיטלי מן המצגת",
-          "src": "images/neuro4/slices-slide-02.webp",
-          "alt": "דוגמה לחתך סגיטלי מן המצגת",
-          "caption": "דוגמה לחתך סגיטלי מן המצגת — מתוך מצגת חתכים ודגם מוח, עמוד 2"
-        },
-        {
-          "type": "image",
-          "title": "דוגמה לחתך קורונלי מן המצגת",
-          "src": "images/neuro4/slices-slide-03.webp",
-          "alt": "דוגמה לחתך קורונלי מן המצגת",
-          "caption": "דוגמה לחתך קורונלי מן המצגת — מתוך מצגת חתכים ודגם מוח, עמוד 3"
-        },
-        {
-          "type": "image",
-          "title": "חתך קורונלי: סימטריה ושני צדדים",
-          "src": "images/neuro4/slices-slide-07.webp",
-          "alt": "חתך קורונלי: סימטריה ושני צדדים",
-          "caption": "חתך קורונלי: סימטריה ושני צדדים — מתוך מצגת חתכים ודגם מוח, עמוד 7"
-        },
-        {
-          "type": "comparison",
-          "title": "איך מזהים מישור?",
-          "columns": [
-            "מישור",
-            "סימן עזר"
-          ],
-          "rows": [
-            [
-              "Sagittal",
-              "מבני קו אמצע לאורך קדימה–אחורה"
-            ],
-            [
-              "Coronal",
-              "שתי המיספרות במבט מלפנים/מאחור"
-            ],
-            [
-              "Axial",
-              "חתך רוחבי של אזורים פנימיים"
-            ]
-          ]
-        }
-      ],
-      "check": {
-        "question": "מהו המישור שבו רואים שתי המיספרות במבט חזיתי של פרוסת מוח?",
-        "options": [
-          "Coronal",
-          "Sagittal midline",
-          "Lateral view ללא חיתוך"
+      "bottomLine": "**סגיטלי:** המיספרה אחת בצורת פרופיל, עם צרבלום וגזע מוח מאחור. **קורונלי:** שתי המיספרות זו לצד זו, עם האונות הטמפורליות בצדדים. **אקסיאלי:** אליפסה סגורה, קדימה למעלה ואחורה למטה.",
+      "table": {
+        "title": "רמזים לזיהוי",
+        "columns": [
+          "מישור",
+          "מה מחפשים"
         ],
-        "correctAnswer": 0,
-        "explanation": "חתך קורונלי חוצה את המוח במישור רוחבי אנכי ובדרך כלל מציג שתי המיספרות."
-      }
+        "rows": [
+          [
+            "סגיטלי",
+            "צורת פרופיל; הצרבלום וגזע המוח בצד אחד; ההמיספרה השנייה לא נראית"
+          ],
+          [
+            "קורונלי",
+            "ימין ושמאל סימטריים; האונות הטמפורליות תלויות למטה; ה־interhemispheric fissure למעלה"
+          ],
+          [
+            "אקסיאלי",
+            "ה־interhemispheric fissure בשני הקצוות של האליפסה (מלפנים ומאחור); פרונטלי למעלה בתמונה"
+          ]
+        ],
+        "caption": "בתמונות האלה החומר הלבן כהה והחומר האפור בהיר. הצבע נובע מהצביעה ואינו קוד קבוע."
+      },
+      "visual": {
+        "type": "lab",
+        "widget": "quiz",
+        "title": "איזה מישור חיתוך?",
+        "lead": "חתכי המוח מהמצגת, אחד אחרי השני. החליטי לפי הצורה, ואז בדקי את הרמז.",
+        "choices": [
+          "סגיטלי",
+          "קורונלי",
+          "אקסיאלי"
+        ],
+        "items": [
+          {
+            "img": "/images/neuro-practice/s-02.jpg",
+            "alt": "חתך מוח צבוע לזיהוי, פריט 1",
+            "answer": 0,
+            "why": "רואים המיספרה אחת בפרופיל, עם הצרבלום וגזע המוח מצד אחד. זה חתך סגיטלי."
+          },
+          {
+            "img": "/images/neuro-practice/s-07.jpg",
+            "alt": "חתך מוח צבוע לזיהוי, פריט 2",
+            "answer": 1,
+            "why": "שתי המיספרות זו לצד זו, החדרים הלטרליים והחדר השלישי באמצע, והפונס למטה: קורונלי, ברמת התלמוס וההיפוקמפוס."
+          },
+          {
+            "img": "/images/neuro-practice/s-09.jpg",
+            "alt": "חתך מוח צבוע לזיהוי, פריט 3",
+            "answer": 2,
+            "why": "אליפסה עם האונות הפרונטליות למעלה, הצרבלום למטה וה־midbrain במרכז: אקסיאלי."
+          },
+          {
+            "img": "/images/neuro-practice/s-11.jpg",
+            "alt": "חתך מוח צבוע לזיהוי, פריט 4",
+            "answer": 1,
+            "why": "סימטרי ימין–שמאל, עם הקרניים הקדמיות של החדרים הלטרליים והקצוות של האונות הטמפורליות מנותקים למטה: קורונלי, קדמי יותר."
+          },
+          {
+            "img": "/images/neuro-practice/s-03.jpg",
+            "alt": "חתך מוח צבוע לזיהוי, פריט 5",
+            "answer": 1,
+            "why": "שתי ההמיספרות מלמעלה והצרבלום מתחתן, עם חללי החדרים הלטרליים: קורונלי, אחורי."
+          },
+          {
+            "img": "/images/neuro-practice/s-10.jpg",
+            "alt": "חתך מוח צבוע לזיהוי, פריט 6",
+            "answer": 2,
+            "why": "פרונטלי למעלה, אונות טמפורליות בצדדים וצרבלום למטה: אקסיאלי נמוך."
+          }
+        ]
+      },
+      "slides": [
+        {
+          "src": "/images/neuro-practice/s-02.jpg",
+          "slide": 2,
+          "alt": "חתך 1"
+        },
+        {
+          "src": "/images/neuro-practice/s-03.jpg",
+          "slide": 3,
+          "alt": "חתך 2"
+        },
+        {
+          "src": "/images/neuro-practice/s-05.jpg",
+          "slide": 5,
+          "alt": "חתכים 3–4"
+        },
+        {
+          "src": "/images/neuro-practice/s-07.jpg",
+          "slide": 7,
+          "alt": "חתכים 5–6"
+        },
+        {
+          "src": "/images/neuro-practice/s-09.jpg",
+          "slide": 9,
+          "alt": "חתך 7"
+        },
+        {
+          "src": "/images/neuro-practice/s-11.jpg",
+          "slide": 11,
+          "alt": "חתך 8"
+        }
+      ]
     },
     {
-      "id": "neuro4-pr-10",
-      "title": "חתכי מוח — מתקדמים מהמבנים החיצוניים אל החללים",
-      "summary": "כדי לקרוא חתך נכון, עדיף להיעזר ברמזים אנטומיים אמינים ולא לנסות לזהות מבנה לפי הגוון הכתום של הצביעה. מחפשים תחילה היקף קורטיקלי, חומר לבן, חללים מרכזיים ומבנים תת־קורטיקליים.",
+      "id": "neuro-pr-11",
+      "title": "איך יודעים באיזו רמה עבר החתך הקורונלי?",
+      "shortTitle": "רמת החתך הקורונלי",
       "slidePages": [
         3,
-        4,
         7,
-        8,
         11
       ],
-      "details": [
-        {
-          "term": "Cortex",
-          "explanation": "המעטפת האפורה החיצונית של המוח הגדול."
-        },
-        {
-          "term": "White matter",
-          "explanation": "החומר הלבן הפנימי במקומות שונים."
-        },
-        {
-          "term": "Ventricular spaces",
-          "explanation": "חללים שאינם רקמת מוח וניתן לזהותם בחתכים מסוימים."
-        },
-        {
-          "term": "הסתייגות",
-          "explanation": "המצגת אינה מתייגת כל חתך; השאלות מבוססות על זיהוי מישור ורכיבים אנטומיים רחבים ולא על סימון נקודה מדויקת שלא מופיעה במקור."
-        }
-      ],
-      "visualBlocks": [
-        {
-          "type": "process",
-          "title": "שיטת פענוח חתך — ארבע תחנות",
-          "interactiveDemo": "neuro4",
-          "demoKind": "flow",
-          "steps": [
-            {
-              "title": "מישור",
-              "description": "קובעים האם זה חתך סגיטלי, קורונלי או אקסיאלי.",
-              "demo": {
-                "title": "תחנת זיהוי 1",
-                "items": [
-                  "מישור החתך",
-                  "קו האמצע",
-                  "קורטקס חיצוני",
-                  "חללי חדרים"
-                ],
-                "highlight": 0,
-                "footnote": ""
-              },
-              "keywords": [
-                "קורונלי",
-                "סגיטלי",
-                "אקסיאלי"
-              ],
-              "extraExplanation": "כדי לקרוא חתך נכון, עדיף להיעזר ברמזים אנטומיים אמינים ולא לנסות לזהות מבנה לפי הגוון הכתום של הצביעה. מחפשים תחילה היקף קורטיקלי, חומר לבן, חללים מרכזיים ומבנים תת־קורטיקליים."
-            },
-            {
-              "title": "קו אמצע",
-              "description": "מזהים את הציר הסימטרי של המוח.",
-              "demo": {
-                "title": "תחנת זיהוי 2",
-                "items": [
-                  "מישור החתך",
-                  "קו האמצע",
-                  "קורטקס חיצוני",
-                  "חללי חדרים"
-                ],
-                "highlight": 1,
-                "footnote": ""
-              },
-              "keywords": [
-                "מוח"
-              ],
-              "extraExplanation": "כדי לקרוא חתך נכון, עדיף להיעזר ברמזים אנטומיים אמינים ולא לנסות לזהות מבנה לפי הגוון הכתום של הצביעה. מחפשים תחילה היקף קורטיקלי, חומר לבן, חללים מרכזיים ומבנים תת־קורטיקליים."
-            },
-            {
-              "title": "קורטקס",
-              "description": "מאתרים את הקפלים והחומר החיצוני.",
-              "demo": {
-                "title": "תחנת זיהוי 3",
-                "items": [
-                  "מישור החתך",
-                  "קו האמצע",
-                  "קורטקס חיצוני",
-                  "חללי חדרים"
-                ],
-                "highlight": 2,
-                "footnote": ""
-              },
-              "extraExplanation": "כדי לקרוא חתך נכון, עדיף להיעזר ברמזים אנטומיים אמינים ולא לנסות לזהות מבנה לפי הגוון הכתום של הצביעה. מחפשים תחילה היקף קורטיקלי, חומר לבן, חללים מרכזיים ומבנים תת־קורטיקליים."
-            },
-            {
-              "title": "חדרים",
-              "description": "מחפשים חללים ואת יחסיהם לרקמה.",
-              "demo": {
-                "title": "תחנת זיהוי 4",
-                "items": [
-                  "מישור החתך",
-                  "קו האמצע",
-                  "קורטקס חיצוני",
-                  "חללי חדרים"
-                ],
-                "highlight": 3,
-                "footnote": ""
-              },
-              "keywords": [
-                "חדר"
-              ],
-              "extraExplanation": "כדי לקרוא חתך נכון, עדיף להיעזר ברמזים אנטומיים אמינים ולא לנסות לזהות מבנה לפי הגוון הכתום של הצביעה. מחפשים תחילה היקף קורטיקלי, חומר לבן, חללים מרכזיים ומבנים תת־קורטיקליים."
-            }
+      "bottomLine": "המבנים הנוספים מגלים את הרמה. **קדמי:** הקרניים הקדמיות של החדרים הלטרליים, האונות הטמפורליות כבר מנותקות. **אמצעי:** חדר שלישי, היפוקמפוס ופונס. **אחורי:** צרבלום מתחת להמיספרות.",
+      "table": {
+        "title": "מהקדמי לאחורי",
+        "columns": [
+          "רמה",
+          "חתך",
+          "סימנים"
+        ],
+        "rows": [
+          [
+            "קדמי",
+            "שקופית 11",
+            "קרניים קדמיות של החדרים הלטרליים ומחיצה ביניהן, קצות האונות הטמפורליות נפרדים"
+          ],
+          [
+            "אמצעי",
+            "שקופית 7",
+            "חדר שלישי באמצע, היפוקמפוס באונות הטמפורליות, הפונס למטה"
+          ],
+          [
+            "אחורי",
+            "שקופיות 3–4",
+            "הצרבלום וגזע המוח למטה, החלק האחורי של החדרים הלטרליים"
           ]
+        ]
+      },
+      "slides": [
+        {
+          "src": "/images/neuro-practice/s-11.jpg",
+          "slide": 11,
+          "alt": "קדמי"
         },
         {
-          "type": "image",
-          "title": "חתך מוח ללא תוויות לתרגול עצמאי",
-          "src": "images/neuro4/slices-slide-04.webp",
-          "alt": "חתך מוח ללא תוויות לתרגול עצמאי",
-          "caption": "חתך מוח ללא תוויות לתרגול עצמאי — מתוך מצגת חתכים ודגם מוח, עמוד 4"
+          "src": "/images/neuro-practice/s-07.jpg",
+          "slide": 7,
+          "alt": "אמצעי: ברמת התלמוס"
         },
         {
-          "type": "image",
-          "title": "חתך נוסף להשוואת המבנים הפנימיים",
-          "src": "images/neuro4/slices-slide-11.webp",
-          "alt": "חתך נוסף להשוואת המבנים הפנימיים",
-          "caption": "חתך נוסף להשוואת המבנים הפנימיים — מתוך מצגת חתכים ודגם מוח, עמוד 11"
+          "src": "/images/neuro-practice/s-04.jpg",
+          "slide": 4,
+          "alt": "אחורי: עם הצרבלום"
         }
       ],
       "check": {
-        "question": "מה עדיף לזהות ראשית לפני שיוך גרעין ספציפי בחתך?",
+        "question": "בחתך קורונלי רואים את הצרבלום מתחת לשתי ההמיספרות. איפה עבר החתך?",
         "options": [
-          "מישור וציוני דרך כלליים",
-          "צבע התמונה בלבד",
-          "השם שהכי מוכר מהכיתה"
+          "בחלק האחורי של המוח",
+          "בחלק הקדמי של המוח",
+          "אי אפשר לדעת"
         ],
         "correctAnswer": 0,
-        "explanation": "זיהוי מישור, קו אמצע וחללים מפחית בלבול."
+        "explanation": "הצרבלום יושב בחלק האחורי, מתחת לאונות האוקסיפיטליות."
       }
     },
     {
-      "id": "neuro4-pr-11",
-      "title": "דגם מוח — מבט חיצוני והשוואה בין צבעי האונות",
-      "summary": "החלק השני במצגת החתכים מציג דגם מוח המתפרק לחלקים. צבעי החלקים בדגם עוזרים לזהות אותם באותו מודל, אך אינם צבעים אנטומיים קבועים. מתרגלים תחילה זיהוי מוח גדול, צרבלום וגזע המוח.",
+      "id": "neuro-pr-12",
+      "title": "מה לומדים מדגם המוח מבחוץ?",
+      "shortTitle": "דגם מוח מבחוץ",
       "slidePages": [
-        12,
         13,
-        14
-      ],
-      "details": [
-        {
-          "term": "Cerebrum",
-          "explanation": "המוח הגדול על שתי ההמיספרות שלו."
-        },
-        {
-          "term": "Cerebellum",
-          "explanation": "המוחון, שממוקם מאחור ומתחת למוח הגדול."
-        },
-        {
-          "term": "Brainstem",
-          "explanation": "גזע המוח, המחבר את המבנים העליונים לחוט השדרה."
-        },
-        {
-          "term": "צבעי דגם",
-          "explanation": "צבעים אינם מדד אבחוני אמיתי ברקמה, אלא אמצעי הוראה במודל."
-        }
-      ],
-      "visualBlocks": [
-        {
-          "type": "image",
-          "title": "דגם מוח מורכב",
-          "src": "images/neuro4/slices-slide-13.webp",
-          "alt": "דגם מוח מורכב",
-          "caption": "דגם מוח מורכב — מתוך מצגת חתכים ודגם מוח, עמוד 13"
-        },
-        {
-          "type": "image",
-          "title": "דגם מוח עם אונות בצבעים",
-          "src": "images/neuro4/slices-slide-14.webp",
-          "alt": "דגם מוח עם אונות בצבעים",
-          "caption": "דגם מוח עם אונות בצבעים — מתוך מצגת חתכים ודגם מוח, עמוד 14"
-        }
-      ],
-      "check": {
-        "question": "איזה מבנה נראה מאחורי גזע המוח ומתחת למוח הגדול?",
-        "options": [
-          "Cerebellum",
-          "Frontal lobe",
-          "Corpus callosum"
-        ],
-        "correctAnswer": 0,
-        "explanation": "הצרבלום ממוקם אחורית לגזע המוח ומתחת לחלק האחורי של המוח הגדול."
-      }
-    },
-    {
-      "id": "neuro4-pr-12",
-      "title": "דגם מוח מפורק — לזהות את החלקים ולשחזר מבנה",
-      "summary": "רצף השקופיות מציג פירוק הדרגתי של דגם מוח. מטרת התרגול היא להבין אילו מבנים מוסתרים כשמסתכלים על דגם חיצוני, ואיך החלקים מקבלים מיקום זה ביחס לזה בעת הרכבה מחדש.",
-      "slidePages": [
+        14,
         15,
         16,
         17,
         18,
-        19,
+        19
+      ],
+      "bottomLine": "בדגם (BS 25, 15 חלקים) צד אחד צבוע לפי אזורים: האזורים סביב ה־**central sulcus** בגווני אדום וכחול, האונה **האוקסיפיטלית** בירוק, וחלק מהאונה **הטמפורלית** בכתום. כשמסירים את החלקים העליונים מתגלים ה**חדרים הלטרליים**.",
+      "body": [
+        "כשמפרקים את הדגם לפי הסדר (שקופיות 15–19) מתקדמים מהמשטח אל העומק: ההמיספרות, החדרים הלטרליים, האזור שבין שתי ההמיספרות, הצרבלום, ולבסוף גזע המוח והמבנים העמוקים.",
+        "**תרגיל:** בכל שלב אמרי בקול איזה חלק הוסר, לאיזו אונה הוא שייך, ומה מתגלה מתחתיו."
+      ],
+      "pitfall": "הצבעים בדגם הם של היצרן. הם **לא** זהים לצבעים של האטלס במודול האונות, ולכן לא כדאי לשנן לפי צבע אלא לפי חריצים וגבולות.",
+      "slides": [
+        {
+          "src": "/images/neuro-practice/s-13.jpg",
+          "slide": 13,
+          "alt": "הדגם השלם"
+        },
+        {
+          "src": "/images/neuro-practice/s-14.jpg",
+          "slide": 14,
+          "alt": "האזורים הצבועים"
+        },
+        {
+          "src": "/images/neuro-practice/s-15.jpg",
+          "slide": 15,
+          "alt": "החלקים העליונים הוסרו"
+        },
+        {
+          "src": "/images/neuro-practice/s-19.jpg",
+          "slide": 19,
+          "alt": "הדגם מפורק"
+        }
+      ],
+      "check": {
+        "question": "כשמסירים את החלק העליון של ההמיספרות בדגם, איזה חלל מתגלה?",
+        "options": [
+          "החדרים הלטרליים",
+          "החדר הרביעי",
+          "ה־central canal"
+        ],
+        "correctAnswer": 0,
+        "explanation": "החדרים הלטרליים נמצאים בתוך ההמיספרות, מתחת לקורטקס ולחומר הלבן."
+      }
+    },
+    {
+      "id": "neuro-pr-13",
+      "title": "מה נמצא בעומק הדגם?",
+      "shortTitle": "המבנים העמוקים בדגם",
+      "slidePages": [
         20,
         21,
         22,
         23
       ],
-      "details": [
-        {
-          "term": "שכבות / חלקים חיצוניים",
-          "explanation": "מבני ההמיספרות החיצוניות המורמים מהדגם."
-        },
-        {
-          "term": "מרכז המוח",
-          "explanation": "כאשר חלקים חיצוניים מוסרים, נחשפים מבנים עמוקים יותר."
-        },
-        {
-          "term": "גזע המוח",
-          "explanation": "נשאר כציר מרכזי בחלק מהשלבים של פירוק הדגם."
-        },
-        {
-          "term": "נוהל תרגול",
-          "explanation": "משווים זוג שקופיות עוקבות ושואלים איזה חלק השתנה, ולא מסתמכים על צילום יחיד."
-        }
-      ],
-      "visualBlocks": [
-        {
-          "type": "process",
-          "title": "דגם מוח: מפרקים ומזהים מה נחשף",
-          "interactiveDemo": "neuro4",
-          "demoKind": "flow",
-          "steps": [
-            {
-              "title": "דגם מורכב",
-              "description": "מזהים את צורת המוח החיצונית.",
-              "demo": {
-                "title": "לפני הפירוק",
-                "items": [
-                  "דגם שלם",
-                  "הסרת חלקי המיספרות",
-                  "מבנים פנימיים חשופים",
-                  "גזע מוח"
-                ],
-                "highlight": 0,
-                "footnote": ""
-              },
-              "keywords": [
-                "מוח"
-              ],
-              "extraExplanation": "רצף השקופיות מציג פירוק הדרגתי של דגם מוח. מטרת התרגול היא להבין אילו מבנים מוסתרים כשמסתכלים על דגם חיצוני, ואיך החלקים מקבלים מיקום זה ביחס לזה בעת הרכבה מחדש."
-            },
-            {
-              "title": "הסרת חלקים חיצוניים",
-              "description": "החלקים הצבעוניים מורמים ונראית חלוקה פנימית.",
-              "demo": {
-                "title": "שלב פירוק 1",
-                "items": [
-                  "דגם שלם",
-                  "הסרת חלקי המיספרות",
-                  "מבנים פנימיים חשופים",
-                  "גזע מוח"
-                ],
-                "highlight": 1,
-                "footnote": ""
-              },
-              "extraExplanation": "רצף השקופיות מציג פירוק הדרגתי של דגם מוח. מטרת התרגול היא להבין אילו מבנים מוסתרים כשמסתכלים על דגם חיצוני, ואיך החלקים מקבלים מיקום זה ביחס לזה בעת הרכבה מחדש."
-            },
-            {
-              "title": "הפנים נחשף",
-              "description": "אפשר לראות את הארגון של החלקים העמוקים.",
-              "demo": {
-                "title": "שלב פירוק 2",
-                "items": [
-                  "דגם שלם",
-                  "הסרת חלקי המיספרות",
-                  "מבנים פנימיים חשופים",
-                  "גזע מוח"
-                ],
-                "highlight": 2,
-                "footnote": ""
-              },
-              "extraExplanation": "רצף השקופיות מציג פירוק הדרגתי של דגם מוח. מטרת התרגול היא להבין אילו מבנים מוסתרים כשמסתכלים על דגם חיצוני, ואיך החלקים מקבלים מיקום זה ביחס לזה בעת הרכבה מחדש."
-            },
-            {
-              "title": "זיהוי הציר המרכזי",
-              "description": "מאתרים את הגזע ואת היחסים למבנים שמסביבו.",
-              "demo": {
-                "title": "דגם מפורק",
-                "items": [
-                  "דגם שלם",
-                  "הסרת חלקי המיספרות",
-                  "מבנים פנימיים חשופים",
-                  "גזע מוח"
-                ],
-                "highlight": 3,
-                "footnote": ""
-              },
-              "extraExplanation": "רצף השקופיות מציג פירוק הדרגתי של דגם מוח. מטרת התרגול היא להבין אילו מבנים מוסתרים כשמסתכלים על דגם חיצוני, ואיך החלקים מקבלים מיקום זה ביחס לזה בעת הרכבה מחדש."
-            }
+      "bottomLine": "בעומק נשארים **גזע המוח**, **התלמוס**, **גרעיני הבסיס** (באדום) ו**מערכת החדרים** (בכחול־אפור שקוף). אחרי שמסירים את הצרבלום רואים מאחור את **רצפת החדר הרביעי**.",
+      "table": {
+        "title": "מה לחפש בכל תמונה",
+        "columns": [
+          "שקופית",
+          "מה רואים"
+        ],
+        "rows": [
+          [
+            "20",
+            "מבט אחורי: שני התלמוסים למעלה, ה־midbrain עם ה־colliculi, ורצפת החדר הרביעי בצורת מעוין"
+          ],
+          [
+            "21",
+            "מבנה אדום מוקף בסיבים: גרעיני הבסיס (lentiform) בתוך סיבי ה־internal capsule, לצד המכסה של ה־insula"
+          ],
+          [
+            "22",
+            "מבנה אדום בצורת C: ה־caudate סביב החדר הלטרלי"
+          ],
+          [
+            "23",
+            "גזע המוח והדיאנצפלון בחתך, עם תבנית החדרים"
           ]
+        ],
+        "caption": "במצגת אין תוויות לתמונות האלה. הזיהויים מבוססים על הצורה והמיקום: אמתי אותם מול הדגם במעבדה."
+      },
+      "examTip": "צורת C של ה־caudate היא אותה צורה של החדר הלטרלי שהוא עוטף. זה עוזר לזהות אותו בדגם ובחתך.",
+      "slides": [
+        {
+          "src": "/images/neuro-practice/s-20.jpg",
+          "slide": 20,
+          "alt": "גזע המוח מאחור"
         },
         {
-          "type": "image",
-          "title": "ראשית פירוק דגם מוח",
-          "src": "images/neuro4/slices-slide-15.webp",
-          "alt": "ראשית פירוק דגם מוח",
-          "caption": "ראשית פירוק דגם מוח — מתוך מצגת חתכים ודגם מוח, עמוד 15"
+          "src": "/images/neuro-practice/s-21.jpg",
+          "slide": 21,
+          "alt": "גרעיני הבסיס וה־internal capsule"
         },
         {
-          "type": "image",
-          "title": "דגם מוח עם חלקים חיצוניים בצד",
-          "src": "images/neuro4/slices-slide-18.webp",
-          "alt": "דגם מוח עם חלקים חיצוניים בצד",
-          "caption": "דגם מוח עם חלקים חיצוניים בצד — מתוך מצגת חתכים ודגם מוח, עמוד 18"
+          "src": "/images/neuro-practice/s-22.jpg",
+          "slide": 22,
+          "alt": "ה־caudate"
         },
         {
-          "type": "image",
-          "title": "החלק המרכזי של דגם המוח",
-          "src": "images/neuro4/slices-slide-20.webp",
-          "alt": "החלק המרכזי של דגם המוח",
-          "caption": "החלק המרכזי של דגם המוח — מתוך מצגת חתכים ודגם מוח, עמוד 20"
-        },
-        {
-          "type": "image",
-          "title": "החשיפה הפנימית של הדגם",
-          "src": "images/neuro4/slices-slide-22.webp",
-          "alt": "החשיפה הפנימית של הדגם",
-          "caption": "החשיפה הפנימית של הדגם — מתוך מצגת חתכים ודגם מוח, עמוד 22"
+          "src": "/images/neuro-practice/s-23.jpg",
+          "slide": 23,
+          "alt": "גזע המוח והחדרים"
         }
       ],
       "check": {
-        "question": "מה הדרך הטובה ביותר ללמוד את המבנה הפנימי של דגם מפורק?",
+        "question": "איזה מבנה בצורת C עוטף את החדר הלטרלי?",
         "options": [
-          "להשוות שלבי פירוק עוקבים ולזהות מה הוסר",
-          "לנחש לפי צבע בלבד",
-          "ללמוד רק את התצלום החיצוני"
+          "Caudate nucleus",
+          "Thalamus",
+          "Pons"
         ],
         "correctAnswer": 0,
-        "explanation": "ההשוואה בין השלבים חושפת את היחסים המרחביים בין המבנים."
+        "explanation": "ה־caudate עוקב אחרי החדר הלטרלי לאורך כל הצורה, כולל הזנב שלו באונה הטמפורלית."
       }
     }
   ],
@@ -1141,12 +1070,12 @@
       "type": "single",
       "question": "באיזה מבט רואים בבירור את קורפוס קלוסום על פני המשטח הפנימי?",
       "options": [
-        "Medial",
         "Lateral בלבד",
+        "Medial",
         "Inferior בלבד"
       ],
       "correctAnswers": [
-        0
+        1
       ],
       "explanation": "Corpus callosum מודגם בבירור במבט על המשטח המדיאלי של ההמיספרה.",
       "source": {
@@ -1162,12 +1091,12 @@
       "type": "single",
       "question": "איזו אונה ממוקמת מתחת ל־Lateral sulcus?",
       "options": [
-        "Temporal",
         "Parietal",
-        "Occipital"
+        "Occipital",
+        "Temporal"
       ],
       "correctAnswers": [
-        0
+        2
       ],
       "explanation": "האונה הטמפורלית ממוקמת מתחת לחריץ הלטרלי.",
       "source": {
@@ -1230,12 +1159,12 @@
       "type": "single",
       "question": "איזה אזור קשור לתנועה רצונית?",
       "options": [
-        "Primary motor cortex",
         "Primary visual cortex",
-        "Cisterna magna"
+        "Cisterna magna",
+        "Primary motor cortex"
       ],
       "correctAnswers": [
-        0
+        2
       ],
       "explanation": "הקורטקס המוטורי הראשוני נמצא ב־Precentral gyrus.",
       "source": {
@@ -1252,12 +1181,12 @@
       "type": "single",
       "question": "היכן נמצא הקורטקס הסומטוסנסורי הראשוני?",
       "options": [
-        "Postcentral gyrus",
         "Precentral gyrus",
+        "Postcentral gyrus",
         "Fusiform gyrus"
       ],
       "correctAnswers": [
-        0
+        1
       ],
       "explanation": "ה־Postcentral gyrus ממוקם מיד מאחורי החריץ המרכזי.",
       "source": {
@@ -1297,12 +1226,12 @@
       "type": "single",
       "question": "מהו תפקיד מרכזי של האונה האוקסיפיטלית?",
       "options": [
-        "עיבוד חזותי",
         "הפרשת CSF",
+        "עיבוד חזותי",
         "ניקוז ורידי של הקרומים"
       ],
       "correctAnswers": [
-        0
+        1
       ],
       "explanation": "האונה האוקסיפיטלית מזוהה במיוחד עם עיבוד ראייתי.",
       "source": {
@@ -1322,12 +1251,12 @@
       "type": "single",
       "question": "מהו המישור שבו רואים שתי המיספרות במבט חזיתי של פרוסת מוח?",
       "options": [
-        "Coronal",
         "Sagittal midline",
-        "Lateral view ללא חיתוך"
+        "Lateral view ללא חיתוך",
+        "Coronal"
       ],
       "correctAnswers": [
-        0
+        2
       ],
       "explanation": "חתך קורונלי חוצה את המוח במישור רוחבי אנכי ובדרך כלל מציג שתי המיספרות.",
       "source": {
@@ -1397,12 +1326,12 @@
       "type": "single",
       "question": "מה הדרך הטובה ביותר ללמוד את המבנה הפנימי של דגם מפורק?",
       "options": [
-        "להשוות שלבי פירוק עוקבים ולזהות מה הוסר",
         "לנחש לפי צבע בלבד",
-        "ללמוד רק את התצלום החיצוני"
+        "ללמוד רק את התצלום החיצוני",
+        "להשוות שלבי פירוק עוקבים ולזהות מה הוסר"
       ],
       "correctAnswers": [
-        0
+        2
       ],
       "explanation": "ההשוואה בין השלבים חושפת את היחסים המרחביים בין המבנים.",
       "source": {
@@ -1425,12 +1354,12 @@
       "type": "single",
       "question": "איזו אונה קשורה במיוחד לעיבוד סומטוסנסורי?",
       "options": [
-        "Parietal",
         "Occipital",
+        "Parietal",
         "Temporal"
       ],
       "correctAnswers": [
-        0
+        1
       ],
       "explanation": "הקורטקס הסומטוסנסורי נמצא ב־Postcentral gyrus באונה הפאריטלית.",
       "source": {
@@ -1461,12 +1390,12 @@
       "type": "single",
       "question": "מה פירוש Operculum?",
       "options": [
-        "אזור קורטקס שמכסה את האינסולה",
         "פתח של החדר הרביעי",
+        "אזור קורטקס שמכסה את האינסולה",
         "עורק בדורה"
       ],
       "correctAnswers": [
-        0
+        1
       ],
       "explanation": "ה־Opercula הם אזורי כיסוי של האינסולה.",
       "source": {
@@ -1479,19 +1408,85 @@
       "type": "single",
       "question": "מה נכון לגבי צבעי הדגם?",
       "options": [
-        "הם צבעי המחשה ולא צבעים אנטומיים קבועים",
         "כל הצרבלומים כחולים",
-        "כל האינסולות אדומות"
+        "כל האינסולות אדומות",
+        "הם צבעי המחשה ולא צבעים אנטומיים קבועים"
       ],
       "correctAnswers": [
-        0
+        2
       ],
       "explanation": "בדגם הצבע משמש לסימון חלקים ולא לתיאור הרקמה החיה.",
       "source": {
         "presentation": "module/slices",
         "pages": []
       }
+    },
+    {
+      "id": "neuro-pr-v2-q1",
+      "type": "single",
+      "question": "איזה חריץ מפריד בין האונה הפאריטלית לאוקסיפיטלית?",
+      "options": [
+        "Parietooccipital sulcus",
+        "Central sulcus",
+        "Cingulate sulcus"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "explanation": "החריץ הזה נראה היטב במבט מדיאלי.",
+      "source": "מודול, שקופית 6"
+    },
+    {
+      "id": "neuro-pr-v2-q2",
+      "type": "single",
+      "question": "ה־precuneus שייך לאיזו אונה?",
+      "options": [
+        "הפאריטלית",
+        "האוקסיפיטלית",
+        "הפרונטלית"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "explanation": "ה־precuneus נמצא במבט מדיאלי של האונה הפאריטלית, לפני ה־cuneus (שהוא אוקסיפיטלי).",
+      "source": "מודול, שקופיות 12, 19"
+    },
+    {
+      "id": "neuro-pr-v2-q3",
+      "type": "single",
+      "question": "איזה מבנה במערכת הלימבית נמצא בצד התחתון ליד ה־uncus?",
+      "options": [
+        "Cingulate gyrus",
+        "Subcallosal area",
+        "Parahippocampal gyrus"
+      ],
+      "correctAnswers": [
+        2
+      ],
+      "explanation": "ה־parahippocampal gyrus ממשיך קדימה ל־uncus. ה־cingulate gyrus נמצא מעל ה־corpus callosum.",
+      "source": "מודול, שקופית 21"
+    },
+    {
+      "id": "neuro-pr-v2-q4",
+      "type": "single",
+      "question": "בחתך רואים אליפסה עם ה־interhemispheric fissure בקצה הקדמי והאחורי. מהו המישור?",
+      "options": [
+        "סגיטלי",
+        "אקסיאלי",
+        "קורונלי"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "explanation": "בחתך אקסיאלי רואים את ה־fissure גם מלפנים וגם מאחור. בקורונלי היא נראית רק למעלה.",
+      "source": "חתכים, שקופיות 8–10"
     }
   ],
-  "quizAnswerNote": "התשובה הנכונה מופיעה מיד לאחר הבחירה; כל שאלה כוללת הסבר. בתרגול החתכים אין להסתמך על צבע הצביעה כעל קוד אנטומי קבוע."
+  "quizAnswerNote": "לכל שאלה מופיע הסבר לאחר הבחירה. במצגת החתכים והדגם אין תוויות, ולכן הזיהויים בה הם פירוש של התמונות: כדאי לאמת אותם במעבדה.",
+  "layout": "v2",
+  "shortTitle": "תרגול: אונות, חתכים ודגם",
+  "sources": [
+    "מודול אינטראקטיבי.pdf",
+    "חתכים ודגם מוח - לסטודנטים.pdf"
+  ]
 }

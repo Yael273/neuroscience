@@ -125,6 +125,37 @@
 .v2-figure img { max-width: 100%; max-height: 460px; object-fit: contain; border-radius: 10px; background: #fff; }
 .v2-figure figcaption { font-size: 13px; color: #5b7066; text-align: center; }
 
+/* Illustrations next to the explanation */
+.v2-figures { display: grid; gap: 16px; align-items: start; }
+.v2-figures--many { grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); }
+.v2-figures figure { margin: 0; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.v2-figures button {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #dce6e0;
+  border-radius: 14px;
+  background: #fff;
+  cursor: zoom-in;
+}
+.v2-figures button:hover { border-color: #11aa57; }
+.v2-figures button:focus-visible { outline: 2px solid #11aa57; outline-offset: 2px; }
+.v2-figures img { display: block; max-width: 100%; max-height: 400px; object-fit: contain; border-radius: 6px; }
+.v2-figures--many img { max-height: 280px; }
+/* An odd last figure takes the whole row, with its caption beside it. */
+@media (min-width: 760px) {
+  .v2-figures--many figure:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    gap: 16px;
+    align-items: center;
+  }
+}
+.v2-figures figcaption { font-size: 14px; line-height: 1.65; color: #4d6358; }
+.v2-figures figcaption strong { color: #163c2b; }
+
 /* ---------- Table ---------- */
 .v2-table { margin: 4px 0 0; display: flex; flex-direction: column; gap: 8px; }
 .v2-table-title { font-size: 16px; font-weight: 800; color: #163c2b; }
@@ -138,7 +169,7 @@
   border-bottom: 1px solid #e6eee9;
 }
 .v2-table thead th { background: #f1f5f3; font-size: 13px; color: #4d6358; font-weight: 700; }
-.v2-table tbody th { font-weight: 700; color: #163c2b; }
+.v2-table tbody th { min-width: 5.6em; font-weight: 700; color: #163c2b; }
 .v2-table tbody tr:last-child > * { border-bottom: 0; }
 .v2-table td { color: #2a4338; }
 .v2-cell--warn { background: #fff4e8; color: #9a3412 !important; font-weight: 700; }

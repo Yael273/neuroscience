@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useState } from "react";
+import { assetUrl } from "../utils/assetUrl";
 import "../styles/lesson-visual.css";
 
 function StaticVisual({ block }) {
@@ -6,7 +7,7 @@ function StaticVisual({ block }) {
   if (!src) return null;
   return (
     <figure className="lv-figure">
-      <img className="lv-image" src={src} alt={block.alt || block.description || block.title || "המחשה לימודית"} loading="lazy" />
+      <img className="lv-image" src={assetUrl(src)} alt={block.alt || block.description || block.title || "המחשה לימודית"} loading="lazy" />
       {(block.caption || block.description) && <figcaption>{block.caption || block.description}</figcaption>}
     </figure>
   );
@@ -31,7 +32,7 @@ function FrameSequence({ block }) {
   const src = typeof frame === "string" ? frame : frame.src;
   return (
     <div className="lv-sequence" dir="rtl">
-      <div className="lv-frame"><img src={src} alt={`${block.title || "אנימציה"}, פריים ${index + 1}`} /></div>
+      <div className="lv-frame"><img src={assetUrl(src)} alt={`${block.title || "אנימציה"}, פריים ${index + 1}`} /></div>
       <div className="lv-controls">
         <button type="button" onClick={() => setIndex(i => Math.max(0, i - 1))} disabled={index === 0}>הקודם</button>
         <button type="button" onClick={() => setPlaying(p => !p)} aria-pressed={playing}>{playing ? "עצירה ❚❚" : "הפעלה ▶"}</button>

@@ -3,259 +3,141 @@
   "subjectId": "neuro",
   "type": "lecture",
   "title": "שיעור 4 — קרומי המוח, מערכת החדרים ונוזל המוח והשדרה",
-  "description": "סיכום מפורט של 76 השקופיות: קרומי המוח, חללים פתולוגיים, מערכת החדרים, ייצור והזרמת CSF, הידרוצפלוס. כולל תרשימי תהליך מונפשים ותמונות מקוריות.",
+  "description": "שלושת קרומי המוח, קפלי ה־dura והסינוסים, המטומה אפידורלית מול סובדורלית, הרניאציה ומנינגיטיס, ארבעת החדרים, ייצור וזרימת CSF, והידרוצפלוס. כולל מודלים של דימום ושל חסימת זרימה.",
   "number": 4,
   "duration": {
-    "estimatedStudyMinutes": null
+    "estimatedStudyMinutes": 90
   },
   "sections": [
     {
-      "id": "neuro4-l-01",
-      "title": "מפת השיעור: הגנה, קרומים, חדרים ו־CSF",
-      "summary": "השיעור מורכב משני צירים עיקריים: קרומי המוח ותפקידיהם בהגנה ובייצוב; מערכת החדרים והנוזל המוחי־שדרתי (CSF), שמסייע בהגנה, בציפה ובשמירת סביבה נוזלית תקינה. בהמשך נלמד גם מה קורה כשיש דימום, דלקת או הפרעה בזרימה.",
+      "id": "neuro-l4-01",
+      "title": "איך מערכת העצבים המרכזית מוגנת?",
+      "shortTitle": "הגנה וציפה",
       "slidePages": [
-        1,
         2,
         3,
         4
       ],
-      "details": [
+      "bottomLine": "הגולגולת, עמוד השדרה ושלושה קרומים (**meninges**) מגינים על ה־CNS. הקרומים **מקבעים** את המוח לגולגולת, ושכבת ה־CSF ביניהם **מציפה** אותו: מוח של כ־1500 גרם שוקל בתוך ה־CSF רק כ־**50 גרם**.",
+      "table": {
+        "title": "שתי מטרות הקרומים",
+        "columns": [
+          "מטרה",
+          "איך"
+        ],
+        "rows": [
+          [
+            "הגנה וייצוב",
+            "קיבוע המוח לגולגולת, כך שהוא מוגבל לנוע יחד עם תנועת הראש"
+          ],
+          [
+            "ציפה",
+            "שכבת CSF בין הקרומים מפחיתה השפעה של כוחות חיצוניים, כמו כוח המשיכה"
+          ]
+        ]
+      },
+      "terms": [
         {
           "term": "Meninges",
-          "explanation": "שלוש מעטפות רקמה המקיפות את מערכת העצבים המרכזית."
-        },
-        {
-          "term": "CSF",
-          "explanation": "Cerebrospinal fluid — נוזל המוח והשדרה; נמצא בחדרי המוח ובחלל התת־עכבישי."
-        },
-        {
-          "term": "ציפה",
-          "explanation": "לפי המצגת מסת מוח של כ־1,500 גרם מפעילה בנוזל משקל אפקטיבי של כ־50 גרם, בזכות כוח הציפה."
+          "definition": "קרומי המוח: dura mater, arachnoid ו־pia mater."
         }
       ],
-      "visualBlocks": [
+      "slides": [
         {
-          "type": "image",
-          "title": "מבט על קרומי המוח",
-          "src": "images/neuro4/meninges-slide-02.webp",
-          "alt": "מבט על קרומי המוח",
-          "caption": "מבט על קרומי המוח — מתוך מצגת הרצאה 4, עמוד 2"
+          "src": "/images/neuro-lesson04/slide-03.jpg",
+          "slide": 3,
+          "alt": "מטרות הקרומים"
         },
         {
-          "type": "image",
-          "title": "המחשת התמיכה המכאנית של CSF",
-          "src": "images/neuro4/meninges-slide-04.webp",
-          "alt": "המחשת התמיכה המכאנית של CSF",
-          "caption": "המחשת התמיכה המכאנית של CSF — מתוך מצגת הרצאה 4, עמוד 4"
-        },
-        {
-          "type": "comparison",
-          "title": "מפת השיעור",
-          "columns": [
-            "קבוצה ראשית",
-            "תתי־נושאים"
-          ],
-          "rows": [
-            [
-              "קרומי המוח",
-              "Dura, Arachnoid, Pia, חללים וקפלי דורה"
-            ],
-            [
-              "מערכת החדרים",
-              "שני חדרים לאטרליים, חדר שלישי, אקוודוקט וחדר רביעי"
-            ],
-            [
-              "CSF",
-              "ייצור, זרימה, ספיגה ותפקודים"
-            ],
-            [
-              "פתולוגיה",
-              "דימומים, מנינגיטיס, הרניאציה והידרוצפלוס"
-            ]
-          ]
+          "src": "/images/neuro-lesson04/slide-04.jpg",
+          "slide": 4,
+          "alt": "המוח בתוך נוזל ובלי נוזל"
         }
       ],
       "check": {
-        "question": "מה מסביר את המשקל האפקטיבי הקטן של המוח בתוך CSF?",
+        "question": "למה המוח שוקל רק כ־50 גרם בתוך ה־CSF?",
         "options": [
-          "כוח הציפה של הנוזל",
-          "היעלמות המסה של המוח",
-          "היעדר כלי דם"
+          "כוח הציפה של הנוזל מפחית את המשקל האפקטיבי",
+          "חלק מהמוח נספג בנוזל",
+          "הקרומים נושאים את רוב מסת המוח"
         ],
         "correctAnswer": 0,
-        "explanation": "CSF מפעיל כוח ציפה ומפחית את העומס המכאני על רקמת המוח."
+        "explanation": "המסה של המוח לא משתנה. הנוזל מפעיל כוח ציפה שמפחית את המשקל האפקטיבי ואת ההשפעה של כוחות חיצוניים."
       }
     },
     {
-      "id": "neuro4-l-02",
-      "title": "שלושת קרומי המוח — היררכיה מהגולגולת פנימה",
-      "summary": "שלושת הקרומים מסודרים בשכבות מהחוץ פנימה: Dura mater החיצונית והעבה; Arachnoid mater העדינה; Pia mater הצמודה לפני השטח של המוח ולעיקוליו. CSF נמצא בחלל שבין הארכנואיד לפיה.",
+      "id": "neuro-l4-02",
+      "title": "מהם שלושת הקרומים?",
+      "shortTitle": "שלושת הקרומים",
       "slidePages": [
         5,
         6,
         7
       ],
-      "details": [
+      "bottomLine": "מבחוץ פנימה: **dura mater** (העבה והחזק, מחובר לגולגולת), **arachnoid** (דק, צמוד לצד הפנימי של ה־dura), **pia mater** (צמוד למוח ועוקב אחרי כל פיתול).",
+      "table": {
+        "title": "שלושת הקרומים",
+        "columns": [
+          "קרום",
+          "מאפיין",
+          "צמוד ל"
+        ],
+        "rows": [
+          [
+            "Dura mater",
+            "העבה והמסיבי ביותר. נקרא גם **pachymeninx** (pachy = עבה)",
+            "הצד הפנימי של הגולגולת"
+          ],
+          [
+            "Arachnoid",
+            "עדין יותר ורציף. נחשב **leptomeninges**",
+            "הצד הפנימי של ה־dura"
+          ],
+          [
+            "Pia mater",
+            "עוקב אחרי מבנה המוח. נחשב גם הוא **leptomeninges**",
+            "המוח עצמו"
+          ]
+        ]
+      },
+      "examTip": "סדר הקרומים מבחוץ פנימה: **D-A-P** (Dura, Arachnoid, Pia).",
+      "terms": [
         {
-          "term": "Dura mater / Pachymeninx",
-          "explanation": "הקרום החיצוני והעבה, מחובר לחלקה הפנימי של הגולגולת ומספק הגנה מכאנית."
-        },
-        {
-          "term": "Arachnoid mater",
-          "explanation": "קרום דמוי רשת, סמוך לדורה; מתחתיו נמצא החלל התת־עכבישי."
-        },
-        {
-          "term": "Pia mater",
-          "explanation": "קרום דקיק שצמוד למוח ועוקב אחר כל הפיתולים והחריצים."
+          "term": "Pachymeninx",
+          "definition": "השם הנוסף של ה־dura mater (pachy = עבה)."
         },
         {
           "term": "Leptomeninges",
-          "explanation": "שם משותף לארכנואיד ולפיה."
-        },
-        {
-          "term": "Subarachnoid space",
-          "explanation": "חלל תקין המכיל CSF וכלי דם, בין Arachnoid ל־Pia."
+          "definition": "הקרומים הדקים: arachnoid ו־pia."
         }
       ],
-      "visualBlocks": [
+      "slides": [
         {
-          "type": "process",
-          "title": "מתקדמים מהגולגולת אל המוח",
-          "interactiveDemo": "neuro4",
-          "demoKind": "layers",
-          "steps": [
-            {
-              "title": "גולגולת",
-              "description": "העצם מגינה מבחוץ.",
-              "demo": {
-                "title": "מהחוץ פנימה",
-                "items": [
-                  "עצם הגולגולת",
-                  "Dura mater",
-                  "Arachnoid",
-                  "Subarachnoid + CSF",
-                  "Pia mater",
-                  "מוח"
-                ],
-                "highlight": 0,
-                "footnote": ""
-              },
-              "keywords": [
-                "עצם"
-              ],
-              "extraExplanation": "שלושת הקרומים מסודרים בשכבות מהחוץ פנימה: Dura mater החיצונית והעבה; Arachnoid mater העדינה; Pia mater הצמודה לפני השטח של המוח ולעיקוליו. CSF נמצא בחלל שבין הארכנואיד לפיה."
-            },
-            {
-              "title": "Dura",
-              "description": "פוגשים את הקרום החיצוני והעבה.",
-              "demo": {
-                "title": "השכבה המסיבית",
-                "items": [
-                  "עצם הגולגולת",
-                  "Dura mater",
-                  "Arachnoid",
-                  "Subarachnoid + CSF",
-                  "Pia mater",
-                  "מוח"
-                ],
-                "highlight": 1,
-                "footnote": ""
-              },
-              "keywords": [
-                "Dura"
-              ],
-              "extraExplanation": "שלושת הקרומים מסודרים בשכבות מהחוץ פנימה: Dura mater החיצונית והעבה; Arachnoid mater העדינה; Pia mater הצמודה לפני השטח של המוח ולעיקוליו. CSF נמצא בחלל שבין הארכנואיד לפיה."
-            },
-            {
-              "title": "Arachnoid",
-              "description": "קרום דק שמתחת לדורה.",
-              "demo": {
-                "title": "ארכנואיד",
-                "items": [
-                  "עצם הגולגולת",
-                  "Dura mater",
-                  "Arachnoid",
-                  "Subarachnoid + CSF",
-                  "Pia mater",
-                  "מוח"
-                ],
-                "highlight": 2,
-                "footnote": ""
-              },
-              "keywords": [
-                "Arachnoid",
-                "דורה"
-              ],
-              "extraExplanation": "שלושת הקרומים מסודרים בשכבות מהחוץ פנימה: Dura mater החיצונית והעבה; Arachnoid mater העדינה; Pia mater הצמודה לפני השטח של המוח ולעיקוליו. CSF נמצא בחלל שבין הארכנואיד לפיה."
-            },
-            {
-              "title": "חלל תת־עכבישי",
-              "description": "כאן נמצא ה־CSF.",
-              "demo": {
-                "title": "הנוזל בחלל תקין",
-                "items": [
-                  "עצם הגולגולת",
-                  "Dura mater",
-                  "Arachnoid",
-                  "Subarachnoid + CSF",
-                  "Pia mater",
-                  "מוח"
-                ],
-                "highlight": 3,
-                "footnote": ""
-              },
-              "keywords": [
-                "CSF"
-              ],
-              "extraExplanation": "שלושת הקרומים מסודרים בשכבות מהחוץ פנימה: Dura mater החיצונית והעבה; Arachnoid mater העדינה; Pia mater הצמודה לפני השטח של המוח ולעיקוליו. CSF נמצא בחלל שבין הארכנואיד לפיה."
-            },
-            {
-              "title": "Pia",
-              "description": "הקרום העוקב אחר פני המוח.",
-              "demo": {
-                "title": "פיה צמודה לקורטקס",
-                "items": [
-                  "עצם הגולגולת",
-                  "Dura mater",
-                  "Arachnoid",
-                  "Subarachnoid + CSF",
-                  "Pia mater",
-                  "מוח"
-                ],
-                "highlight": 4,
-                "footnote": ""
-              },
-              "keywords": [
-                "Pia",
-                "מוח"
-              ],
-              "extraExplanation": "שלושת הקרומים מסודרים בשכבות מהחוץ פנימה: Dura mater החיצונית והעבה; Arachnoid mater העדינה; Pia mater הצמודה לפני השטח של המוח ולעיקוליו. CSF נמצא בחלל שבין הארכנואיד לפיה."
-            }
-          ]
+          "src": "/images/neuro-lesson04/slide-05.jpg",
+          "slide": 5,
+          "alt": "שלושת הקרומים ומאפייניהם"
         },
         {
-          "type": "image",
-          "title": "תרשים שכבות הקרומים ביחס לגולגולת ולמוח",
-          "src": "images/neuro4/meninges-slide-07.webp",
-          "alt": "תרשים שכבות הקרומים ביחס לגולגולת ולמוח",
-          "caption": "תרשים שכבות הקרומים ביחס לגולגולת ולמוח — מתוך מצגת הרצאה 4, עמוד 7"
+          "src": "/images/neuro-lesson04/slide-07.jpg",
+          "slide": 7,
+          "alt": "מיקום הקרומים מתחת לגולגולת"
         }
       ],
       "check": {
-        "question": "איזה קרום צמוד באופן הישיר ביותר לפני השטח של המוח?",
+        "question": "איזה קרום עוקב אחרי כל פיתול של הקורטקס?",
         "options": [
-          "Pia mater",
           "Dura mater",
-          "Arachnoid mater"
+          "Arachnoid",
+          "Pia mater"
         ],
-        "correctAnswer": 0,
-        "explanation": "ה־Pia עוקבת אחר הג׳יירי והסולקוסים ונצמדת למוח."
+        "correctAnswer": 2,
+        "explanation": "ה־pia צמודה ל־CNS ועוקבת אחרי כל הקונטורים שלו. ה־arachnoid נמתח מעל החריצים."
       }
     },
     {
-      "id": "neuro4-l-03",
-      "title": "Dura mater — שתי שכבות, קפלים וסינוסים",
-      "summary": "בגולגולת הדורה בנויה משכבה פריאוסטאלית ושכבה מנינגיאלית, שבדרך כלל צמודות. קפלים של השכבה המנינגיאלית מחלקים אזורים בתוך הגולגולת; כאשר נוצר מרווח בין שכבות הדורה נוצרים סינוסים ורידיים המנקזים דם.",
+      "id": "neuro-l4-03",
+      "title": "מה קורה כשה־dura מתקפלת?",
+      "shortTitle": "Dura, קפלים וסינוסים",
       "slidePages": [
         8,
         9,
@@ -264,153 +146,117 @@
         12,
         13,
         14,
-        15,
-        16
+        15
       ],
-      "details": [
+      "bottomLine": "ל־dura שתי שכבות צמודות: **periosteal** (לגולגולת) ו**meningeal**. במקומות שבהם השכבה הפנימית **מתקפלת** נוצרות מחיצות (**dural reflections**) ונפתח מרווח בין השכבות: ה**סינוסים** שמנקזים דם ורידי.",
+      "table": {
+        "title": "המחיצות",
+        "columns": [
+          "מחיצה",
+          "מפרידה בין"
+        ],
+        "rows": [
+          [
+            "Falx cerebri",
+            "שתי ההמיספרות הצרברליות"
+          ],
+          [
+            "Tentorium cerebelli",
+            "הצרבלום לבין ההמיספרות הצרברליות"
+          ],
+          [
+            "Falx cerebelli",
+            "שתי ההמיספרות של הצרבלום"
+          ]
+        ]
+      },
+      "body": [
+        "ה־dura מספקת הגנה מכנית. ברוב המקומות אין מרווח בין שתי השכבות שלה.",
+        "**הסינוסים** נוצרים רק במקומות שבהם השכבה ה־meningeal מתקפלת כלפי עצמה ומתרחקת מהשכבה ה־periosteal. ל־dura יש אספקת דם עצמאית."
+      ],
+      "terms": [
         {
-          "term": "Periosteal layer",
-          "explanation": "השכבה החיצונית של הדורה, סמוכה לעצם הגולגולת."
+          "term": "Dural reflection",
+          "definition": "קפל של השכבה הפנימית של ה־dura שמפריד בין אזורי מוח. נקרא גם dural septum."
         },
         {
-          "term": "Meningeal layer",
-          "explanation": "השכבה הפנימית של הדורה; מתקפלת ויוצרת מחיצות."
-        },
-        {
-          "term": "Falx cerebri",
-          "explanation": "קפל דורה שמפריד בין ההמיספרות הצרברליות."
-        },
-        {
-          "term": "Tentorium cerebelli",
-          "explanation": "קפל דורה המפריד בין המוח הגדול לצרבלום."
-        },
-        {
-          "term": "Falx cerebelli",
-          "explanation": "קפל דורה בין ההמיספרות הצרבלריות."
-        },
-        {
-          "term": "Dural venous sinuses",
-          "explanation": "תעלות ניקוז ורידיות הנוצרות בין שכבות הדורה באזורים מיוחדים."
-        },
-        {
-          "term": "רגישות לכאב",
-          "explanation": "הדורה מעוצבבת, בין היתר באמצעות ענפים של העצב הטריגמינלי, ורגישה לכאב."
+          "term": "סינוס ורידי",
+          "definition": "מרווח בין שתי שכבות ה־dura שמנקז דם ורידי מהמוח."
         }
       ],
-      "visualBlocks": [
+      "slides": [
         {
-          "type": "process",
-          "title": "כיצד קפל דורה יוצר סינוס ורידי?",
-          "interactiveDemo": "neuro4",
-          "demoKind": "sequence",
-          "steps": [
-            {
-              "title": "שתי שכבות צמודות",
-              "description": "ברוב האזורים שתי שכבות הדורה סמוכות.",
-              "demo": {
-                "title": "לפני הקיפול",
-                "items": [
-                  "שכבה פריאוסטאלית",
-                  "שכבה מנינגיאלית",
-                  "חלל בין השכבות"
-                ],
-                "highlight": 1,
-                "footnote": "ברוב האזורים אין חלל ממשי."
-              },
-              "keywords": [
-                "דורה"
-              ],
-              "extraExplanation": "בגולגולת הדורה בנויה משכבה פריאוסטאלית ושכבה מנינגיאלית, שבדרך כלל צמודות. קפלים של השכבה המנינגיאלית מחלקים אזורים בתוך הגולגולת; כאשר נוצר מרווח בין שכבות הדורה נוצרים סינוסים ורידיים המנקזים דם."
-            },
-            {
-              "title": "קפל בדורה",
-              "description": "השכבה המנינגיאלית מתקפלת פנימה ליצירת מחיצה.",
-              "demo": {
-                "title": "יצירת מחיצה",
-                "items": [
-                  "דורה חיצונית",
-                  "קפל Meningeal dura",
-                  "הפרדה בין אזורים"
-                ],
-                "highlight": 1,
-                "footnote": ""
-              },
-              "keywords": [
-                "דורה",
-                "מנינגיאלית"
-              ],
-              "extraExplanation": "בגולגולת הדורה בנויה משכבה פריאוסטאלית ושכבה מנינגיאלית, שבדרך כלל צמודות. קפלים של השכבה המנינגיאלית מחלקים אזורים בתוך הגולגולת; כאשר נוצר מרווח בין שכבות הדורה נוצרים סינוסים ורידיים המנקזים דם."
-            },
-            {
-              "title": "מרווח מקומי",
-              "description": "באזורי קיפול מסוימים נוצר חלל בין שכבות הדורה.",
-              "demo": {
-                "title": "תעלה ורידית",
-                "items": [
-                  "שכבה פריאוסטאלית",
-                  "סינוס ורידי",
-                  "שכבה מנינגיאלית"
-                ],
-                "highlight": 1,
-                "footnote": ""
-              },
-              "keywords": [
-                "דורה"
-              ],
-              "extraExplanation": "בגולגולת הדורה בנויה משכבה פריאוסטאלית ושכבה מנינגיאלית, שבדרך כלל צמודות. קפלים של השכבה המנינגיאלית מחלקים אזורים בתוך הגולגולת; כאשר נוצר מרווח בין שכבות הדורה נוצרים סינוסים ורידיים המנקזים דם."
-            },
-            {
-              "title": "ניקוז דם",
-              "description": "הסינוס מנקז דם ורידי מהמוח.",
-              "demo": {
-                "title": "תוצאת המבנה",
-                "items": [
-                  "ורידי המוח",
-                  "סינוס דורה",
-                  "ניקוז ורידי"
-                ],
-                "highlight": 1,
-                "footnote": ""
-              },
-              "keywords": [
-                "סינוס",
-                "מוח",
-                "וריד"
-              ],
-              "extraExplanation": "בגולגולת הדורה בנויה משכבה פריאוסטאלית ושכבה מנינגיאלית, שבדרך כלל צמודות. קפלים של השכבה המנינגיאלית מחלקים אזורים בתוך הגולגולת; כאשר נוצר מרווח בין שכבות הדורה נוצרים סינוסים ורידיים המנקזים דם."
-            }
-          ]
+          "src": "/images/neuro-lesson04/slide-08.jpg",
+          "slide": 8,
+          "alt": "שתי שכבות ה־dura"
         },
         {
-          "type": "image",
-          "title": "דוגמאות של קפלי דורה",
-          "src": "images/neuro4/meninges-slide-11.webp",
-          "alt": "דוגמאות של קפלי דורה",
-          "caption": "דוגמאות של קפלי דורה — מתוך מצגת הרצאה 4, עמוד 11"
+          "src": "/images/neuro-lesson04/slide-10.jpg",
+          "slide": 10,
+          "alt": "המרחבים בין הקרומים"
         },
         {
-          "type": "image",
-          "title": "סינוסים ורידיים בקרומי המוח",
-          "src": "images/neuro4/meninges-slide-12.webp",
-          "alt": "סינוסים ורידיים בקרומי המוח",
-          "caption": "סינוסים ורידיים בקרומי המוח — מתוך מצגת הרצאה 4, עמוד 12"
+          "src": "/images/neuro-lesson04/slide-11.jpg",
+          "slide": 11,
+          "alt": "המחיצות"
+        },
+        {
+          "src": "/images/neuro-lesson04/slide-12.jpg",
+          "slide": 12,
+          "alt": "סינוסים ב־dura"
+        },
+        {
+          "src": "/images/neuro-lesson04/slide-14.jpg",
+          "slide": 14,
+          "alt": "הסינוסים ממבט אחורי"
+        },
+        {
+          "src": "/images/neuro-lesson04/slide-15.jpg",
+          "slide": 15,
+          "alt": "הסינוסים ממבט מלמעלה"
         }
       ],
       "check": {
-        "question": "איזה מבנה מפריד בין המוח הגדול לצרבלום?",
+        "question": "איזו מחיצה מפרידה בין הצרבלום להמיספרות הצרברליות?",
         "options": [
-          "Tentorium cerebelli",
           "Falx cerebri",
-          "Corpus callosum"
+          "Tentorium cerebelli",
+          "Falx cerebelli"
         ],
-        "correctAnswer": 0,
-        "explanation": "Tentorium cerebelli הוא קפל דורה המפריד בין המוח הגדול לצרבלום."
+        "correctAnswer": 1,
+        "explanation": "ה־tentorium (\"אוהל\") פרוש מעל הצרבלום. ה־falx cerebri מפריד בין ההמיספרות."
       }
     },
     {
-      "id": "neuro4-l-04",
-      "title": "Arachnoid — חלל תת־עכבישי, ציסטרנות וספיגת CSF",
-      "summary": "הארכנואיד נמצא בין הדורה לפיה. החלל התת־עכבישי הוא חלל אמיתי המכיל CSF; סיבי Arachnoid trabeculae מחברים מבנים ותורמים לייצוב. במקומות מסוימים החלל מתרחב לציסטרנות. דרך Arachnoid villi ו־granulations ה־CSF יכול לחזור למערכת הוורידית.",
+      "id": "neuro-l4-04",
+      "title": "למה ה־dura כואבת והמוח לא?",
+      "shortTitle": "כאב וקרומים",
+      "slidePages": [
+        16
+      ],
+      "bottomLine": "המוח ושאר הקרומים **אינם רגישים לכאב**: גירוי פיזי שלהם לא מעורר תחושת כאב. ה־**dura** לעומת זאת מעוצבבת על ידי **trigeminal nerve** ורגישה לכאב, וייתכן שגירוי שלה קשור לחלק מכאבי הראש.",
+      "slides": [
+        {
+          "src": "/images/neuro-lesson04/slide-16.jpg",
+          "slide": 16,
+          "alt": "ה־dura רגישה לכאב"
+        }
+      ],
+      "check": {
+        "question": "בניתוח מוח בהרדמה מקומית אפשר לגעת בקורטקס בלי לגרום לכאב. למה?",
+        "options": [
+          "רקמת המוח אינה רגישה לכאב",
+          "ה־CSF מאלחש את המוח",
+          "הקורטקס לא מקבל קלט תחושתי"
+        ],
+        "correctAnswer": 0,
+        "explanation": "המוח אינו רגיש לכאב. בניתוח כזה מאלחשים את הקרקפת ואת ה־dura, שמעוצבבת על ידי ה־trigeminal."
+      }
+    },
+    {
+      "id": "neuro-l4-05",
+      "title": "מה נמצא מתחת ל־arachnoid?",
+      "shortTitle": "Arachnoid ו־SAS",
       "slidePages": [
         17,
         18,
@@ -419,170 +265,180 @@
         21,
         22
       ],
-      "details": [
+      "bottomLine": "בין ה־arachnoid ל־pia נמצא **subarachnoid space** מלא ב־CSF, ועוברות בו **trabeculae** שמייצבות את המוח. במקומות רחבים נוצרות **cisterns**. דרך **arachnoid villi** (ובגדולים: granulations) ה־CSF נספג לוורידים.",
+      "table": {
+        "title": "מבנים",
+        "columns": [
+          "מבנה",
+          "מה הוא"
+        ],
+        "rows": [
+          [
+            "Subarachnoid space",
+            "בין arachnoid ל־pia, מלא CSF. נראה כמו רשת קורי עכביש (arachne = עכביש)"
+          ],
+          [
+            "Arachnoid trabeculae",
+            "סיבי רקמת חיבור שחודרים ל־pia ומייצבים את המוח"
+          ],
+          [
+            "Cisterns",
+            "אזורים שבהם ה־SAS גדול במיוחד: superior (quadrigeminal), chiasmatic, cisterna magna"
+          ],
+          [
+            "Arachnoid villi",
+            "אזורי הספיגה של CSF למערכת הוורידים"
+          ],
+          [
+            "Arachnoid granulations",
+            "villi גדולים יותר"
+          ]
+        ]
+      },
+      "body": [
+        "ה־dura וה־arachnoid אינם צמודים לגמרי למוח (בניגוד ל־pia), ולכן נוצר המרחב. הדם בסינוסים **מבודד** מה־CSF: החומר עובר דרך ה־villi.",
+        "**העשרה (Møllgård et al., 2023):** החוקרים זיהו שכבה רביעית, **SLYM**, שמחלקת את ה־subarachnoid space לתאים, מווסתת את תנועת ה־CSF ומכילה תאי חיסון."
+      ],
+      "terms": [
         {
-          "term": "Arachnoid trabeculae",
-          "explanation": "סיבי רקמת חיבור דמויי קורי עכביש העוברים בארגון החלל התת־עכבישי."
+          "term": "Subarachnoid space",
+          "definition": "המרחב בין arachnoid ל־pia, שבו נמצא רוב ה־CSF."
         },
         {
-          "term": "Cisterns",
-          "explanation": "התרחבויות של ה־subarachnoid space, למשל Cisterna magna ו־quadrigeminal cistern."
+          "term": "Cistern",
+          "definition": "הרחבה של ה־subarachnoid space."
         },
         {
           "term": "Arachnoid villi",
-          "explanation": "מבנים הקשורים למעבר CSF אל הסינוסים הוורידיים."
-        },
-        {
-          "term": "Arachnoid granulations",
-          "explanation": "בליטות גדולות יותר של villi."
-        },
-        {
-          "term": "SLYM — העשרה",
-          "explanation": "שכבה תת־עכבישית המוזכרת במצגת כהעשרה ממחקר 2023, עם תפקיד אפשרי בחציצת נוזל ובפעילות חיסונית."
+          "definition": "מקומות הספיגה של CSF לסינוסים הוורידיים. הגדולים נקראים granulations."
         }
       ],
-      "visualBlocks": [
+      "slides": [
         {
-          "type": "process",
-          "title": "כיצד CSF חוזר אל מערכת הוורידים?",
-          "interactiveDemo": "neuro4",
-          "demoKind": "flow",
-          "steps": [
-            {
-              "title": "חלל תת־עכבישי",
-              "description": "CSF נמצא סביב מערכת העצבים.",
-              "demo": {
-                "title": "ספיגה: נקודת התחלה",
-                "items": [
-                  "Subarachnoid CSF",
-                  "Arachnoid villus",
-                  "סינוס ורידי"
-                ],
-                "highlight": 0,
-                "footnote": ""
-              },
-              "keywords": [
-                "CSF"
-              ],
-              "extraExplanation": "הארכנואיד נמצא בין הדורה לפיה. החלל התת־עכבישי הוא חלל אמיתי המכיל CSF; סיבי Arachnoid trabeculae מחברים מבנים ותורמים לייצוב. במקומות מסוימים החלל מתרחב לציסטרנות. דרך Arachnoid villi ו־granulations ה־CSF יכול לחזור למערכת הוורידית."
-            },
-            {
-              "title": "Arachnoid villi",
-              "description": "הנוזל עובר באזורי הספיגה.",
-              "demo": {
-                "title": "מעבר דרך villus",
-                "items": [
-                  "Subarachnoid CSF",
-                  "Arachnoid villus",
-                  "סינוס ורידי"
-                ],
-                "highlight": 1,
-                "footnote": ""
-              },
-              "keywords": [
-                "Arachnoid"
-              ],
-              "extraExplanation": "הארכנואיד נמצא בין הדורה לפיה. החלל התת־עכבישי הוא חלל אמיתי המכיל CSF; סיבי Arachnoid trabeculae מחברים מבנים ותורמים לייצוב. במקומות מסוימים החלל מתרחב לציסטרנות. דרך Arachnoid villi ו־granulations ה־CSF יכול לחזור למערכת הוורידית."
-            },
-            {
-              "title": "סינוס ורידי",
-              "description": "הנוזל חוזר למערכת הדם הוורידית.",
-              "demo": {
-                "title": "ספיגה אל הוורידים",
-                "items": [
-                  "Subarachnoid CSF",
-                  "Arachnoid villus",
-                  "סינוס ורידי"
-                ],
-                "highlight": 2,
-                "footnote": ""
-              },
-              "keywords": [
-                "סינוס",
-                "וריד"
-              ],
-              "extraExplanation": "הארכנואיד נמצא בין הדורה לפיה. החלל התת־עכבישי הוא חלל אמיתי המכיל CSF; סיבי Arachnoid trabeculae מחברים מבנים ותורמים לייצוב. במקומות מסוימים החלל מתרחב לציסטרנות. דרך Arachnoid villi ו־granulations ה־CSF יכול לחזור למערכת הוורידית."
-            }
-          ]
+          "src": "/images/neuro-lesson04/slide-18.jpg",
+          "slide": 18,
+          "alt": "Arachnoid ו־trabeculae"
         },
         {
-          "type": "image",
-          "title": "אזורי ספיגת CSF — Arachnoid villi",
-          "src": "images/neuro4/meninges-slide-21.webp",
-          "alt": "אזורי ספיגת CSF — Arachnoid villi",
-          "caption": "אזורי ספיגת CSF — Arachnoid villi — מתוך מצגת הרצאה 4, עמוד 21"
+          "src": "/images/neuro-lesson04/slide-20.jpg",
+          "slide": 20,
+          "alt": "Cisterns"
+        },
+        {
+          "src": "/images/neuro-lesson04/slide-21.jpg",
+          "slide": 21,
+          "alt": "Villi ו־granulations"
+        },
+        {
+          "src": "/images/neuro-lesson04/slide-22.jpg",
+          "slide": 22,
+          "alt": "העשרה: SLYM"
         }
       ],
       "check": {
-        "question": "באיזה חלל נמצא CSF מסביב למוח?",
+        "question": "דרך איזה מבנה ה־CSF חוזר לדם?",
         "options": [
-          "Subarachnoid space",
-          "Subdural space תקין",
-          "Epidural space תוך־גולגולתי תקין"
+          "Arachnoid villi",
+          "Choroid plexus",
+          "Trabeculae"
         ],
         "correctAnswer": 0,
-        "explanation": "החלל התת־עכבישי מכיל CSF באופן תקין."
+        "explanation": "ה־villi הם אזורי הספיגה לסינוס הוורידי. ה־choroid plexus הוא מקום הייצור."
       }
     },
     {
-      "id": "neuro4-l-05",
-      "title": "Pia mater והקרומים סביב חוט השדרה",
-      "summary": "ה־Pia דבוקה לפני השטח של מערכת העצבים המרכזית. בחוט השדרה יש מעטפות דומות למוח, אך הדורה השדרתית חד־שכבתית והחלל האפידורלי אמיתי. חוט השדרה מסתיים בדרך כלל סביב L1–L2, ואילו מעטפת הקרומים והחלל התת־עכבישי מגיעים עד S2.",
+      "id": "neuro-l4-06",
+      "title": "במה שונים הקרומים סביב חוט השדרה?",
+      "shortTitle": "Pia וקרומי חוט השדרה",
       "slidePages": [
         23,
         24,
         25,
         26
       ],
-      "details": [
-        {
-          "term": "Spinal epidural space",
-          "explanation": "חלל אמיתי בין הדורה לבין המבנים הגרמיים של תעלת השדרה, ובו שומן ומקלעת ורידית."
-        },
+      "bottomLine": "בחוט השדרה ה־dura **חד־שכבתית** (בלי periosteal), ולכן קיים **epidural space אמיתי** עם שומן ומקלעת ורידים. חוט השדרה נגמר ב־**L1–L2**, והקרומים ממשיכים עד **S2**: ביניהם ה־**lumbar cistern**, שבו מבצעים ניקור מותני.",
+      "table": {
+        "title": "קרומי המוח מול חוט השדרה",
+        "columns": [
+          "",
+          "מוח",
+          "חוט השדרה"
+        ],
+        "rows": [
+          [
+            "Dura",
+            "דו־שכבתית",
+            {
+              "text": "חד־שכבתית (ללא periosteal)",
+              "tone": "warn"
+            }
+          ],
+          [
+            "Epidural space",
+            "פוטנציאלי: נוצר רק בפתולוגיה",
+            {
+              "text": "אמיתי: רקמת חיבור שומנית ומקלעת ורידים",
+              "tone": "warn"
+            }
+          ],
+          [
+            "ה־arachnoid וה־pia",
+            "דומים: לעיתים קשה להבחין ביניהם בגלל ה־trabeculae",
+            "דומים"
+          ]
+        ]
+      },
+      "body": [
+        "ב־**lumbar cistern** נמצא CSF ובתוכו ה־**cauda equina** (שורשי העצבים המותניים והסקרליים)."
+      ],
+      "examTip": "ניקור מותני נעשה **מתחת ל־L2**, במקום שבו חוט השדרה כבר נגמר: המחט נכנסת ל־CSF בין שורשי ה־cauda equina בלי לפגוע בחוט השדרה.",
+      "terms": [
         {
           "term": "Lumbar cistern",
-          "explanation": "החלל שמתחת לקצה חוט השדרה ועד אזור סיום השק הדורלי; מכיל CSF ושורשי Cauda equina."
-        },
-        {
-          "term": "Lumbar puncture",
-          "explanation": "הליך לקיחת CSF מהחלל המותני, בגובה המתאים מתחת לקצה חוט השדרה."
+          "definition": "המרחב מלא ה־CSF בין קצה חוט השדרה (L1–L2) לקצה הקרומים (S2)."
         },
         {
           "term": "Cauda equina",
-          "explanation": "שמות שורשי העצבים היורדים בחלקה התחתון של התעלה השדרתית."
+          "definition": "צרור שורשי העצבים המותניים והסקרליים שמתחת לקצה חוט השדרה."
         }
       ],
-      "visualBlocks": [
+      "slides": [
         {
-          "type": "image",
-          "title": "הקרומים סביב חוט השדרה",
-          "src": "images/neuro4/meninges-slide-24.webp",
-          "alt": "הקרומים סביב חוט השדרה",
-          "caption": "הקרומים סביב חוט השדרה — מתוך מצגת הרצאה 4, עמוד 24"
+          "src": "/images/neuro-lesson04/slide-23.jpg",
+          "slide": 23,
+          "alt": "Pia mater"
         },
         {
-          "type": "image",
-          "title": "מיקום ה־Lumbar cistern וחוט השדרה",
-          "src": "images/neuro4/meninges-slide-25.webp",
-          "alt": "מיקום ה־Lumbar cistern וחוט השדרה",
-          "caption": "מיקום ה־Lumbar cistern וחוט השדרה — מתוך מצגת הרצאה 4, עמוד 25"
+          "src": "/images/neuro-lesson04/slide-24.jpg",
+          "slide": 24,
+          "alt": "הקרומים בחוט השדרה"
+        },
+        {
+          "src": "/images/neuro-lesson04/slide-25.jpg",
+          "slide": 25,
+          "alt": "Lumbar cistern ו־cauda equina"
+        },
+        {
+          "src": "/images/neuro-lesson04/slide-26.jpg",
+          "slide": 26,
+          "alt": "ניקור מותני"
         }
       ],
       "check": {
-        "question": "מדוע מבצעים ניקור מותני מתחת לקצה חוט השדרה?",
+        "question": "למה אין epidural space אמיתי סביב המוח?",
         "options": [
-          "כדי להפחית סיכון לפגיעה בחוט השדרה",
-          "כדי להגיע ישירות לחדר השלישי",
-          "כי שם אין CSF"
+          "כי שכבת ה־periosteal של ה־dura צמודה לגולגולת",
+          "כי למוח אין dura",
+          "כי ה־CSF ממלא אותו"
         ],
         "correctAnswer": 0,
-        "explanation": "השק התת־עכבישי נמשך מתחת לחוט השדרה ובו נוזל ושורשי עצבים."
+        "explanation": "במוח ה־dura דו־שכבתית והשכבה החיצונית צמודה לעצם. בחוט השדרה השכבה הזו חסרה, ולכן יש מרווח אמיתי."
       }
     },
     {
-      "id": "neuro4-l-06",
-      "title": "פתולוגיות הקרומים — Epidural לעומת Subdural hematoma",
-      "summary": "המצגת משווה דימום אפידורלי שמתרחש בין עצם הגולגולת לדורה, לעומת דימום סבדורלי במישור שבין הדורה לארכנואיד. לכל אחד מנגנון אופייני, מראה אופייני בדימות וסיכון ללחץ על רקמת המוח.",
+      "id": "neuro-l4-07",
+      "title": "איך מבחינים בין המטומה אפידורלית לסובדורלית?",
+      "shortTitle": "Epidural מול Subdural",
       "slidePages": [
         27,
         28,
@@ -593,295 +449,283 @@
         33,
         34
       ],
-      "details": [
-        {
-          "term": "Epidural hematoma",
-          "explanation": "דימום שלרוב קשור לפגיעה בעורקי הדורה ולחבלה בגולגולת; הדם מצטבר בין העצם לדורה."
-        },
-        {
-          "term": "Subdural hematoma",
-          "explanation": "דימום שלרוב קשור לפגיעה בוורידים המגשרים בין פני המוח לבין סינוסי הדורה."
-        },
-        {
-          "term": "Mass effect",
-          "explanation": "אפקט לחץ מכאני של הצטברות דם או תהליך תופס מקום."
-        },
-        {
-          "term": "דימות CT",
-          "explanation": "מיקום הדימום וגבולותיו מסייעים להבחנה; פרשנות קלינית דורשת הסתכלות בתמונה ובהקשר המלא."
-        }
-      ],
-      "visualBlocks": [
-        {
-          "type": "process",
-          "title": "משווים את מקור הדימום ואת מיקומו",
-          "interactiveDemo": "neuro4",
-          "demoKind": "flow",
-          "steps": [
-            {
-              "title": "מה נפגע?",
-              "description": "בדימום אפידורלי לעיתים קרובות עורק בדורה; בסבדורלי וריד מגשר.",
-              "demo": {
-                "title": "מה מקור הדימום?",
-                "items": [
-                  "Epidural: עורק בדורה",
-                  "Subdural: וריד מגשר"
-                ],
-                "highlight": 0,
-                "footnote": "שתי אפשרויות, לא רצף כרונולוגי."
-              },
-              "keywords": [
-                "דורה",
-                "דימום",
-                "וריד",
-                "עורק"
-              ],
-              "extraExplanation": "המצגת משווה דימום אפידורלי שמתרחש בין עצם הגולגולת לדורה, לעומת דימום סבדורלי במישור שבין הדורה לארכנואיד. לכל אחד מנגנון אופייני, מראה אופייני בדימות וסיכון ללחץ על רקמת המוח."
-            },
-            {
-              "title": "איפה נאגר הדם?",
-              "description": "אפידורלי: בין העצם לדורה; סבדורלי: בין הדורה לארכנואיד.",
-              "demo": {
-                "title": "מיקום אנטומי",
-                "items": [
-                  "גולגולת",
-                  "Epidural",
-                  "Dura",
-                  "Subdural",
-                  "Arachnoid",
-                  "מוח"
-                ],
-                "highlight": 1,
-                "footnote": ""
-              },
-              "keywords": [
-                "דורה",
-                "ארכנואיד",
-                "עצם"
-              ],
-              "extraExplanation": "המצגת משווה דימום אפידורלי שמתרחש בין עצם הגולגולת לדורה, לעומת דימום סבדורלי במישור שבין הדורה לארכנואיד. לכל אחד מנגנון אופייני, מראה אופייני בדימות וסיכון ללחץ על רקמת המוח."
-            },
-            {
-              "title": "מה הסיכון?",
-              "description": "הצטברות דם יכולה לדחוק רקמה ולהעלות לחץ.",
-              "demo": {
-                "title": "תוצאה של הצטברות",
-                "items": [
-                  "הצטברות דם",
-                  "Mass effect",
-                  "דחיקת רקמה"
-                ],
-                "highlight": 1,
-                "footnote": ""
-              },
-              "extraExplanation": "המצגת משווה דימום אפידורלי שמתרחש בין עצם הגולגולת לדורה, לעומת דימום סבדורלי במישור שבין הדורה לארכנואיד. לכל אחד מנגנון אופייני, מראה אופייני בדימות וסיכון ללחץ על רקמת המוח."
-            }
-          ]
-        },
-        {
-          "type": "comparison",
-          "title": "שני סוגי דימום",
-          "columns": [
-            "מאפיין",
-            "Epidural",
-            "Subdural"
+      "bottomLine": "**Epidural:** דימום **עורקי** בין הגולגולת ל־dura, אחרי חבלה; מתרחב מהר; צורת **עדשה**; יכול לחצות את קו האמצע. **Subdural:** דימום **ורידי** בין ה־dura ל־arachnoid; לרוב איטי; צורת **סהר**; בדרך כלל לא חוצה את קו האמצע.",
+      "visual": {
+        "type": "lab",
+        "widget": "hematoma",
+        "title": "חתך דרך הקרומים: איפה הדם?",
+        "lead": "בחרי סוג דימום. שימי לב בין אילו שכבות הדם מצטבר, ומה הצורה שלו."
+      },
+      "table": {
+        "title": "השוואה",
+        "columns": [
+          "",
+          "Epidural",
+          "Subdural"
+        ],
+        "rows": [
+          [
+            "בין אילו שכבות",
+            "גולגולת ל־dura",
+            "dura ל־arachnoid"
           ],
-          "rows": [
-            [
-              "מיקום",
-              "בין עצם הגולגולת לדורה",
-              "בין הדורה לארכנואיד"
-            ],
-            [
-              "כלי דם שכיח",
-              "עורק",
-              "וריד מגשר"
-            ],
-            [
-              "קצב אפשרי",
-              "עשוי להיות מהיר",
-              "לעיתים קרובות איטי יותר"
-            ]
+          [
+            "מקור הדם",
+            {
+              "text": "עורקי: עורקי ה־dura, בדרך כלל אחרי שבר בגולגולת",
+              "tone": "warn"
+            },
+            {
+              "text": "ורידי: ווריד שעובר אל הסינוס ב־dura",
+              "tone": "warn"
+            }
+          ],
+          [
+            "מנגנון אופייני",
+            "חבלת ראש",
+            "תאוצה מהירה של הראש (למשל shaken-baby)"
+          ],
+          [
+            "קצב",
+            "מתרחב מהר",
+            "לעיתים מהיר, לרוב איטי"
+          ],
+          [
+            "צורה ב־CT",
+            "עדשה (lens)",
+            "סהר (crescent)"
+          ],
+          [
+            "קו האמצע",
+            "יכול לחצות: אין מגבלה אנטומית",
+            "לרוב לא חוצה, אלא בדימום מאסיבי"
           ]
+        ]
+      },
+      "body": [
+        "**למה המצב מסוכן?** הגולגולת היא חלל סגור, והדם תופס מקום (אפקט מסה). לחץ על הקורטקס גורם להיפר־רפלקסיה, והרניאציה שלוחצת על גזע המוח פוגעת בהכרה ומרחיבה אישונים. דימום משמעותי עלול להיות קטלני."
+      ],
+      "slides": [
+        {
+          "src": "/images/neuro-lesson04/slide-28.jpg",
+          "slide": 28,
+          "alt": "Epidural space"
         },
         {
-          "type": "image",
-          "title": "דימום אפידורלי בתמונת CT",
-          "src": "images/neuro4/meninges-slide-29.webp",
-          "alt": "דימום אפידורלי בתמונת CT",
-          "caption": "דימום אפידורלי בתמונת CT — מתוך מצגת הרצאה 4, עמוד 29"
+          "src": "/images/neuro-lesson04/slide-29.jpg",
+          "slide": 29,
+          "alt": "Epidural hematoma: CT ושבר"
         },
         {
-          "type": "image",
-          "title": "דימום סבדורלי בתמונת CT",
-          "src": "images/neuro4/meninges-slide-32.webp",
-          "alt": "דימום סבדורלי בתמונת CT",
-          "caption": "דימום סבדורלי בתמונת CT — מתוך מצגת הרצאה 4, עמוד 32"
+          "src": "/images/neuro-lesson04/slide-30.jpg",
+          "slide": 30,
+          "alt": "Epidural: אפקט המסה"
+        },
+        {
+          "src": "/images/neuro-lesson04/slide-32.jpg",
+          "slide": 32,
+          "alt": "Subdural hematoma"
+        },
+        {
+          "src": "/images/neuro-lesson04/slide-33.jpg",
+          "slide": 33,
+          "alt": "סהר מול עדשה ב־CT"
+        },
+        {
+          "src": "/images/neuro-lesson04/slide-34.jpg",
+          "slide": 34,
+          "alt": "השוואה"
         }
       ],
       "check": {
-        "question": "דימום עקב קרע בווריד מגשר מתאים לרוב לאיזה מצב?",
+        "question": "ב־CT רואים דם בצורת עדשה ליד שבר בגולגולת. מה האבחנה הסבירה?",
         "options": [
-          "Subdural hematoma",
           "Epidural hematoma",
-          "Hydrocephalus"
+          "Subdural hematoma",
+          "Subarachnoid hemorrhage"
         ],
         "correctAnswer": 0,
-        "explanation": "Subdural hematoma קשור לרוב לפגיעה בוורידים המגשרים."
+        "explanation": "צורת עדשה ושבר מתאימים לדימום עורקי בין הגולגולת ל־dura. סהר היה מתאים ל־subdural."
       }
     },
     {
-      "id": "neuro4-l-07",
-      "title": "הרניאציה (Herniation) ודלקת קרום המוח (Meningitis)",
-      "summary": "הרניאציה מתרחשת כשמסה או לחץ דוחקים חלק מרקמת המוח מעבר למחיצות או פתחים אנטומיים. מנינגיטיס היא דלקת של קרומי המוח, ויכולה להיות על רקע גורם זיהומי; המצגת מציינת תסמינים שכיחים כמו חום, כאב ראש ונוקשות בצוואר.",
+      "id": "neuro-l4-08",
+      "title": "מהי הרניאציה, ומה זה מנינגיטיס?",
+      "shortTitle": "הרניאציה ומנינגיטיס",
       "slidePages": [
         35,
         36
       ],
-      "details": [
+      "bottomLine": "**הרניאציה:** רקמת מוח נדחקת מעבר ל־dura. המקומות המסוכנים הם אלה שלוחצים על גזע המוח. **מנינגיטיס:** דלקת של קרומי המוח ממקור ויראלי או חיידקי (החמור יותר).",
+      "table": {
+        "title": "דוגמאות להרניאציה (שקופית 35)",
+        "columns": [
+          "סיבה",
+          "מה נדחק",
+          "תוצאה"
+        ],
+        "rows": [
+          [
+            "גידול",
+            "האונה הטמפורלית לוחצת על ה־midbrain",
+            {
+              "text": "אובדן הכרה, מוות",
+              "tone": "warn"
+            }
+          ],
+          [
+            "Subdural hematoma",
+            "Cingulate gyrus, מתחת ל־falx",
+            "דחיקה מעבר לקו האמצע"
+          ],
+          [
+            "גידול",
+            "הצרבלום לוחץ על המדולה",
+            {
+              "text": "פגיעה בנשימה ובתפקוד הלב, קטלני",
+              "tone": "warn"
+            }
+          ]
+        ]
+      },
+      "body": [
+        "הגמישות של ה־dural reflections \"מאפשרת\" הרניאציה. היא לא בהכרח מלווה בדחיקה של קו האמצע.",
+        "**מנינגיטיס:** הגורם חודר לדם ול־CSF. תסמינים: הקאות, חום, כאבי ראש, **נוקשות בצוואר** ו**רגישות לאור**."
+      ],
+      "terms": [
         {
           "term": "Herniation",
-          "explanation": "דחיקה של רקמת מוח אל מעבר לגבול קשיח יחסית בתוך הגולגולת, בעקבות הפרשי לחץ."
-        },
-        {
-          "term": "Meningitis",
-          "explanation": "דלקת קרומי המוח; במצגת מודגשים גורמים ויראליים או חיידקיים."
-        },
-        {
-          "term": "תסמינים בדוגמת המצגת",
-          "explanation": "חום, הקאות, כאבי ראש, קשיון עורף ורגישות לאור."
-        },
-        {
-          "term": "הבחנה",
-          "explanation": "הרניאציה היא תופעה מכאנית של דחיקת רקמה; מנינגיטיס היא דלקת של הקרומים."
+          "definition": "דחיקה של רקמת מוח מעבר לקפל של ה־dura, בגלל לחץ בתוך הגולגולת."
         }
       ],
-      "visualBlocks": [
+      "slides": [
         {
-          "type": "image",
-          "title": "המחשה של הרניאציה",
-          "src": "images/neuro4/meninges-slide-35.webp",
-          "alt": "המחשה של הרניאציה",
-          "caption": "המחשה של הרניאציה — מתוך מצגת הרצאה 4, עמוד 35"
+          "src": "/images/neuro-lesson04/slide-35.jpg",
+          "slide": 35,
+          "alt": "סוגי הרניאציה"
         },
         {
-          "type": "comparison",
-          "title": "לא להתבלבל",
-          "columns": [
-            "מושג",
-            "עיקר הבעיה"
-          ],
-          "rows": [
-            [
-              "Herniation",
-              "דחיקה מכאנית של רקמת מוח"
-            ],
-            [
-              "Meningitis",
-              "דלקת קרומי המוח"
-            ]
-          ]
+          "src": "/images/neuro-lesson04/slide-36.jpg",
+          "slide": 36,
+          "alt": "מנינגיטיס"
         }
       ],
       "check": {
-        "question": "איזו תופעה מתארת דחיקת רקמת מוח מעבר למחיצה אנטומית?",
+        "question": "איזו הרניאציה פוגעת ישירות במרכזי הנשימה והלב?",
         "options": [
-          "Herniation",
-          "Meningitis",
-          "Cisterna magna"
+          "הרניאציה של הצרבלום שלוחצת על המדולה",
+          "הרניאציה של cingulate gyrus",
+          "הרניאציה של האונה הפרונטלית"
         ],
         "correctAnswer": 0,
-        "explanation": "הרניאציה היא דחיקה של רקמת מוח עקב לחץ או תהליך תופס מקום."
+        "explanation": "המדולה מווסתת נשימה ותפקוד קרדיווסקולרי, ולכן לחץ עליה קטלני."
       }
     },
     {
-      "id": "neuro4-l-08",
-      "title": "מערכת החדרים — חללים רציפים במערכת העצבים המרכזית",
-      "summary": "החדרים הם חללים שמכילים CSF ומרופדים בתאי אפנדימה. בכל המיספרה יש חדר לאטרלי; יש גם חדר שלישי באזור הדיאנצפלון וחדר רביעי בין גזע המוח לצרבלום. מערכת זו קשורה להתפתחות הצינור העצבי.",
+      "id": "neuro-l4-09",
+      "title": "מהם חדרי המוח ואיך נוצרה הצורה שלהם?",
+      "shortTitle": "מערכת החדרים",
       "slidePages": [
-        37,
         38,
         39,
         40,
-        41,
-        42,
-        43
+        41
       ],
-      "details": [
-        {
-          "term": "Ependyma",
-          "explanation": "שכבת תאים המצפה את חללי החדרים של המוח."
-        },
-        {
-          "term": "Lateral ventricles",
-          "explanation": "שני חדרים, אחד בכל המיספרה."
-        },
-        {
-          "term": "Third ventricle",
-          "explanation": "חדר יחיד באזור הדיאנצפלון, בין המבנים משני צדדיו."
-        },
-        {
-          "term": "Fourth ventricle",
-          "explanation": "חלל סמוך לפונס ולמדולה ולפני הצרבלום."
-        },
-        {
-          "term": "Cerebral aqueduct",
-          "explanation": "תעלה צרה המחברת את החדר השלישי לרביעי."
-        }
+      "bottomLine": "ה־CNS הוא למעשה **צינור**, והחללים שבתוכו הם ה**חדרים** (ventricles), שמלאים ב־**CSF** ומרופדים ב**תאי אפנדימה**. הצורה שלהם נוצרת בהתפתחות, יחד עם הגדילה של המוח.",
+      "body": [
+        "תאי אפנדימה הם תאי גליה שמרפדים את החללים ומווסתים מעבר של כימיקלים מהם אל המוח.",
+        "בעובר בן חודשיים החדרים הם צינור מתרחב פשוט. בגיל 5 חודשים ובלידה, הגדילה של ההמיספרות מותחת את החדרים הלטרליים לצורת C."
       ],
-      "visualBlocks": [
+      "slides": [
         {
-          "type": "image",
-          "title": "מיקום ארבעת החדרים במוח",
-          "src": "images/neuro4/meninges-slide-42.webp",
-          "alt": "מיקום ארבעת החדרים במוח",
-          "caption": "מיקום ארבעת החדרים במוח — מתוך מצגת הרצאה 4, עמוד 42"
+          "src": "/images/neuro-lesson04/slide-38.jpg",
+          "slide": 38,
+          "alt": "חדרים ו־CSF"
         },
         {
-          "type": "image",
-          "title": "מבט מיד־סגיטלי על חדרי המוח",
-          "src": "images/neuro4/meninges-slide-43.webp",
-          "alt": "מבט מיד־סגיטלי על חדרי המוח",
-          "caption": "מבט מיד־סגיטלי על חדרי המוח — מתוך מצגת הרצאה 4, עמוד 43"
+          "src": "/images/neuro-lesson04/slide-39.jpg",
+          "slide": 39,
+          "alt": "התפתחות החדרים"
         },
         {
-          "type": "comparison",
-          "title": "ארבעת החדרים",
-          "columns": [
-            "מבנה",
-            "מיקום עיקרי"
-          ],
-          "rows": [
-            [
-              "שני חדרים לאטרליים",
-              "בהמיספרות המוח הגדול"
-            ],
-            [
-              "חדר שלישי",
-              "בין שני חלקי הדיאנצפלון"
-            ],
-            [
-              "חדר רביעי",
-              "בין גזע המוח לצרבלום"
-            ]
-          ]
+          "src": "/images/neuro-lesson04/slide-40.jpg",
+          "slide": 40,
+          "alt": "תבנית החדרים"
         }
       ],
       "check": {
-        "question": "איזה מבנה מחבר בין החדר השלישי לחדר הרביעי?",
+        "question": "אילו תאים מרפדים את החדרים?",
         "options": [
-          "Cerebral aqueduct",
-          "Corpus callosum",
-          "Lateral sulcus"
+          "תאי אפנדימה",
+          "אסטרוציטים",
+          "תאי שוואן"
         ],
         "correctAnswer": 0,
-        "explanation": "האקוודוקט הצרברלי מקשר בין החדר השלישי לרביעי."
+        "explanation": "תאי אפנדימה הם תאי גליה שמרפדים את החללים מלאי הנוזל."
       }
     },
     {
-      "id": "neuro4-l-09",
-      "title": "החדרים הלאטרליים: צורת C וחלקי החדר",
-      "summary": "החדרים הלאטרליים בעלי צורת C ומשתרעים דרך כמה אונות. המצגת מפרטת קרן קדמית, גוף, קרן אחורית, קרן תחתונה ו־Atrium, ומציגה יחסי גומלין עם מבנים סמוכים כמו גרעין הזנב והקפסולה הפנימית.",
+      "id": "neuro-l4-10",
+      "title": "מהם ארבעת החדרים ואיך הם מחוברים?",
+      "shortTitle": "ארבעת החדרים",
+      "slidePages": [
+        42,
+        43
+      ],
+      "bottomLine": "שני **חדרים לטרליים** (אחד בכל המיספרה) ← **interventricular foramen** (Monro) ← **חדר שלישי** (בין שני חלקי הדיאנצפלון) ← **cerebral aqueduct** ← **חדר רביעי** (בין הפונס והמדולה לצרבלום).",
+      "table": {
+        "title": "החדרים",
+        "columns": [
+          "חדר",
+          "מיקום",
+          "חיבור לחדר הבא"
+        ],
+        "rows": [
+          [
+            "לטרלי (2)",
+            "בכל המיספרה",
+            "Interventricular foramen (Monro)"
+          ],
+          [
+            "שלישי",
+            "בין שני חלקי הדיאנצפלון",
+            "Cerebral aqueduct (Sylvius), עובר ב־midbrain"
+          ],
+          [
+            "רביעי",
+            "של הפונס והמדולה: בין הצרבלום לגזע המוח",
+            "3 פתחים ל־subarachnoid space"
+          ]
+        ]
+      },
+      "examTip": "השמות ההיסטוריים נשאלים: **Monro** = interventricular foramen, **Sylvius** = aqueduct, **Magendie** = הפתח האמצעי, **Luschka** = הפתחים הצדדיים.",
+      "slides": [
+        {
+          "src": "/images/neuro-lesson04/slide-42.jpg",
+          "slide": 42,
+          "alt": "ארבעת החדרים"
+        },
+        {
+          "src": "/images/neuro-lesson04/slide-43.jpg",
+          "slide": 43,
+          "alt": "החדרים במבט מידסגיטלי"
+        }
+      ],
+      "check": {
+        "question": "באיזה מעבר חייב לעבור CSF מהחדר השלישי לרביעי?",
+        "options": [
+          "Cerebral aqueduct",
+          "Foramen of Monro",
+          "Foramen of Magendie"
+        ],
+        "correctAnswer": 0,
+        "explanation": "ה־aqueduct עובר ב־midbrain ומחבר בין החדר השלישי לרביעי."
+      }
+    },
+    {
+      "id": "neuro-l4-11",
+      "title": "למה החדר הלטרלי בצורת C?",
+      "shortTitle": "החדר הלטרלי",
       "slidePages": [
         44,
         45,
@@ -889,93 +733,81 @@
         47,
         48
       ],
-      "details": [
-        {
-          "term": "Anterior / Frontal horn",
-          "explanation": "שלוחת החדר באונה הפרונטלית."
-        },
-        {
-          "term": "Body",
-          "explanation": "גוף החדר, באזורים פאריטליים."
-        },
-        {
-          "term": "Posterior / Occipital horn",
-          "explanation": "קרן אחורית אל האונה האוקסיפיטלית."
-        },
-        {
-          "term": "Inferior / Temporal horn",
-          "explanation": "קרן תחתונה אל האונה הטמפורלית."
-        },
-        {
-          "term": "Atrium / Trigone",
-          "explanation": "אזור המפגש בין הגוף לקרניים האחורית והתחתונה."
-        },
-        {
-          "term": "Septum pellucidum",
-          "explanation": "מחיצה דקה באזור שבין שני החדרים הלאטרליים."
-        }
-      ],
-      "visualBlocks": [
-        {
-          "type": "image",
-          "title": "חלוקת החדר הלאטרלי לפי חלקיו",
-          "src": "images/neuro4/meninges-slide-44.webp",
-          "alt": "חלוקת החדר הלאטרלי לפי חלקיו",
-          "caption": "חלוקת החדר הלאטרלי לפי חלקיו — מתוך מצגת הרצאה 4, עמוד 44"
-        },
-        {
-          "type": "image",
-          "title": "אנטומיה של חללי החדרים והמבנים הסמוכים",
-          "src": "images/neuro4/meninges-slide-46.webp",
-          "alt": "אנטומיה של חללי החדרים והמבנים הסמוכים",
-          "caption": "אנטומיה של חללי החדרים והמבנים הסמוכים — מתוך מצגת הרצאה 4, עמוד 46"
-        },
-        {
-          "type": "comparison",
-          "title": "חלקי החדר הלאטרלי",
-          "columns": [
-            "חלק",
-            "אזור"
+      "bottomLine": "כל חדר לטרלי עובר **דרך כל האונות** של ההמיספרה שלו בצורת C, ומחולק ל־**5 חלקים**. צורת ה־C חוזרת גם במבנים סמוכים: caudate, fornix והיפוקמפוס, ו־cingulate/parahippocampal gyrus.",
+      "table": {
+        "title": "חמשת החלקים",
+        "columns": [
+          "חלק",
+          "אונה"
+        ],
+        "rows": [
+          [
+            "Anterior (frontal) horn",
+            "פרונטלית"
           ],
-          "rows": [
-            [
-              "Anterior horn",
-              "פרונטלי"
-            ],
-            [
-              "Body",
-              "פאריטלי"
-            ],
-            [
-              "Posterior horn",
-              "אוקסיפיטלי"
-            ],
-            [
-              "Inferior horn",
-              "טמפורלי"
-            ],
-            [
-              "Atrium",
-              "אזור מפגש הקרניים"
-            ]
+          [
+            "Body",
+            "פאריטלית"
+          ],
+          [
+            "Posterior (occipital) horn",
+            "אוקסיפיטלית"
+          ],
+          [
+            "Inferior (temporal) horn",
+            "טמפורלית"
+          ],
+          [
+            "Atrium (trigone)",
+            "מפגש של ה־body, הקרן האחורית והקרן התחתונה"
           ]
+        ]
+      },
+      "body": [
+        "בחתך אקסיאלי (שקופית 48) החדר הלטרלי נמצא בין ה־**caudate nucleus** ל־**thalamus**. ה־internal capsule (anterior limb, genu, posterior limb) עובר בין ה־caudate וה־thalamus לבין ה־lentiform nucleus."
+      ],
+      "slides": [
+        {
+          "src": "/images/neuro-lesson04/slide-44.jpg",
+          "slide": 44,
+          "alt": "חמשת החלקים"
+        },
+        {
+          "src": "/images/neuro-lesson04/slide-45.jpg",
+          "slide": 45,
+          "alt": "צורת C במבנים נוספים"
+        },
+        {
+          "src": "/images/neuro-lesson04/slide-46.jpg",
+          "slide": 46,
+          "alt": "דיסקציה של החדרים"
+        },
+        {
+          "src": "/images/neuro-lesson04/slide-47.jpg",
+          "slide": 47,
+          "alt": "חתך אקסיאלי"
+        },
+        {
+          "src": "/images/neuro-lesson04/slide-48.jpg",
+          "slide": 48,
+          "alt": "מבנים סמוכים ב־MRI"
         }
       ],
       "check": {
-        "question": "איזו קרן של החדר הלאטרלי נכנסת לאונה הטמפורלית?",
+        "question": "איזו קרן של החדר הלטרלי נמצאת באונה הטמפורלית?",
         "options": [
-          "Inferior horn",
+          "Inferior (temporal) horn",
           "Anterior horn",
-          "Posterior horn"
+          "Atrium"
         ],
         "correctAnswer": 0,
-        "explanation": "הקרן התחתונה מכונה גם Temporal horn."
+        "explanation": "הקרן התחתונה (temporal horn) נכנסת לאונה הטמפורלית, ליד ההיפוקמפוס."
       }
     },
     {
-      "id": "neuro4-l-10",
-      "title": "החדר השלישי, החדר הרביעי והפתחים ל־Subarachnoid space",
-      "summary": "החדר השלישי מכיל recesses אחדים כגון optic, infundibular ו־pineal. החדר הרביעי מחובר לאקוודוקט וכולל שלושה פתחים ישירים לחלל התת־עכבישי: פתח מדיאלי אחד (Magendie) ושני פתחים לאטרליים (Luschka).",
+      "id": "neuro-l4-12",
+      "title": "איפה ה־CSF יוצא מהחדרים?",
+      "shortTitle": "חדר שלישי, רביעי ופתחים",
       "slidePages": [
         49,
         50,
@@ -983,74 +815,79 @@
         52,
         53,
         54,
-        55
+        55,
+        56,
+        57
       ],
-      "details": [
-        {
-          "term": "Third-ventricle recesses",
-          "explanation": "שקעים קטנים של חלל החדר השלישי; בין המוזכרים במצגת optic, infundibular, pineal ו־suprapineal."
-        },
-        {
-          "term": "Median aperture / Foramen of Magendie",
-          "explanation": "הפתח המדיאלי היחיד של החדר הרביעי אל החלל התת־עכבישי."
-        },
-        {
-          "term": "Lateral apertures / Foramina of Luschka",
-          "explanation": "שני פתחים לאטרליים של החדר הרביעי אל החלל התת־עכבישי."
-        },
-        {
-          "term": "Central canal",
-          "explanation": "תעלה דקה לאורך חוט השדרה, רציפה אנטומית עם מערכת החדרים."
-        }
-      ],
-      "visualBlocks": [
-        {
-          "type": "image",
-          "title": "שלושת פתחי החדר הרביעי",
-          "src": "images/neuro4/meninges-slide-54.webp",
-          "alt": "שלושת פתחי החדר הרביעי",
-          "caption": "שלושת פתחי החדר הרביעי — מתוך מצגת הרצאה 4, עמוד 54"
-        },
-        {
-          "type": "comparison",
-          "title": "פתחים בחדר הרביעי",
-          "columns": [
-            "שם",
-            "כמות",
-            "לאן?"
+      "bottomLine": "החדרים הלטרליים והשלישי כמעט **סגורים**: הפתחים שלהם רק אל שאר מערכת החדרים. היציאה ל־subarachnoid space היא דרך **3 פתחים בחדר הרביעי**: אחד אמצעי (**Magendie**) ושניים צדדיים (**Luschka**).",
+      "table": {
+        "title": "שלוחות ופתחים",
+        "columns": [
+          "",
+          "מבנים"
+        ],
+        "rows": [
+          [
+            "Recesses של החדר השלישי",
+            "infundibular, optic, pineal, suprapineal"
           ],
-          "rows": [
-            [
-              "Magendie",
-              "1",
-              "Subarachnoid space"
-            ],
-            [
-              "Luschka",
-              "2",
-              "Subarachnoid space"
-            ]
+          [
+            "Recess של החדר הרביעי",
+            "lateral recess"
+          ],
+          [
+            "יציאות מהחדר הרביעי",
+            "1 × median aperture (foramen of Magendie), ‏2 × lateral apertures (foramina of Luschka)"
+          ],
+          [
+            "המשך כלפי מטה",
+            "ה־central canal של חוט השדרה: תעלה מיקרוסקופית, רציפה עם מערכת החדרים"
           ]
+        ]
+      },
+      "slides": [
+        {
+          "src": "/images/neuro-lesson04/slide-50.jpg",
+          "slide": 50,
+          "alt": "Recesses של החדר השלישי"
+        },
+        {
+          "src": "/images/neuro-lesson04/slide-53.jpg",
+          "slide": 53,
+          "alt": "Lateral recess"
+        },
+        {
+          "src": "/images/neuro-lesson04/slide-54.jpg",
+          "slide": 54,
+          "alt": "שלושת הפתחים"
+        },
+        {
+          "src": "/images/neuro-lesson04/slide-55.jpg",
+          "slide": 55,
+          "alt": "Central canal"
+        },
+        {
+          "src": "/images/neuro-lesson04/slide-56.jpg",
+          "slide": 56,
+          "alt": "החדרים ב־MRI"
         }
       ],
       "check": {
-        "question": "כמה פתחים של החדר הרביעי נפתחים אל החלל התת־עכבישי לפי המצגת?",
+        "question": "כמה פתחים מחברים את מערכת החדרים ל־subarachnoid space?",
         "options": [
-          "שלושה",
-          "אחד",
-          "ארבעה"
+          "1",
+          "2",
+          "3"
         ],
-        "correctAnswer": 0,
-        "explanation": "פתח מדיאלי אחד ושני פתחים לאטרליים."
+        "correctAnswer": 2,
+        "explanation": "כל שלושת הפתחים בחדר הרביעי: אחד אמצעי (Magendie) ושניים צדדיים (Luschka)."
       }
     },
     {
-      "id": "neuro4-l-11",
-      "title": "נפח והרכב CSF, Choroid plexus וייצור נוזל",
-      "summary": "רוב ה־CSF מיוצר במקלעת הדמים (Choroid plexus) שבתוך החדרים, באמצעות תהליכי העברה פעילה. הנוזל שקוף ודומה אך אינו זהה בהרכבו לפלסמת הדם. המצגת מציינת נפח כולל של כ־150–200 מ״ל, רק כ־25 מ״ל בחדרים, וקצב ייצור של בערך חצי ליטר ביממה.",
+      "id": "neuro-l4-13",
+      "title": "כמה CSF יש לנו, מה יש בו, ומי מייצר אותו?",
+      "shortTitle": "נפח, הרכב וייצור",
       "slidePages": [
-        56,
-        57,
         58,
         59,
         60,
@@ -1059,620 +896,361 @@
         63,
         64
       ],
-      "details": [
+      "bottomLine": "בסך הכול **150–200 ml**, ורק כ־**25 ml בחדרים**. רוב הייצור ב־**choroid plexus** של החדרים, בתהליך **אקטיבי** בקצב קבוע של כ־**350 µl לדקה** (כחצי ליטר ביום). לכן כל ה־CSF מתחדש כ־**3 פעמים ביום**.",
+      "table": {
+        "title": "CSF מול פלסמה (שקופית 62)",
+        "columns": [
+          "",
+          "CSF",
+          "פלסמת דם"
+        ],
+        "rows": [
+          [
+            "Na⁺ (mEq/L)",
+            "140–145",
+            "135–147"
+          ],
+          [
+            "K⁺ (mEq/L)",
+            {
+              "text": "3",
+              "tone": "warn"
+            },
+            "3.5–5.0"
+          ],
+          [
+            "Cl⁻ (mEq/L)",
+            "115–120",
+            "95–105"
+          ],
+          [
+            "HCO₃⁻ (mEq/L)",
+            "20",
+            "22–28"
+          ],
+          [
+            "גלוקוז (mg/dL)",
+            {
+              "text": "50–75",
+              "tone": "warn"
+            },
+            "70–110"
+          ],
+          [
+            "חלבון (g/dL)",
+            {
+              "text": "0.05–0.07",
+              "tone": "warn"
+            },
+            "6.0–7.8"
+          ],
+          [
+            "pH",
+            "7.3",
+            "7.35–7.45"
+          ]
+        ],
+        "caption": "CSF הוא נוזל שקוף, דומה לפלסמה אבל לא זהה לה."
+      },
+      "body": [
+        "**איפה נמצא הנוזל?** בחדר השלישי והרביעי יחד כ־2 ml, והרוב בחדרים הלטרליים. כל השאר ב־subarachnoid space. יש שונות גדולה בין אנשים.",
+        "**Choroid plexus = רקמת כלי דם + pia mater + תאי אפנדימה.** רוב ה־CSF נוצר שם. השאר נוצר כנראה מתנועה של נוזלים מהקפילרות ב־CNS לרקמת המוח, ומשם דרך תאי האפנדימה לחדרים.",
+        "**הקצב** יחסית קבוע. הוא **לא מושפע מלחץ הדם** ו**לא מושפע מהלחץ בחדרים**. בתנאי מעבדה נמצאה השפעה מעכבת של המערכת האוטונומית."
+      ],
+      "pitfall": "ה־CSF **אינו** פלסמה מסוננת: הייצור הוא תהליך אקטיבי, ולכן יש בו כמעט אפס חלבון ופחות K⁺ וגלוקוז.",
+      "examTip": "חשבון שכדאי לזכור: 0.35 ml × 60 × 24 ≈ **500 ml ביום**. מול נפח של 150–200 ml, זה בערך 3 החלפות ביום.",
+      "terms": [
         {
           "term": "Choroid plexus",
-          "explanation": "רקמה וסקולרית מצופה תאי אפיתל ייעודיים, המייצרת את מרבית ה־CSF."
-        },
-        {
-          "term": "הבדל מדם",
-          "explanation": "CSF דומה לפלסמה בהרכב כללי אך אינו זהה לה; הייצור כרוך בהעברת מומסים ומים."
-        },
-        {
-          "term": "נפח במצגת",
-          "explanation": "כ־150–200 מ״ל במערכת הכוללת, ומתוכם כ־25 מ״ל בחדרים."
-        },
-        {
-          "term": "קצב ייצור במצגת",
-          "explanation": "כ־350 מיקרוליטר לדקה, שהם בקירוב חצי ליטר ליממה; הנוזל מתחלף בערך שלוש פעמים ביום."
-        },
-        {
-          "term": "Ependyma",
-          "explanation": "התאים המרפדים חללי החדרים אינם זהים לרקמת ה־Choroid plexus המייצרת CSF."
+          "definition": "רקמה בתוך החדרים: כלי דם, pia ותאי אפנדימה. מייצרת את רוב ה־CSF."
         }
       ],
-      "visualBlocks": [
+      "slides": [
         {
-          "type": "image",
-          "title": "מבנה Choroid plexus והאפנדימה",
-          "src": "images/neuro4/meninges-slide-59.webp",
-          "alt": "מבנה Choroid plexus והאפנדימה",
-          "caption": "מבנה Choroid plexus והאפנדימה — מתוך מצגת הרצאה 4, עמוד 59"
+          "src": "/images/neuro-lesson04/slide-58.jpg",
+          "slide": 58,
+          "alt": "נפח ה־CSF"
         },
         {
-          "type": "image",
-          "title": "מיקומי מקלעת הדמים בתוך חדרי המוח",
-          "src": "images/neuro4/meninges-slide-61.webp",
-          "alt": "מיקומי מקלעת הדמים בתוך חדרי המוח",
-          "caption": "מיקומי מקלעת הדמים בתוך חדרי המוח — מתוך מצגת הרצאה 4, עמוד 61"
+          "src": "/images/neuro-lesson04/slide-59.jpg",
+          "slide": 59,
+          "alt": "Choroid plexus"
         },
         {
-          "type": "comparison",
-          "title": "מספרים לזכירה לפי המצגת",
-          "columns": [
-            "כמות",
-            "ערך"
-          ],
-          "rows": [
-            [
-              "נפח CSF כולל",
-              "150–200 מ״ל"
-            ],
-            [
-              "נפח בחדרים",
-              "כ־25 מ״ל"
-            ],
-            [
-              "ייצור ביממה",
-              "כ־0.5 ליטר"
-            ],
-            [
-              "תחלופת נפח",
-              "כ־3 פעמים ביום"
-            ]
-          ]
+          "src": "/images/neuro-lesson04/slide-61.jpg",
+          "slide": 61,
+          "alt": "מיקום ה־choroid plexus"
+        },
+        {
+          "src": "/images/neuro-lesson04/slide-62.jpg",
+          "slide": 62,
+          "alt": "הרכב CSF"
+        },
+        {
+          "src": "/images/neuro-lesson04/slide-63.jpg",
+          "slide": 63,
+          "alt": "ייצור אקטיבי"
+        },
+        {
+          "src": "/images/neuro-lesson04/slide-64.jpg",
+          "slide": 64,
+          "alt": "קצב הייצור"
         }
       ],
       "check": {
-        "question": "מה מייצר את מרבית ה־CSF?",
+        "question": "איזה הבדל בהרכב הוא הבולט ביותר בין CSF לפלסמה?",
         "options": [
-          "Choroid plexus",
-          "Pia mater לבדה",
-          "Falx cerebri"
+          "ריכוז חלבון נמוך פי 100 בערך",
+          "ריכוז Na⁺ נמוך פי 10",
+          "pH בסיסי מאוד"
         ],
         "correctAnswer": 0,
-        "explanation": "Choroid plexus הוא המקור העיקרי לייצור CSF."
+        "explanation": "בפלסמה 6–7.8 g/dL חלבון, וב־CSF רק 0.05–0.07. ה־Na⁺ כמעט זהה, וה־pH מעט נמוך יותר."
       }
     },
     {
-      "id": "neuro4-l-12",
-      "title": "סירקולציה של CSF — המסלול המלא",
-      "summary": "זהו תהליך מרכזי בהרצאה: CSF נוצר בחדרים, עובר מהחדרים הלאטרליים דרך הפורמינות הבין־חדריות אל החדר השלישי, משם באקוודוקט לחדר הרביעי, ויוצא דרך פתחי Magendie ו־Luschka לחלל התת־עכבישי. לאחר מכן מתרחשת ספיגה בחזרה לניקוז הוורידי, בין השאר דרך גרנולציות הארכנואיד.",
+      "id": "neuro-l4-14",
+      "title": "באיזה מסלול ה־CSF זורם?",
+      "shortTitle": "סירקולציה",
       "slidePages": [
         65,
         66
       ],
-      "details": [
+      "bottomLine": "חדרים לטרליים ← Monro ← חדר שלישי ← aqueduct ← חדר רביעי ← Magendie ו־Luschka ← **subarachnoid space** ← **arachnoid villi** ← סינוס ורידי ← דם.",
+      "flow": [
         {
-          "term": "Foramina of Monro",
-          "explanation": "הפתחים הבין־חדריים מהחדרים הלאטרליים אל החדר השלישי."
-        },
-        {
-          "term": "Cerebral aqueduct",
-          "explanation": "תעלה המחברת בין החדר השלישי לחדר הרביעי."
-        },
-        {
-          "term": "Fourth-ventricle apertures",
-          "explanation": "שלושה פתחים אל החלל התת־עכבישי."
-        },
-        {
-          "term": "Arachnoid granulations",
-          "explanation": "אזורי מעבר CSF בחזרה אל הסינוסים הוורידיים."
+          "kind": "visual",
+          "block": {
+            "type": "process",
+            "static": true,
+            "title": "המסלול המלא",
+            "steps": [
+              {
+                "title": "חדרים לטרליים",
+                "description": "ייצור ב־choroid plexus"
+              },
+              {
+                "title": "Interventricular foramen (Monro)",
+                "description": "מעבר לחדר השלישי"
+              },
+              {
+                "title": "חדר שלישי",
+                "description": "גם כאן choroid plexus מייצר CSF"
+              },
+              {
+                "title": "Cerebral aqueduct",
+                "description": "המעבר הצר ביותר, ב־midbrain"
+              },
+              {
+                "title": "חדר רביעי",
+                "description": "ייצור נוסף, ויציאה דרך הפתחים של Magendie ו־Luschka (חלק קטן ממשיך ל־central canal)"
+              },
+              {
+                "title": "Subarachnoid space וציסטרנות",
+                "description": "סביב המוח וחוט השדרה"
+              },
+              {
+                "title": "Arachnoid villi",
+                "description": "ספיגה לסינוס הוורידי (superior sagittal sinus) וחזרה לדם"
+              }
+            ]
+          }
         }
       ],
-      "visualBlocks": [
+      "slides": [
         {
-          "type": "process",
-          "title": "אנימציית מסלול CSF — שלב אחר שלב",
-          "interactiveDemo": "neuro4",
-          "demoKind": "flow",
-          "steps": [
-            {
-              "title": "ייצור בחדרים",
-              "description": "Choroid plexus מייצר את רוב ה־CSF.",
-              "demo": {
-                "title": "נקודת הייצור",
-                "items": [
-                  "Choroid plexus",
-                  "Lateral ventricles",
-                  "Foramen of Monro",
-                  "3rd ventricle",
-                  "Cerebral aqueduct",
-                  "4th ventricle",
-                  "Magendie + Luschka",
-                  "Subarachnoid space",
-                  "Arachnoid villi"
-                ],
-                "highlight": 0,
-                "footnote": ""
-              },
-              "keywords": [
-                "CSF",
-                "חדר"
-              ],
-              "extraExplanation": "זהו תהליך מרכזי בהרצאה: CSF נוצר בחדרים, עובר מהחדרים הלאטרליים דרך הפורמינות הבין־חדריות אל החדר השלישי, משם באקוודוקט לחדר הרביעי, ויוצא דרך פתחי Magendie ו־Luschka לחלל התת־עכבישי. לאחר מכן מתרחשת ספיגה בחזרה לניקוז הוורידי, בין השאר דרך גרנולציות הארכנואיד."
-            },
-            {
-              "title": "חדרים לאטרליים",
-              "description": "הנוזל נמצא בשני החדרים הצדדיים.",
-              "demo": {
-                "title": "החדרים הצדדיים",
-                "items": [
-                  "Choroid plexus",
-                  "Lateral ventricles",
-                  "Foramen of Monro",
-                  "3rd ventricle",
-                  "Cerebral aqueduct",
-                  "4th ventricle",
-                  "Magendie + Luschka",
-                  "Subarachnoid space",
-                  "Arachnoid villi"
-                ],
-                "highlight": 1,
-                "footnote": ""
-              },
-              "keywords": [
-                "חדר"
-              ],
-              "extraExplanation": "זהו תהליך מרכזי בהרצאה: CSF נוצר בחדרים, עובר מהחדרים הלאטרליים דרך הפורמינות הבין־חדריות אל החדר השלישי, משם באקוודוקט לחדר הרביעי, ויוצא דרך פתחי Magendie ו־Luschka לחלל התת־עכבישי. לאחר מכן מתרחשת ספיגה בחזרה לניקוז הוורידי, בין השאר דרך גרנולציות הארכנואיד."
-            },
-            {
-              "title": "Monro",
-              "description": "ה־CSF עובר אל החדר השלישי.",
-              "demo": {
-                "title": "הפורמינה הבין־חדרית",
-                "items": [
-                  "Choroid plexus",
-                  "Lateral ventricles",
-                  "Foramen of Monro",
-                  "3rd ventricle",
-                  "Cerebral aqueduct",
-                  "4th ventricle",
-                  "Magendie + Luschka",
-                  "Subarachnoid space",
-                  "Arachnoid villi"
-                ],
-                "highlight": 2,
-                "footnote": ""
-              },
-              "keywords": [
-                "CSF",
-                "חדר"
-              ],
-              "extraExplanation": "זהו תהליך מרכזי בהרצאה: CSF נוצר בחדרים, עובר מהחדרים הלאטרליים דרך הפורמינות הבין־חדריות אל החדר השלישי, משם באקוודוקט לחדר הרביעי, ויוצא דרך פתחי Magendie ו־Luschka לחלל התת־עכבישי. לאחר מכן מתרחשת ספיגה בחזרה לניקוז הוורידי, בין השאר דרך גרנולציות הארכנואיד."
-            },
-            {
-              "title": "חדר שלישי",
-              "description": "ממשיך למרכז מערכת החדרים.",
-              "demo": {
-                "title": "חדר שלישי",
-                "items": [
-                  "Choroid plexus",
-                  "Lateral ventricles",
-                  "Foramen of Monro",
-                  "3rd ventricle",
-                  "Cerebral aqueduct",
-                  "4th ventricle",
-                  "Magendie + Luschka",
-                  "Subarachnoid space",
-                  "Arachnoid villi"
-                ],
-                "highlight": 3,
-                "footnote": ""
-              },
-              "keywords": [
-                "חדר"
-              ],
-              "extraExplanation": "זהו תהליך מרכזי בהרצאה: CSF נוצר בחדרים, עובר מהחדרים הלאטרליים דרך הפורמינות הבין־חדריות אל החדר השלישי, משם באקוודוקט לחדר הרביעי, ויוצא דרך פתחי Magendie ו־Luschka לחלל התת־עכבישי. לאחר מכן מתרחשת ספיגה בחזרה לניקוז הוורידי, בין השאר דרך גרנולציות הארכנואיד."
-            },
-            {
-              "title": "Aqueduct",
-              "description": "עובר דרך תעלה צרה אל החדר הרביעי.",
-              "demo": {
-                "title": "האקוודוקט הצר",
-                "items": [
-                  "Choroid plexus",
-                  "Lateral ventricles",
-                  "Foramen of Monro",
-                  "3rd ventricle",
-                  "Cerebral aqueduct",
-                  "4th ventricle",
-                  "Magendie + Luschka",
-                  "Subarachnoid space",
-                  "Arachnoid villi"
-                ],
-                "highlight": 4,
-                "footnote": ""
-              },
-              "keywords": [
-                "חדר"
-              ],
-              "extraExplanation": "זהו תהליך מרכזי בהרצאה: CSF נוצר בחדרים, עובר מהחדרים הלאטרליים דרך הפורמינות הבין־חדריות אל החדר השלישי, משם באקוודוקט לחדר הרביעי, ויוצא דרך פתחי Magendie ו־Luschka לחלל התת־עכבישי. לאחר מכן מתרחשת ספיגה בחזרה לניקוז הוורידי, בין השאר דרך גרנולציות הארכנואיד."
-            },
-            {
-              "title": "חדר רביעי",
-              "description": "הנוזל מגיע לחלל שבין גזע המוח לצרבלום.",
-              "demo": {
-                "title": "חדר רביעי",
-                "items": [
-                  "Choroid plexus",
-                  "Lateral ventricles",
-                  "Foramen of Monro",
-                  "3rd ventricle",
-                  "Cerebral aqueduct",
-                  "4th ventricle",
-                  "Magendie + Luschka",
-                  "Subarachnoid space",
-                  "Arachnoid villi"
-                ],
-                "highlight": 5,
-                "footnote": ""
-              },
-              "keywords": [
-                "חדר",
-                "מוח"
-              ],
-              "extraExplanation": "זהו תהליך מרכזי בהרצאה: CSF נוצר בחדרים, עובר מהחדרים הלאטרליים דרך הפורמינות הבין־חדריות אל החדר השלישי, משם באקוודוקט לחדר הרביעי, ויוצא דרך פתחי Magendie ו־Luschka לחלל התת־עכבישי. לאחר מכן מתרחשת ספיגה בחזרה לניקוז הוורידי, בין השאר דרך גרנולציות הארכנואיד."
-            },
-            {
-              "title": "יציאה מהחדר הרביעי",
-              "description": "דרך הפתח המדיאלי ושני הפתחים הלאטרליים.",
-              "demo": {
-                "title": "שלושת פתחי היציאה",
-                "items": [
-                  "Choroid plexus",
-                  "Lateral ventricles",
-                  "Foramen of Monro",
-                  "3rd ventricle",
-                  "Cerebral aqueduct",
-                  "4th ventricle",
-                  "Magendie + Luschka",
-                  "Subarachnoid space",
-                  "Arachnoid villi"
-                ],
-                "highlight": 6,
-                "footnote": ""
-              },
-              "keywords": [
-                "חדר"
-              ],
-              "extraExplanation": "זהו תהליך מרכזי בהרצאה: CSF נוצר בחדרים, עובר מהחדרים הלאטרליים דרך הפורמינות הבין־חדריות אל החדר השלישי, משם באקוודוקט לחדר הרביעי, ויוצא דרך פתחי Magendie ו־Luschka לחלל התת־עכבישי. לאחר מכן מתרחשת ספיגה בחזרה לניקוז הוורידי, בין השאר דרך גרנולציות הארכנואיד."
-            },
-            {
-              "title": "חלל תת־עכבישי",
-              "description": "ה־CSF מקיף את המוח וחוט השדרה.",
-              "demo": {
-                "title": "פיזור סביב ה־CNS",
-                "items": [
-                  "Choroid plexus",
-                  "Lateral ventricles",
-                  "Foramen of Monro",
-                  "3rd ventricle",
-                  "Cerebral aqueduct",
-                  "4th ventricle",
-                  "Magendie + Luschka",
-                  "Subarachnoid space",
-                  "Arachnoid villi"
-                ],
-                "highlight": 7,
-                "footnote": ""
-              },
-              "keywords": [
-                "CSF",
-                "מוח"
-              ],
-              "extraExplanation": "זהו תהליך מרכזי בהרצאה: CSF נוצר בחדרים, עובר מהחדרים הלאטרליים דרך הפורמינות הבין־חדריות אל החדר השלישי, משם באקוודוקט לחדר הרביעי, ויוצא דרך פתחי Magendie ו־Luschka לחלל התת־עכבישי. לאחר מכן מתרחשת ספיגה בחזרה לניקוז הוורידי, בין השאר דרך גרנולציות הארכנואיד."
-            },
-            {
-              "title": "ספיגה חזרה",
-              "description": "מעבר דרך villi/גרנולציות אל מערכת הוורידים.",
-              "demo": {
-                "title": "סיום המסלול",
-                "items": [
-                  "Choroid plexus",
-                  "Lateral ventricles",
-                  "Foramen of Monro",
-                  "3rd ventricle",
-                  "Cerebral aqueduct",
-                  "4th ventricle",
-                  "Magendie + Luschka",
-                  "Subarachnoid space",
-                  "Arachnoid villi"
-                ],
-                "highlight": 8,
-                "footnote": ""
-              },
-              "keywords": [
-                "וריד"
-              ],
-              "extraExplanation": "זהו תהליך מרכזי בהרצאה: CSF נוצר בחדרים, עובר מהחדרים הלאטרליים דרך הפורמינות הבין־חדריות אל החדר השלישי, משם באקוודוקט לחדר הרביעי, ויוצא דרך פתחי Magendie ו־Luschka לחלל התת־עכבישי. לאחר מכן מתרחשת ספיגה בחזרה לניקוז הוורידי, בין השאר דרך גרנולציות הארכנואיד."
-            }
-          ]
+          "src": "/images/neuro-lesson04/slide-65.jpg",
+          "slide": 65,
+          "alt": "סירקולציית CSF"
         },
         {
-          "type": "image",
-          "title": "תרשים סירקולציה של CSF מן המצגת",
-          "src": "images/neuro4/meninges-slide-65.webp",
-          "alt": "תרשים סירקולציה של CSF מן המצגת",
-          "caption": "תרשים סירקולציה של CSF מן המצגת — מתוך מצגת הרצאה 4, עמוד 65"
-        },
-        {
-          "type": "takeaway",
-          "title": "דגש לזכירה",
-          "text": "המסלול הוא רציף, וחשוב להבדיל בין ייצור ה־CSF לבין מיקום הספיגה שלו."
+          "src": "/images/neuro-lesson04/slide-66.jpg",
+          "slide": 66,
+          "alt": "סירקולציה בחתך"
         }
       ],
       "check": {
-        "question": "אחרי החדר השלישי, היכן עובר CSF?",
+        "question": "מה התחנה האחרונה של ה־CSF לפני שהוא חוזר לדם?",
         "options": [
-          "Cerebral aqueduct",
-          "Interhemispheric fissure",
-          "Falx cerebri"
+          "Arachnoid villi",
+          "Choroid plexus",
+          "Cerebral aqueduct"
         ],
         "correctAnswer": 0,
-        "explanation": "מהחדר השלישי ה־CSF עובר באקוודוקט לחדר הרביעי."
+        "explanation": "ה־villi חודרים לסינוס הוורידי ודרכם ה־CSF נספג."
       }
     },
     {
-      "id": "neuro4-l-13",
-      "title": "תפקידי CSF",
-      "summary": "CSF מספק הגנה מכאנית וציפה, מהווה חלק ממערכת שינויי הנפח הדינאמיים בין דם, מוח ונוזל, ומשמש מדיום למעבר חומרים ולתקשורת כימית. השקופיות האחרונות גם מזכירות תהליכים חיסוניים כהעשרה.",
+      "id": "neuro-l4-15",
+      "title": "מה ה־CSF עושה חוץ מלהציף את המוח?",
+      "shortTitle": "תפקידי CSF",
       "slidePages": [
         67,
-        68
+        68,
+        69
       ],
-      "details": [
-        {
-          "term": "הגנה מכאנית",
-          "explanation": "הפחתת עומס חיצוני על רקמת המוח באמצעות הציפה והנוזל המקיף."
-        },
-        {
-          "term": "שינויי נפח",
-          "explanation": "איזון דינאמי בין נפחי דם, מוח ו־CSF במרחב הגולגולתי המוגבל."
-        },
-        {
-          "term": "תקשורת כימית",
-          "explanation": "הנוזל מאפשר העברה ופיזור של חומרים מסוימים בין חללים."
-        },
-        {
-          "term": "העשרה חיסונית",
-          "explanation": "המצגת כוללת התייחסות למחקרים על בקרה והגנה חיסונית של המוח."
-        }
-      ],
-      "visualBlocks": [
-        {
-          "type": "comparison",
-          "title": "תפקידי ה־CSF",
-          "columns": [
-            "תפקיד",
-            "מה מתרחש?"
+      "bottomLine": "שלושה תפקידים: (1) **הגנה מכנית**, (2) **פיצוי על שינויי נפח** בתוך הגולגולת הסגורה, (3) **מדיום לתקשורת כימית** ולפינוי חומרים.",
+      "table": {
+        "title": "שלושת התפקידים",
+        "columns": [
+          "תפקיד",
+          "איך"
+        ],
+        "rows": [
+          [
+            "הגנה מכנית",
+            "ה־CSF ב־subarachnoid space מגן על ה־CNS"
           ],
-          "rows": [
-            [
-              "מכאני",
-              "ציפה והגנה על ה־CNS"
-            ],
-            [
-              "נפחים",
-              "פינוי מקום לשינויי נפחי דם ומרכיבים נוספים"
-            ],
-            [
-              "כימי",
-              "מדיום להעברת חומרים"
-            ]
+          [
+            "שינויי נפח דינמיים",
+            "מפנה נפח לדם עורקי בתפקוד תקין. כשתהליך תופס מקום (למשל גידול), נפח ה־CSF קטן"
+          ],
+          [
+            "תקשורת כימית",
+            "מעבר חומרים בין ה־CSF לנוזל החוץ־תאי, תיווך תגובות חיסוניות, מעבר הורמונים ופינוי חומרים"
           ]
+        ]
+      },
+      "body": [
+        "**העשרה:** למוח יש מערכת חיסון מיוחדת בקרומים ובעצמות הגולגולת (Kwon, 2022). ה־**glymphatic system** מחליפה CSF עם הנוזל הבין־תאי, מפנה פסולת מטבולית ומחברת בין המוח למערכת החיסון ההיקפית (Hablitz & Nedergaard, 2021)."
+      ],
+      "slides": [
+        {
+          "src": "/images/neuro-lesson04/slide-67.jpg",
+          "slide": 67,
+          "alt": "תפקידי ה־CSF"
+        },
+        {
+          "src": "/images/neuro-lesson04/slide-68.jpg",
+          "slide": 68,
+          "alt": "העשרה: מערכת החיסון של המוח"
+        },
+        {
+          "src": "/images/neuro-lesson04/slide-69.jpg",
+          "slide": 69,
+          "alt": "העשרה: glymphatic system"
         }
       ],
       "check": {
-        "question": "איזה מהבאים אינו תפקיד מרכזי של CSF כפי שנלמד?",
+        "question": "איך ה־CSF עוזר כשגידול גדל בתוך הגולגולת?",
         "options": [
-          "ייצור ישיר של פוטנציאלי פעולה",
-          "הגנה מכאנית וציפה",
-          "מדיום להעברת חומרים"
+          "נפח ה־CSF קטן ומפנה מקום",
+          "ה־CSF מפרק את הגידול",
+          "ייצור ה־CSF עולה כדי להקיף את הגידול"
         ],
         "correctAnswer": 0,
-        "explanation": "CSF אינו יוצר פוטנציאלי פעולה; אלה תהליכים חשמליים בתאי עצב."
+        "explanation": "הגולגולת היא חלל סגור. כשמשהו תופס מקום, נפח ה־CSF יורד ומפצה, עד גבול מסוים."
       }
     },
     {
-      "id": "neuro4-l-14",
-      "title": "הידרוצפלוס — הגדרה וסיבות אפשריות",
-      "summary": "הידרוצפלוס הוא הצטברות חריגה של CSF בעקבות הפרעה לאיזון בין הייצור, הזרימה והספיגה. המצגת מציינת שלוש סיבות: חסימה במסלול זרימת הנוזל (שכיחה במיוחד), בעיית ספיגה, וייצור יתר נדיר למשל עקב גידול מסוג papilloma ב־Choroid plexus.",
+      "id": "neuro-l4-16",
+      "title": "מה גורם להידרוצפלוס, ואיך מטפלים בו?",
+      "shortTitle": "הידרוצפלוס",
       "slidePages": [
-        69,
         70,
         71,
         72,
         73,
-        74
-      ],
-      "details": [
-        {
-          "term": "חסימת זרימה",
-          "explanation": "לדוגמה חסימה על ידי גידול או חסימה של פתחי החדר הרביעי."
-        },
-        {
-          "term": "ליקוי ספיגה",
-          "explanation": "למשל פגיעה ב־Arachnoid villi בעקבות דימום תת־עכבישי."
-        },
-        {
-          "term": "ייצור יתר",
-          "explanation": "נדיר, יכול להתרחש בגידול של Choroid plexus."
-        },
-        {
-          "term": "השלכה",
-          "explanation": "נוזל שהצטבר עשוי להרחיב חללים ולהעלות לחץ על מבנים."
-        }
-      ],
-      "visualBlocks": [
-        {
-          "type": "process",
-          "title": "כיצד נוצרת הצטברות CSF?",
-          "interactiveDemo": "neuro4",
-          "demoKind": "flow",
-          "steps": [
-            {
-              "title": "איזון תקין",
-              "description": "ייצור, זרימה וספיגה שומרים על מאזן נוזלים.",
-              "demo": {
-                "title": "איזון",
-                "items": [
-                  "ייצור",
-                  "זרימה",
-                  "ספיגה",
-                  "מאזן"
-                ],
-                "highlight": 3,
-                "footnote": ""
-              },
-              "extraExplanation": "הידרוצפלוס הוא הצטברות חריגה של CSF בעקבות הפרעה לאיזון בין הייצור, הזרימה והספיגה. המצגת מציינת שלוש סיבות: חסימה במסלול זרימת הנוזל (שכיחה במיוחד), בעיית ספיגה, וייצור יתר נדיר למשל עקב גידול מסוג papilloma ב־Choroid plexus."
-            },
-            {
-              "title": "חסימה או ספיגה לקויה",
-              "description": "ה־CSF לא מתפנה בקצב מתאים.",
-              "demo": {
-                "title": "נקודת הפרעה",
-                "items": [
-                  "ייצור",
-                  "זרימה חסומה",
-                  "ספיגה לקויה",
-                  "הצטברות CSF"
-                ],
-                "highlight": 1,
-                "footnote": ""
-              },
-              "keywords": [
-                "CSF"
-              ],
-              "extraExplanation": "הידרוצפלוס הוא הצטברות חריגה של CSF בעקבות הפרעה לאיזון בין הייצור, הזרימה והספיגה. המצגת מציינת שלוש סיבות: חסימה במסלול זרימת הנוזל (שכיחה במיוחד), בעיית ספיגה, וייצור יתר נדיר למשל עקב גידול מסוג papilloma ב־Choroid plexus."
-            },
-            {
-              "title": "הצטברות",
-              "description": "נוצר עודף נוזל בחדרים או בחללים הרלוונטיים.",
-              "demo": {
-                "title": "התוצאה",
-                "items": [
-                  "CSF נכנס",
-                  "CSF מתפנה חלקית",
-                  "הצטברות CSF",
-                  "הרחבת חלל"
-                ],
-                "highlight": 2,
-                "footnote": ""
-              },
-              "keywords": [
-                "חדר"
-              ],
-              "extraExplanation": "הידרוצפלוס הוא הצטברות חריגה של CSF בעקבות הפרעה לאיזון בין הייצור, הזרימה והספיגה. המצגת מציינת שלוש סיבות: חסימה במסלול זרימת הנוזל (שכיחה במיוחד), בעיית ספיגה, וייצור יתר נדיר למשל עקב גידול מסוג papilloma ב־Choroid plexus."
-            },
-            {
-              "title": "הרחבת חדרים/לחץ",
-              "description": "הנוזל עלול להשפיע על מבנים סביבו.",
-              "demo": {
-                "title": "השפעת הצטברות",
-                "items": [
-                  "עלייה בנפח CSF",
-                  "לחץ על מבנים",
-                  "סימנים קליניים"
-                ],
-                "highlight": 1,
-                "footnote": ""
-              },
-              "keywords": [
-                "חדר"
-              ],
-              "extraExplanation": "הידרוצפלוס הוא הצטברות חריגה של CSF בעקבות הפרעה לאיזון בין הייצור, הזרימה והספיגה. המצגת מציינת שלוש סיבות: חסימה במסלול זרימת הנוזל (שכיחה במיוחד), בעיית ספיגה, וייצור יתר נדיר למשל עקב גידול מסוג papilloma ב־Choroid plexus."
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "title": "המחשת הידרוצפלוס",
-          "src": "images/neuro4/meninges-slide-69.webp",
-          "alt": "המחשת הידרוצפלוס",
-          "caption": "המחשת הידרוצפלוס — מתוך מצגת הרצאה 4, עמוד 69"
-        }
-      ],
-      "check": {
-        "question": "מהי סיבה שכיחה להידרוצפלוס לפי המצגת?",
-        "options": [
-          "חסימה במסלול זרימת CSF",
-          "מחסור מוחלט ב־Choroid plexus",
-          "שחיקה של עצמות הגולגולת בלבד"
-        ],
-        "correctAnswer": 0,
-        "explanation": "חסימה בסירקולציה היא אחת הסיבות השכיחות המתוארות."
-      }
-    },
-    {
-      "id": "neuro4-l-15",
-      "title": "Communicating לעומת Non-communicating hydrocephalus וטיפול",
-      "summary": "Communicating hydrocephalus מתאר מצב שבו אין חסימה בין מערכת החדרים לחלל התת־עכבישי, אך קיימת בעיה למשל בספיגה. Non-communicating מתאר חסימת זרימה בתוך מסלול החדרים או ביציאה ממנו. המצגת מציגה גם שאנט עם שסתום חד־כיווני לניקוז נוזל.",
-      "slidePages": [
+        74,
         75,
-        76
+        76,
+        77
       ],
-      "details": [
+      "bottomLine": "הידרוצפלוס נוצר מ**הפרעה בזרימה** של CSF, כשהייצור ממשיך באותו קצב. הסיבה הנפוצה ביותר היא **חסימה**. **Non-communicating** = הזרימה חסומה. **Communicating** = אין חסימה בין החדרים ל־SAS, והבעיה למשל בספיגה. הטיפול: **shunt**.",
+      "visual": {
+        "type": "lab",
+        "widget": "csf",
+        "title": "איפה נחסם, ומה מתרחב?",
+        "lead": "בחרי תקלה. החסימה מסומנת ב־✕, והחללים שבהם הנוזל מצטבר נצבעים. הזיזי את הסרגל כדי לראות כמה מהר זה קורה."
+      },
+      "table": {
+        "title": "שלוש קבוצות הסיבות",
+        "columns": [
+          "סיבה",
+          "דוגמאות"
+        ],
+        "rows": [
+          [
+            "חסימה בסירקולציה (הנפוצה ביותר)",
+            "גידולים במיקומים שונים; חסימה מולדת של הפתחים בחדר הרביעי; הידבקות הקרומים (תופעת לוואי של דלקת קרום המוח)"
+          ],
+          [
+            "ליקוי בספיגה",
+            "חסימה של arachnoid villi אחרי subarachnoid hemorrhage; ליקויים מולדים ב־villi (נדיר)"
+          ],
+          [
+            "ייצור עודף",
+            "גידול של ה־choroid plexus (papilloma)"
+          ]
+        ]
+      },
+      "body": [
+        "**External** = עודף CSF ב־subarachnoid space. **Internal** = עודף CSF בחדרים.",
+        "אפשרויות המיקום של חסימה (שקופית 72): Monro, aqueduct, Luschka ו־Magendie.",
+        "**טיפול:** התקנת **shunt** עם שסתום חד־כיווני שמנקז את הנוזל. אצל תינוקות, כשעצמות הגולגולת עוד לא מאוחות, רואים **הגדלה של היקף הראש**."
+      ],
+      "pitfall": "הייצור אינו נעצר כשהלחץ עולה: הוא אינו מושפע מהלחץ בחדרים. לכן חסימה מובילה להצטברות מהירה.",
+      "terms": [
         {
-          "term": "Communicating",
-          "explanation": "מסלול היציאה מהחדרים לחלל התת־עכבישי פתוח; הבעיה יכולה להיות בספיגה."
+          "term": "Non-communicating hydrocephalus",
+          "definition": "הידרוצפלוס עם הפרעה לזרימה, שנגרם מחסימה."
         },
         {
-          "term": "Non-communicating",
-          "explanation": "חסימה מפריעה למעבר נוזל במסלול החדרים או בפתחי היציאה."
-        },
-        {
-          "term": "Shunt",
-          "explanation": "מערכת לניקוז נוזל עם שסתום חד־כיווני, כפי שמודגם בשקופית האחרונה."
-        },
-        {
-          "term": "בתינוקות",
-          "explanation": "במקרים מסוימים יכולה להתרחש הגדלה של היקף הראש עקב התרחבות החללים."
+          "term": "Communicating hydrocephalus",
+          "definition": "הידרוצפלוס בלי הפרעה לזרימה בין החדרים ל־subarachnoid space. הבעיה למשל בספיגה."
         }
       ],
-      "visualBlocks": [
+      "slides": [
         {
-          "type": "comparison",
-          "title": "הבדלה לפי מסלול ה־CSF",
-          "columns": [
-            "סוג",
-            "היכן הבעיה?"
-          ],
-          "rows": [
-            [
-              "Communicating",
-              "לרוב ספיגה, ללא חסימה בין החדרים לחלל התת־עכבישי"
-            ],
-            [
-              "Non-communicating",
-              "חסימת מעבר הנוזל במסלול"
-            ]
-          ]
+          "src": "/images/neuro-lesson04/slide-70.jpg",
+          "slide": 70,
+          "alt": "מה זה הידרוצפלוס"
         },
         {
-          "type": "image",
-          "title": "הידרוצפלוס מתקשר ולא מתקשר",
-          "src": "images/neuro4/meninges-slide-75.webp",
-          "alt": "הידרוצפלוס מתקשר ולא מתקשר",
-          "caption": "הידרוצפלוס מתקשר ולא מתקשר — מתוך מצגת הרצאה 4, עמוד 75"
+          "src": "/images/neuro-lesson04/slide-71.jpg",
+          "slide": 71,
+          "alt": "סיבות אפשריות"
         },
         {
-          "type": "image",
-          "title": "דוגמה לטיפול באמצעות שאנט",
-          "src": "images/neuro4/meninges-slide-76.webp",
-          "alt": "דוגמה לטיפול באמצעות שאנט",
-          "caption": "דוגמה לטיפול באמצעות שאנט — מתוך מצגת הרצאה 4, עמוד 76"
+          "src": "/images/neuro-lesson04/slide-72.jpg",
+          "slide": 72,
+          "alt": "מיקומי חסימה"
+        },
+        {
+          "src": "/images/neuro-lesson04/slide-73.jpg",
+          "slide": 73,
+          "alt": "חסימת ה־aqueduct"
+        },
+        {
+          "src": "/images/neuro-lesson04/slide-74.jpg",
+          "slide": 74,
+          "alt": "ליקוי בספיגה"
+        },
+        {
+          "src": "/images/neuro-lesson04/slide-75.jpg",
+          "slide": 75,
+          "alt": "ייצור עודף: papilloma"
+        },
+        {
+          "src": "/images/neuro-lesson04/slide-76.jpg",
+          "slide": 76,
+          "alt": "Communicating מול non-communicating"
+        },
+        {
+          "src": "/images/neuro-lesson04/slide-77.jpg",
+          "slide": 77,
+          "alt": "טיפול: shunt"
         }
       ],
       "check": {
-        "question": "באיזה סוג הידרוצפלוס אין חסימה בין החדרים לחלל התת־עכבישי?",
+        "question": "מטופל עם subarachnoid hemorrhage שחסם את ה־arachnoid villi. איזה סוג הידרוצפלוס יתפתח?",
         "options": [
           "Communicating",
           "Non-communicating",
-          "Epidural"
+          "לא יתפתח הידרוצפלוס"
         ],
         "correctAnswer": 0,
-        "explanation": "Communicating מתאר זרימה שמגיעה לחלל התת־עכבישי, עם ליקוי למשל בספיגה."
+        "explanation": "החדרים עדיין מחוברים ל־subarachnoid space. הבעיה היא בספיגה ב־villi, ולכן זה communicating."
       }
     }
   ],
@@ -1936,6 +1514,14 @@
     {
       "term": "בתינוקות",
       "definition": "במקרים מסוימים יכולה להתרחש הגדלה של היקף הראש עקב התרחבות החללים."
+    },
+    {
+      "term": "Pachymeninx",
+      "definition": "ה־dura mater: הקרום העבה."
+    },
+    {
+      "term": "SLYM",
+      "definition": "שכבה רביעית בתוך ה־subarachnoid space, שזוהתה ב־2023 (העשרה)."
     }
   ],
   "readings": [],
@@ -1945,12 +1531,12 @@
       "type": "single",
       "question": "מה מסביר את המשקל האפקטיבי הקטן של המוח בתוך CSF?",
       "options": [
-        "כוח הציפה של הנוזל",
         "היעלמות המסה של המוח",
+        "כוח הציפה של הנוזל",
         "היעדר כלי דם"
       ],
       "correctAnswers": [
-        0
+        1
       ],
       "explanation": "CSF מפעיל כוח ציפה ומפחית את העומס המכאני על רקמת המוח.",
       "source": {
@@ -1968,12 +1554,12 @@
       "type": "single",
       "question": "איזה קרום צמוד באופן הישיר ביותר לפני השטח של המוח?",
       "options": [
-        "Pia mater",
         "Dura mater",
-        "Arachnoid mater"
+        "Arachnoid mater",
+        "Pia mater"
       ],
       "correctAnswers": [
-        0
+        2
       ],
       "explanation": "ה־Pia עוקבת אחר הג׳יירי והסולקוסים ונצמדת למוח.",
       "source": {
@@ -2043,12 +1629,12 @@
       "type": "single",
       "question": "מדוע מבצעים ניקור מותני מתחת לקצה חוט השדרה?",
       "options": [
-        "כדי להפחית סיכון לפגיעה בחוט השדרה",
         "כדי להגיע ישירות לחדר השלישי",
-        "כי שם אין CSF"
+        "כי שם אין CSF",
+        "כדי להפחית סיכון לפגיעה בחוט השדרה"
       ],
       "correctAnswers": [
-        0
+        2
       ],
       "explanation": "השק התת־עכבישי נמשך מתחת לחוט השדרה ובו נוזל ושורשי עצבים.",
       "source": {
@@ -2066,12 +1652,12 @@
       "type": "single",
       "question": "דימום עקב קרע בווריד מגשר מתאים לרוב לאיזה מצב?",
       "options": [
-        "Subdural hematoma",
         "Epidural hematoma",
+        "Subdural hematoma",
         "Hydrocephalus"
       ],
       "correctAnswers": [
-        0
+        1
       ],
       "explanation": "Subdural hematoma קשור לרוב לפגיעה בוורידים המגשרים.",
       "source": {
@@ -2114,12 +1700,12 @@
       "type": "single",
       "question": "איזה מבנה מחבר בין החדר השלישי לחדר הרביעי?",
       "options": [
-        "Cerebral aqueduct",
         "Corpus callosum",
+        "Cerebral aqueduct",
         "Lateral sulcus"
       ],
       "correctAnswers": [
-        0
+        1
       ],
       "explanation": "האקוודוקט הצרברלי מקשר בין החדר השלישי לרביעי.",
       "source": {
@@ -2140,12 +1726,12 @@
       "type": "single",
       "question": "איזו קרן של החדר הלאטרלי נכנסת לאונה הטמפורלית?",
       "options": [
-        "Inferior horn",
         "Anterior horn",
-        "Posterior horn"
+        "Posterior horn",
+        "Inferior horn"
       ],
       "correctAnswers": [
-        0
+        2
       ],
       "explanation": "הקרן התחתונה מכונה גם Temporal horn.",
       "source": {
@@ -2218,12 +1804,12 @@
       "type": "single",
       "question": "אחרי החדר השלישי, היכן עובר CSF?",
       "options": [
-        "Cerebral aqueduct",
         "Interhemispheric fissure",
-        "Falx cerebri"
+        "Falx cerebri",
+        "Cerebral aqueduct"
       ],
       "correctAnswers": [
-        0
+        2
       ],
       "explanation": "מהחדר השלישי ה־CSF עובר באקוודוקט לחדר הרביעי.",
       "source": {
@@ -2239,12 +1825,12 @@
       "type": "single",
       "question": "איזה מהבאים אינו תפקיד מרכזי של CSF כפי שנלמד?",
       "options": [
-        "ייצור ישיר של פוטנציאלי פעולה",
         "הגנה מכאנית וציפה",
+        "ייצור ישיר של פוטנציאלי פעולה",
         "מדיום להעברת חומרים"
       ],
       "correctAnswers": [
-        0
+        1
       ],
       "explanation": "CSF אינו יוצר פוטנציאלי פעולה; אלה תהליכים חשמליים בתאי עצב.",
       "source": {
@@ -2285,12 +1871,12 @@
       "type": "single",
       "question": "באיזה סוג הידרוצפלוס אין חסימה בין החדרים לחלל התת־עכבישי?",
       "options": [
-        "Communicating",
         "Non-communicating",
+        "Communicating",
         "Epidural"
       ],
       "correctAnswers": [
-        0
+        1
       ],
       "explanation": "Communicating מתאר זרימה שמגיעה לחלל התת־עכבישי, עם ליקוי למשל בספיגה.",
       "source": {
@@ -2300,7 +1886,92 @@
           76
         ]
       }
+    },
+    {
+      "id": "neuro-l4-v2-q1",
+      "type": "single",
+      "question": "המטומה תוך־גולגולתית חוצה את קו האמצע. איזה סוג מתאים לכך יותר לפי המצגת?",
+      "options": [
+        "Subdural",
+        "אף אחת אינה יכולה לחצות",
+        "Epidural"
+      ],
+      "correctAnswers": [
+        2
+      ],
+      "explanation": "הדימום האפידורלי נמצא מחוץ ל־dura ואין לו מגבלה אנטומית בקו האמצע. סובדורלי בדרך כלל נעצר ב־falx, חוץ מדימום מאסיבי.",
+      "source": "שקופיות 30, 32"
+    },
+    {
+      "id": "neuro-l4-v2-q2",
+      "type": "single",
+      "question": "חסימה של ה־cerebral aqueduct. אילו חדרים יתרחבו?",
+      "options": [
+        "הלטרליים והשלישי",
+        "הרביעי בלבד",
+        "כל ארבעת החדרים"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "explanation": "הנוזל מצטבר לפני החסימה. החדר הרביעי נמצא אחריה, ולכן אינו מתרחב.",
+      "source": "שקופיות 72–73"
+    },
+    {
+      "id": "neuro-l4-v2-q3",
+      "type": "single",
+      "question": "מה מאפיין את ה־epidural space סביב חוט השדרה?",
+      "options": [
+        "הוא מרווח אמיתי, עם שומן ומקלעת ורידים",
+        "הוא לא קיים כלל",
+        "הוא מלא ב־CSF"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "explanation": "ב־dura של חוט השדרה אין שכבה periosteal, ולכן יש מרווח אמיתי בינה לבין החוליות. CSF נמצא ב־subarachnoid space.",
+      "source": "שקופית 24"
+    },
+    {
+      "id": "neuro-l4-v2-q4",
+      "type": "single",
+      "question": "ה־choroid plexus בנוי מ:",
+      "options": [
+        "dura mater ותאי שוואן",
+        "arachnoid villi וסינוס ורידי",
+        "רקמת כלי דם, pia mater ותאי אפנדימה"
+      ],
+      "correctAnswers": [
+        2
+      ],
+      "explanation": "שקופית 59: vascular tissue + pia mater + ependymal cells = choroid plexus.",
+      "source": "שקופית 59"
+    },
+    {
+      "id": "neuro-l4-v2-q5",
+      "type": "single",
+      "question": "איזו הרניאציה מסוכנת במיוחד כי היא לוחצת על המדולה?",
+      "options": [
+        "הרניאציה של cingulate gyrus",
+        "הרניאציה של הצרבלום",
+        "דחיקה של ה־falx"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "explanation": "המדולה קריטית לנשימה ולתפקוד קרדיווסקולרי, ולכן הלחץ עליה קטלני.",
+      "source": "שקופית 35"
     }
   ],
-  "quizAnswerNote": "התשובה הנכונה מופיעה מיד לאחר הבחירה; כל שאלה כוללת הסבר. בתרגול החתכים אין להסתמך על צבע הצביעה כעל קוד אנטומי קבוע."
+  "quizAnswerNote": "לכל שאלה מופיע הסבר לאחר הבחירה. ההסברים מבוססים על המצגת.",
+  "layout": "v2",
+  "shortTitle": "קרומים, חדרים ו־CSF",
+  "slides": {
+    "file": "lesson4-meninges-ventricles-csf_2026-2027.pdf",
+    "pages": 78,
+    "contentStartsAtPage": 2
+  },
+  "sources": [
+    "lesson4-meninges-ventricles-csf_2026-2027.pdf"
+  ]
 }

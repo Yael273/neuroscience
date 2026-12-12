@@ -1,0 +1,56 @@
+/* Interactive imaging models: plots, pixel maps and readouts inside the shared .glab shell. */
+.glab-check { display: flex; align-items: center; gap: 8px; min-height: 36px; font-size: 14px; color: #2a4338; cursor: pointer; }
+.glab-check input { width: 18px; height: 18px; accent-color: #0b5f35; }
+
+.glab-stats { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; }
+.glab-stats > div { display: flex; flex-direction: column; justify-content: space-between; gap: 2px; padding: 10px 14px; background: #fff; border: 1px solid #e3ebe6; border-radius: 12px; }
+.glab-stats dt { font-size: 13px; line-height: 1.5; color: #4d6358; }
+.glab-stats dd { margin: 0; font-size: 21px; font-weight: 700; color: #163c2b; }
+.glab-stats .is-warn dd { color: #b4410a; }
+.glab-stats .is-good dd { color: #0b5f35; }
+
+.glab-plot { margin: 0; padding: 12px 12px 8px; background: #fff; border: 1px solid #e3ebe6; border-radius: 12px; min-width: 0; }
+.glab-plot svg { display: block; width: 100%; height: auto; touch-action: pan-y; }
+.glab-keys { margin: 0 0 6px; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 13px; color: #2a4338; }
+.glab-keys li { display: inline-flex; align-items: center; gap: 7px; }
+.glab-keys i { width: 18px; flex: 0 0 auto; }
+.glab-readout { margin: 2px 0 0; min-height: 20px; display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: 12px; line-height: 20px; color: #4d6358; }
+.glab-readout i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 4px; }
+.glab-tick { font-size: 12px; fill: #5b7066; }
+.glab-axis { font-size: 12.5px; fill: #4d6358; }
+.glab-mark { font-size: 13px; font-weight: 700; fill: #163c2b; }
+
+.glab-pix { margin: 0; flex: 1 1 150px; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+.glab-pix canvas { display: block; width: 100%; aspect-ratio: 1; image-rendering: pixelated; border-radius: 10px; background: #000; }
+.glab-pix figcaption { font-size: 13px; line-height: 1.5; text-align: center; color: #4d6358; }
+
+.ilab-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 14px; align-items: start; }
+.ilab-side { display: grid; grid-template-columns: minmax(0, 1fr) minmax(150px, 230px); gap: 14px; align-items: center; }
+.ilab-col { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.ilab-fig { margin: 0; display: flex; flex-direction: column; gap: 6px; }
+.ilab-fig svg { display: block; width: 100%; max-height: 330px; background: #fff; border: 1px solid #e3ebe6; border-radius: 12px; }
+.ilab-fig figcaption { font-size: 13px; line-height: 1.55; text-align: center; color: #4d6358; }
+.ilab-pix { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: center; gap: 14px; }
+.ilab-arrow { align-self: center; display: flex; flex-direction: column; align-items: center; font-size: 22px; color: #4d6358; }
+.ilab-arrow small { font-size: 12px; }
+
+.ilab-bar { display: grid; grid-template-columns: 88px minmax(0, 1fr) 42px; align-items: center; gap: 10px; font-size: 14px; color: #2a4338; }
+.ilab-bar--wide { grid-template-columns: minmax(130px, 250px) minmax(0, 1fr) 46px; }
+.ilab-bar i { height: 14px; border-radius: 4px; background: #e9efec; overflow: hidden; }
+.ilab-bar b { display: block; height: 100%; border-radius: 4px 0 0 4px; }
+.ilab-bar em { font-style: normal; font-weight: 700; font-variant-numeric: tabular-nums; }
+
+.ilab-method { cursor: pointer; outline: none; }
+.ilab-method:focus-visible rect { stroke: #163c2b; stroke-width: 4; }
+.ilab-facts { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+.ilab-facts > div { padding: 10px 14px; background: #fff; border: 1px solid #e3ebe6; border-radius: 12px; }
+.ilab-facts dt { font-size: 13px; font-weight: 800; color: #163c2b; }
+.ilab-facts dd { margin: 2px 0 0; font-size: 14px; line-height: 1.6; color: #2a4338; }
+
+@media (max-width: 640px) {
+  .ilab-side { grid-template-columns: minmax(0, 1fr); justify-items: center; }
+  .ilab-side > * { width: 100%; }
+  .ilab-side > .ilab-fig { max-width: 220px; }
+  .glab-tick, .glab-axis { font-size: 15px; }
+  .glab-mark { font-size: 16px; }
+}

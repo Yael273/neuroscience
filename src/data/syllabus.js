@@ -35,9 +35,12 @@ import appliedGeneticsLecture03 from "./lessons/applied-genetics-lecture03.json"
 import geneticsLecture03 from "./lessons/genetics-lecture03.json";
 import geneticsLecture04 from "./lessons/genetics-lecture04.json";
 import neuroLesson04 from "./lessons/neuro-lesson04.json";
+import neuroLesson05 from "./lessons/neuro-lesson05.json";
 import neuro4Practice from "./lessons/neuro4-interactive-practice.json";
 import brainImaging5 from "./lessons/brain-imaging-lecture05.json";
 import brainImaging6 from "./lessons/brain-imaging-lecture06.json";
+import brainImaging7 from "./lessons/brain-imaging-lecture07.json";
+import brainImaging8 from "./lessons/brain-imaging-lecture08.json";
 import geneticsTutorial4 from "./lessons/genetics-tutorial04.json";
 import geneticsStudyGuide from "./lessons/genetics-study-guide-site-ready.json";
 import geneticsLecture05 from "./lessons/genetics-lecture05.json";
@@ -68,7 +71,7 @@ export const subjects = [
         lessonIds: [lesson1.id],
         lessons: 1,
         duration: lesson1.duration.estimatedStudyMinutes,
-        topics: [lesson1.title]
+        topics: lesson1.sections.map(section => section.title)
       },
       {
         id: 'nervous-system-introduction',
@@ -78,7 +81,7 @@ export const subjects = [
         lessonIds: [neuroLesson2.id],
         lessons: 1,
         duration: null,
-        topics: [neuroLesson2.title]
+        topics: neuroLesson2.sections.map(section => section.title)
       },
       {
         id: "neuro-chapter-2",
@@ -101,9 +104,19 @@ export const subjects = [
         topics: neuroLesson04.sections.map(section => section.title),
       },
       {
+        id: "neuro-lecture05-chapter",
+        group: "lectures",
+        name: "שיעור 5 — התפתחות מערכת העצבים",
+        description: neuroLesson05.description,
+        lessonIds: [neuroLesson05.id],
+        lessons: 1,
+        duration: neuroLesson05.duration.estimatedStudyMinutes,
+        topics: neuroLesson05.sections.map(section => section.title),
+      },
+      {
         id: "neuro4-practice-chapter",
         group: "tutorials",
-        name: "תרגול אינטראקטיבי — אנטומיה, חתכים ודגם מוח",
+        name: "תרגול — אונות, חתכים ודגם מוח",
         description: neuro4Practice.description,
         lessonIds: [neuro4Practice.id],
         lessons: 1,
@@ -421,69 +434,84 @@ export const subjects = [
     chapters: [
       {
         id: 'brain-imaging-intro',
-        name: 'הרצאה 1 — מבוא לדימות מוח האדם',
-        description: 'רקע היסטורי, אנטומיה ושיטות דימות מוחי',
-        lessonIds: ['brain-imaging-lesson-01'],
+        group: 'lectures',
+        name: brainImagingLesson.title,
+        description: brainImagingLesson.description,
+        lessonIds: [brainImagingLesson.id],
         lessons: 1,
-        duration: 0,
-        topics: [
-          'רקע היסטורי ומהפכה קוגניטיבית',
-          'לוקליזציה של תפקודים במוח',
-          'אבני הבניין ומישורי חיתוך',
-          'CT, MRI ו-DTI',
-          'דימות תפקודי ורישום תא בודד'
-        ]
+        duration: brainImagingLesson.duration?.estimatedStudyMinutes ?? null,
+        topics: brainImagingLesson.sections.map((section) => section.title)
       },
       {
         id: 'brain-imaging-lesson-2',
-        name: 'הרצאה 2 — שיטות מדידה וגרייה עצבית',
+        group: 'lectures',
+        name: brainImagingLesson2.title,
         description: brainImagingLesson2.description,
         lessonIds: [brainImagingLesson2.id],
         lessons: 1,
         duration: brainImagingLesson2.duration?.estimatedStudyMinutes ?? null,
-        topics: [brainImagingLesson2.title]
+        topics: brainImagingLesson2.sections.map((section) => section.title)
       },
       {
-        id: "brain-imaging-chapter-03",
-        name: "שיעור 3 — מיפוי מוחי והפיזיקה הבסיסית של MRI",
-        description: "שיטות למיפוי מוחי, גירוי מוחי, ספין, מומנט מגנטי, פרצסיה, תדירות לרמור, פולס RF והרפיה",
-        lessons: 1,
-        duration: 0,
+        id: 'brain-imaging-chapter-03',
+        group: 'lectures',
+        name: brainImagingLesson03.title,
+        description: brainImagingLesson03.description,
         lessonIds: [brainImagingLesson03.id],
-        topics: brainImagingLesson03.sections.map((section) => section.title),
-      },
-      {
-        id: "brain-imaging-chapter-04",
-        name: "שיעור 4 — פיזיקת MRI: יצירת אות וקידוד מרחבי",
-        description:
-          "ספין, RF, רלקסציה T1/T2, גרדיאנטים, בחירת חתך, פורייה ו-k-space",
         lessons: 1,
-        duration: null,
-        lessonIds: [brainImagingLesson04.id],
-        topics: brainImagingLesson04.sections.map(
-          (section) => section.title
-        ),
+        duration: brainImagingLesson03.duration?.estimatedStudyMinutes ?? null,
+        topics: brainImagingLesson03.sections.map((section) => section.title)
       },
       {
-        id: "brain-imaging-lecture-5",
-        group: "lectures",
-        name: "שיעור 5 — יצירת תמונת MRI ורצפי דופק",
+        id: 'brain-imaging-chapter-04',
+        group: 'lectures',
+        name: brainImagingLesson04.title,
+        description: brainImagingLesson04.description,
+        lessonIds: [brainImagingLesson04.id],
+        lessons: 1,
+        duration: brainImagingLesson04.duration?.estimatedStudyMinutes ?? null,
+        topics: brainImagingLesson04.sections.map((section) => section.title)
+      },
+      {
+        id: 'brain-imaging-lecture-5',
+        group: 'lectures',
+        name: brainImaging5.title,
         description: brainImaging5.description,
         lessonIds: [brainImaging5.id],
         lessons: 1,
         duration: brainImaging5.duration?.estimatedStudyMinutes ?? null,
-        topics: brainImaging5.sections.map(section => section.title)
+        topics: brainImaging5.sections.map((section) => section.title)
       },
       {
-        id: "brain-imaging-lecture-6",
-        group: "lectures",
-        name: "שיעור 6 — אות MRI, fMRI, רזולוציה ויחס אות לרעש",
+        id: 'brain-imaging-lecture-6',
+        group: 'lectures',
+        name: brainImaging6.title,
         description: brainImaging6.description,
         lessonIds: [brainImaging6.id],
         lessons: 1,
         duration: brainImaging6.duration?.estimatedStudyMinutes ?? null,
-        topics: brainImaging6.sections.map(section => section.title)
+        topics: brainImaging6.sections.map((section) => section.title)
       },
+      {
+        id: 'brain-imaging-lecture-7',
+        group: 'lectures',
+        name: brainImaging7.title,
+        description: brainImaging7.description,
+        lessonIds: [brainImaging7.id],
+        lessons: 1,
+        duration: brainImaging7.duration?.estimatedStudyMinutes ?? null,
+        topics: brainImaging7.sections.map((section) => section.title)
+      },
+      {
+        id: 'brain-imaging-lecture-8',
+        group: 'lectures',
+        name: brainImaging8.title,
+        description: brainImaging8.description,
+        lessonIds: [brainImaging8.id],
+        lessons: 1,
+        duration: brainImaging8.duration?.estimatedStudyMinutes ?? null,
+        topics: brainImaging8.sections.map((section) => section.title)
+      }
     ]
   },
 

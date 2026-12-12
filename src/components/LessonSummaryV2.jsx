@@ -4,11 +4,14 @@ import {
 } from "lucide-react";
 import ProcessFlow from "./ProcessFlow";
 import GeneticsLab from "./GeneticsLab";
+import NeuroLab, { NEURO_WIDGETS } from "./NeuroLab";
+import ImagingLab, { IMAGING_WIDGETS } from "./ImagingLab";
 import LessonVisual from "./LessonVisual";
 import InteractiveImage from "./InteractiveImage";
 import MathLessonContent from "./MathLessonContent";
 import RepetitiveDNAHierarchy from "./RepetitiveDNAHierarchy";
 import { assetUrl } from "../utils/assetUrl";
+import { isolateLtr } from "../utils/bidi";
 import { toV2Section } from "../utils/toV2Section";
 import "../styles/lesson-v2.css";
 
@@ -17,23 +20,18 @@ import "../styles/lesson-v2.css";
 // → pitfall and exam tip → check. Older sections are adapted by toV2Section into an
 // ordered "flow" of the same building blocks. Terms and source slides sit in a side rail.
 
-// Crosses such as "♀dd × ♂DD" are left-to-right islands inside Hebrew text;
-// isolate them so the bidi algorithm keeps each sex sign on its own parent.
-const CROSS = /[♀♂][^\s×]+ × [♀♂][^\s,.;:)]+/g;
-const isolate = (text) => String(text).replace(CROSS, (m) => "\u2066" + m + "\u2069");
-
 // Renders **bold** spans inside plain text.
 function Rich({ text }) {
   if (!text) return null;
-  return isolate(text).split(/\*\*(.+?)\*\*/g).map((part, i) =>
-    i % 2 ? <strong key={i}>{part}</strong> : <React.Fragment key={i}>{part}</React.Fragment>
+  return String(text).split(/\*\*(.+?)\*\*/g).map((part, i) =>
+    i % 2 ? <strong key={i}>{isolateLtr(part)}</strong> : <React.Fragment key={i}>{isolateLtr(part)}</React.Fragment>
   );
 }
 
 function Cell({ value, as: Tag = "td", ...rest }) {
   const text = typeof value === "object" && value ? value.text : value;
   const tone = typeof value === "object" && value?.tone ? ` v2-cell--${value.tone}` : "";
-  return <Tag dir="auto" className={tone.trim() || undefined} {...rest}><Rich text={text} /></Tag>;
+  return <Tag dir={/[א-ת]/.test(text) ? "rtl" : "auto"} className={tone.trim() || undefined} {...rest}><Rich text={text} /></Tag>;
 }
 
 function TopicTable({ table }) {
@@ -43,7 +41,7 @@ function TopicTable({ table }) {
       <div className="v2-table-scroll" role="region" tabIndex={0} aria-label={table.title || "טבלה"}>
         <table>
           <thead>
-            <tr>{table.columns.map((col, i) => <th scope="col" key={i}>{col}</th>)}</tr>
+            <tr>{table.columns.map((col, i) => <th scope="col" key={i}><Rich text={col} /></th>)}</tr>
           </thead>
           <tbody>
             {table.rows.map((row, ri) => (
@@ -114,18 +112,38 @@ function SlideViewer({ slide, onClose }) {
   );
 }
 
+// Illustrations that belong to the explanation itself. They sit in the reading column,
+// right after the bottom line; a click opens the large view.
+function Figures({ items, onOpen }) {
+  return (
+    <div className={`v2-figures${items.length > 1 ? " v2-figures--many" : ""}`}>
+      {items.map(fig => (
+        <figure key={fig.src}>
+          <button type="button" onClick={() => onOpen(fig)} aria-label={`הגדלה: ${fig.alt}`}>
+            <img src={assetUrl(fig.src)} alt={fig.alt} loading="lazy" />
+          </button>
+          <figcaption><Rich text={fig.caption} /></figcaption>
+        </figure>
+      ))}
+    </div>
+  );
+}
+
 function Visual({ block }) {
   return (
     <div className="v2-visual">
-      {block.type === "lab" ? <GeneticsLab block={block} />
+      {block.type === "lab" ? (IMAGING_WIDGETS[block.widget] ? <ImagingLab block={block} />
+        : NEURO_WIDGETS[block.widget] ? <NeuroLab block={block} /> : <GeneticsLab block={block} />)
         : block.type === "process" ? <ProcessFlow block={block} /> : <LessonVisual block={block} />}
     </div>
   );
 }
 
 // One main-column item of an adapted (older-format) section.
-function FlowItem({ item }) {
+function FlowItem({ item, onOpen }) {
   switch (item.kind) {
+    case "figures":
+      return <Figures items={item.items} onOpen={onOpen} />;
     case "para":
       return <p className="v2-para"><Rich text={item.text} /></p>;
     case "subhead":
@@ -240,7 +258,7 @@ export default function LessonSummaryV2({
                     נושא {index + 1} מתוך {sections.length}
                     {pages.length > 0 && ` · ${pages.length > 1 ? "שקופיות" : "שקופית"} ${pages.join(", ")}`}
                   </span>
-                  <h2>{section.title}</h2>
+                  <h2>{isolateLtr(section.title)}</h2>
                   {section.lead && <p className="v2-lead">{section.lead}</p>}
                 </div>
                 <button type="button" className={`v2-bookmark${saved ? " is-saved" : ""}`}
@@ -258,6 +276,8 @@ export default function LessonSummaryV2({
                 </div>
               )}
 
+              {section.figures?.length > 0 && <Figures items={section.figures} onOpen={setOpenSlide} />}
+
               {(section.body || []).map((paragraph, i) => (
                 <p className="v2-para" key={i}><Rich text={paragraph} /></p>
               ))}
@@ -266,7 +286,7 @@ export default function LessonSummaryV2({
 
               {section.visual && <Visual block={section.visual} />}
 
-              {(section.flow || []).map((item, i) => <FlowItem key={i} item={item} />)}
+              {(section.flow || []).map((item, i) => <FlowItem key={i} item={item} onOpen={setOpenSlide} />)}
 
               {(section.pitfall || section.examTip) && (
                 <div className="v2-callouts">

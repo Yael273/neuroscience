@@ -1,0 +1,1578 @@
+{
+  "id": "neuro-lesson-5",
+  "subjectId": "neuro",
+  "type": "lecture",
+  "number": 5,
+  "title": "שיעור 5 — התפתחות מערכת העצבים",
+  "shortTitle": "התפתחות מערכת העצבים",
+  "description": "מ־ectoderm ל־neural tube, neural crest, שלפוחיות המוח, קיפולי הקורטקס, התפתחות החדרים, ליקויים מולדים, והשלבים ברמת הנוירון: התרבות, נדידה, התמיינות, מיאלין וסינפסות.",
+  "language": "he",
+  "direction": "rtl",
+  "duration": {
+    "estimatedStudyMinutes": 90
+  },
+  "slides": {
+    "file": "Lesson5-Develop-2026-2027.pdf",
+    "pages": 71,
+    "contentStartsAtPage": 1
+  },
+  "readings": [
+    {
+      "title": "Nolte, The Human Brain: פרק 24, עמודים 608–615",
+      "notes": "מופנה מהמצגת (שקופיות 62, 67)."
+    }
+  ],
+  "quizAnswerNote": "לכל שאלה מופיע הסבר לאחר הבחירה. ההסברים מבוססים על המצגת.",
+  "sources": [
+    "Lesson5-Develop-2026-2027.pdf"
+  ],
+  "sections": [
+    {
+      "id": "neuro-l5-01",
+      "title": "למה ללמוד איך המוח מתפתח?",
+      "shortTitle": "מפת השיעור",
+      "slidePages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "bottomLine": "ההתפתחות היא **אמצעי להבין** שני דברים: את **הארגון של המוח הבוגר** (למה כל מבנה נמצא במקומו), ואת **הליקויים המולדים** (מה קורה כששלב מסוים משתבש).",
+      "table": {
+        "title": "מבנה השיעור",
+        "columns": [
+          "חלק",
+          "נושאים"
+        ],
+        "rows": [
+          [
+            "התפתחות וארגון",
+            "ectoderm ← primary neurulation ← סגירת ה־neural tube ← נדידת תאים ← שלפוחיות המוח"
+          ],
+          [
+            "ליקויים בהתפתחות",
+            "ליקויי סגירה, holoprosencephaly, בעיות בהתרבות ובנדידה"
+          ],
+          [
+            "הרמה הנוירונלית",
+            "התרבות ← נדידה ← התמיינות ← מיאלין ← סינפסות"
+          ]
+        ]
+      },
+      "slides": [
+        {
+          "src": "/images/neuro-lesson05/slide-02.jpg",
+          "slide": 2,
+          "alt": "נושאי השיעור"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-03.jpg",
+          "slide": 3,
+          "alt": "שלבי ההתפתחות (Carnegie stages)"
+        }
+      ],
+      "check": {
+        "question": "איך ידע על שלבי ההתפתחות עוזר להבין ליקויים מולדים?",
+        "options": [
+          "כל ליקוי קשור לשלב מסוים שהשתבש",
+          "כל הליקויים נוצרים אחרי הלידה",
+          "ליקויים לא קשורים להתפתחות"
+        ],
+        "correctAnswer": 0,
+        "explanation": "למשל, אי סגירה של ה־neural tube בשבוע הרביעי מובילה ל־anencephaly או ל־spina bifida, ובעיה בנדידה ל־lissencephaly."
+      }
+    },
+    {
+      "id": "neuro-l5-02",
+      "title": "מאיזו שכבה עוברית נוצרת מערכת העצבים?",
+      "shortTitle": "שלוש השכבות ו־ectoderm",
+      "slidePages": [
+        5,
+        6,
+        7
+      ],
+      "bottomLine": "בעובר הצעיר נוצרות **שלוש שכבות** תאים. מערכת העצבים (המרכזית וההיקפית) נוצרת מה־**ectoderm**, יחד עם העור. תאי גזע עצביים מה־ectoderm מתמיינים לנוירונים ולמאקרוגליה.",
+      "table": {
+        "title": "שלוש השכבות",
+        "columns": [
+          "שכבה",
+          "מה נוצר ממנה"
+        ],
+        "rows": [
+          [
+            "Ectoderm",
+            {
+              "text": "מערכת העצבים המרכזית וההיקפית, אפידרמיס (עור)",
+              "tone": "good"
+            }
+          ],
+          [
+            "Mesoderm",
+            "מערכת השלד, שרירים, כלי דם"
+          ],
+          [
+            "Endoderm",
+            "מעי, ריאות, כבד"
+          ]
+        ]
+      },
+      "body": [
+        "**תאי הגזע (שקופית 7):** Neural stem cell ← neuroblast (נוירון) או glioblast (אסטרוציטים ואוליגודנדרוציטים). תא גזע אפידרמלי נותן keratinocytes."
+      ],
+      "terms": [
+        {
+          "term": "Ectoderm",
+          "definition": "השכבה העוברית החיצונית. ממנה נוצרים מערכת העצבים והאפידרמיס."
+        },
+        {
+          "term": "Mesoderm",
+          "definition": "השכבה העוברית האמצעית: שלד, שרירים וכלי דם. ממנה נוצר ה־notochord."
+        }
+      ],
+      "slides": [
+        {
+          "src": "/images/neuro-lesson05/slide-05.jpg",
+          "slide": 5,
+          "alt": "היווצרות שלוש השכבות"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-06.jpg",
+          "slide": 6,
+          "alt": "מה נוצר מכל שכבה"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-07.jpg",
+          "slide": 7,
+          "alt": "תאי הגזע של ה־ectoderm"
+        }
+      ],
+      "check": {
+        "question": "מאיזו שכבה נוצרים שרירי השלד?",
+        "options": [
+          "Ectoderm",
+          "Mesoderm",
+          "Endoderm"
+        ],
+        "correctAnswer": 1,
+        "explanation": "המזודרם נותן שלד, שרירים וכלי דם. מערכת העצבים והעור נוצרים מה־ectoderm."
+      }
+    },
+    {
+      "id": "neuro-l5-03",
+      "title": "איך משטח שטוח הופך לצינור?",
+      "shortTitle": "Primary neurulation",
+      "slidePages": [
+        9,
+        10,
+        11,
+        12,
+        14,
+        15
+      ],
+      "bottomLine": "בשבוע השלישי: **neural plate** (סביב יום 16) ← **neural groove** (סביב יום 18) ← **neural tube**. סיגנלים כימיים מה־mesoderm משרים את התהליך, והסגירה מתחילה באזור שיהיה **עמוד השדרה הצווארי**.",
+      "flow": [
+        {
+          "kind": "visual",
+          "block": {
+            "type": "process",
+            "static": true,
+            "title": "שלושת השלבים",
+            "steps": [
+              {
+                "title": "Neural plate (כ־16 יום)",
+                "description": "סיגנלים מה־mesoderm משרים אזור ייחודי ב־ectoderm"
+              },
+              {
+                "title": "Neural groove (כ־18 יום)",
+                "description": "ה־plate מתקפל בהדרגה בשני קצותיו, ונוצרים neural folds"
+              },
+              {
+                "title": "Neural tube",
+                "description": "ה־groove ממשיך להתקפל עד סגירה מלאה, ונפרד מה־ectoderm שיהיה עור"
+              }
+            ]
+          }
+        }
+      ],
+      "body": [
+        "ה־mesoderm שמשתתף בארגון ה־ectoderm (ה־somites) יתמיין לחוליות עמוד השדרה ולשרירים שקשורים אליו."
+      ],
+      "terms": [
+        {
+          "term": "Primary neurulation",
+          "definition": "התהליך שבו neural plate מתקפל ל־neural groove ונסגר ל־neural tube."
+        },
+        {
+          "term": "Somite",
+          "definition": "גוש של mesoderm לצד ה־neural tube. ממנו יתפתחו חוליות ושרירים."
+        }
+      ],
+      "slides": [
+        {
+          "src": "/images/neuro-lesson05/slide-09.jpg",
+          "slide": 9,
+          "alt": "שלב 1: neural plate"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-10.jpg",
+          "slide": 10,
+          "alt": "שלב 2: neural groove"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-11.jpg",
+          "slide": 11,
+          "alt": "שני השלבים הראשונים"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-12.jpg",
+          "slide": 12,
+          "alt": "שלב 3: neural tube"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-14.jpg",
+          "slide": 14,
+          "alt": "שלושת השלבים יחד"
+        }
+      ],
+      "check": {
+        "question": "איזו רקמה שולחת את הסיגנלים שיוצרים את ה־neural plate?",
+        "options": [
+          "Mesoderm",
+          "Endoderm",
+          "Neural crest"
+        ],
+        "correctAnswer": 0,
+        "explanation": "סיגנלים כימיים שמקורם ב־mesoderm משרים את היצירה של ה־neural plate ב־ectoderm."
+      }
+    },
+    {
+      "id": "neuro-l5-04",
+      "title": "מה תפקיד ה־notochord?",
+      "shortTitle": "Notochord",
+      "slidePages": [
+        13
+      ],
+      "bottomLine": "ה־**notochord** הוא ציר האורך של העובר, ונוצר מה־**mesoderm**. הוא משתתף ב**השריה** של ה־neural tube ומהווה בסיס לחוליות. בבני אדם הוא מתמיין ל**דיסקים שבין החוליות**.",
+      "slides": [
+        {
+          "src": "/images/neuro-lesson05/slide-13.jpg",
+          "slide": 13,
+          "alt": "Notochord"
+        }
+      ],
+      "check": {
+        "question": "למה מתמיין ה־notochord אצל בני אדם?",
+        "options": [
+          "לדיסקים שבין החוליות",
+          "לחוט השדרה",
+          "לקליפת המוח"
+        ],
+        "correctAnswer": 0,
+        "explanation": "ה־notochord עצמו לא הופך למערכת עצבים. הוא משרה אותה, ובסוף מתמיין לדיסקים הבין־חולייתיים."
+      }
+    },
+    {
+      "id": "neuro-l5-05",
+      "title": "איך הצינור נסגר, ומה הוא יהיה?",
+      "shortTitle": "סגירת ה־neural tube",
+      "slidePages": [
+        16,
+        17,
+        18
+      ],
+      "bottomLine": "הסגירה מתחילה ב**רמה הצווארית** ומתקדמת לשני הכיוונים. ה־**rostral neuropore** (עתיד להיות המוח) נסגר ביום **24**, וה־**caudal neuropore** (עתיד להיות חוט השדרה) ביום **27**. הצינור יהיה המוח וחוט השדרה, ו**החלל שלו: מערכת החדרים**.",
+      "visual": {
+        "type": "lab",
+        "widget": "neuraltube",
+        "title": "הצינור העצבי, יום אחר יום",
+        "lead": "הזיזי את הסרגל כדי לראות את השלבים. אחר כך בחרי אי סגירה בקצה אחד וראי איזה ליקוי נוצר."
+      },
+      "pitfall": "הסגירה **לא** מתחילה בקצה. היא מתחילה ברמה הצווארית, ולכן שני הקצוות (neuropores) הם האחרונים להיסגר, וגם הפגיעים ביותר.",
+      "examTip": "המצגת נותנת שני תאריכים לסגירת ה־caudal neuropore: יום 27 (שקופית 17) ויום 26 (הטבלה בשקופית 49). ברוסטרלי שניהם מסכימים: יום 24.",
+      "terms": [
+        {
+          "term": "Rostral neuropore",
+          "definition": "הפתח הקדמי של ה־neural tube. נסגר ביום 24."
+        },
+        {
+          "term": "Caudal neuropore",
+          "definition": "הפתח האחורי של ה־neural tube. נסגר סביב יום 26–27."
+        }
+      ],
+      "slides": [
+        {
+          "src": "/images/neuro-lesson05/slide-16.jpg",
+          "slide": 16,
+          "alt": "ה־neural tube במיקרוסקופ"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-17.jpg",
+          "slide": 17,
+          "alt": "סגירה הדרגתית"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-18.jpg",
+          "slide": 18,
+          "alt": "החלל: מערכת החדרים"
+        }
+      ],
+      "check": {
+        "question": "איזה חלק של ה־neural tube נסגר ראשון?",
+        "options": [
+          "הרמה הצווארית",
+          "הקצה הקדמי (rostral)",
+          "הקצה האחורי (caudal)"
+        ],
+        "correctAnswer": 0,
+        "explanation": "הסגירה מתחילה ברמה הצווארית ומתקדמת לכיוון הראש ולכיוון הזנב. הקצוות נסגרים אחרונים."
+      }
+    },
+    {
+      "id": "neuro-l5-06",
+      "title": "מה קורה כשהצינור לא נסגר?",
+      "shortTitle": "ליקויי סגירה",
+      "slidePages": [
+        47,
+        48,
+        52
+      ],
+      "bottomLine": "ליקויי סגירה מופיעים בכ־**1 ל־1000 לידות**. אי סגירה **קדמית** ← **anencephaly**. **אחורית** ← **spina bifida**. אי סגירה **מוחלטת** ← **craniorachischisis**. אפשר לזהות אותם בבדיקת **alpha-fetoprotein**.",
+      "table": {
+        "title": "שלושת הליקויים",
+        "columns": [
+          "ליקוי",
+          "מה לא נסגר",
+          "התוצאה"
+        ],
+        "rows": [
+          [
+            "Craniorachischisis",
+            "הצינור כולו",
+            "ה־CNS נראה כחריץ פתוח על פני הראש והגוף. יכולים להיות שיבושים נלווים בגולגולת ובחוליות"
+          ],
+          [
+            "Anencephaly",
+            "החלק הקדמי",
+            "ה־forebrain וחלקים מהגולגולת סביבו חסרים. שאר המוח (ה־diencephalon וה־brainstem) חשוף"
+          ],
+          [
+            "Spina bifida",
+            "החלק האחורי",
+            "התפתחות חלקית של חוט השדרה או עטיפותיו. **Myelomeningocele** (cystic) היא הצורה החמורה, ויש צורות קלות יותר עם או בלי נזק לחוט השדרה"
+          ]
+        ]
+      },
+      "examTip": "מחקרים רבים מראים קשר בין ליקויי סגירה ל**חוסר בחומצה פולית**.",
+      "terms": [
+        {
+          "term": "Anencephaly",
+          "definition": "אי סגירה של החלק הקדמי של ה־neural tube: ה־forebrain חסר."
+        },
+        {
+          "term": "Spina bifida",
+          "definition": "אי סגירה של החלק האחורי של ה־neural tube."
+        },
+        {
+          "term": "Alpha-fetoprotein",
+          "definition": "חלבון עוברי שבדיקה שלו מסייעת לזהות ליקויי סגירה."
+        }
+      ],
+      "slides": [
+        {
+          "src": "/images/neuro-lesson05/slide-52.jpg",
+          "slide": 52,
+          "alt": "ליקויים בסגירת ה־neural tube"
+        }
+      ],
+      "check": {
+        "question": "אצל עובר ה־caudal neuropore לא נסגר. מהו הליקוי הסביר?",
+        "options": [
+          "Spina bifida",
+          "Anencephaly",
+          "Holoprosencephaly"
+        ],
+        "correctAnswer": 0,
+        "explanation": "ה־caudal neuropore הוא הקצה האחורי (חוט השדרה). אי סגירה קדמית הייתה גורמת ל־anencephaly."
+      }
+    },
+    {
+      "id": "neuro-l5-07",
+      "title": "מהם תאי ה־neural crest ולאן הם נודדים?",
+      "shortTitle": "Neural crest",
+      "slidePages": [
+        19
+      ],
+      "bottomLine": "תאי **neural crest** הם תאי ectoderm משולי ה־neural tube, ש**נודדים** למקומות שונים ומתמיינים ל**רקמות פריפריאליות** מגוונות: רוב ה־PNS נוצר מהם.",
+      "table": {
+        "title": "מה נוצר מ־neural crest",
+        "columns": [
+          "רקמה"
+        ],
+        "rows": [
+          [
+            "הגנגליונים של השורש הדורסלי (dorsal root ganglia)"
+          ],
+          [
+            "חלק מהנוירונים בגנגליונים הסנסוריים של העצבים הקרניאליים"
+          ],
+          [
+            "הגנגליונים האוטונומיים"
+          ],
+          [
+            "תאי הגליה של העצבים הפריפריים (כולל תאי שוואן)"
+          ],
+          [
+            "תאי ההפרשה של ה־adrenal medulla"
+          ],
+          [
+            "תאי הפיגמנט של העור (מהאיור)"
+          ]
+        ]
+      },
+      "terms": [
+        {
+          "term": "Neural crest",
+          "definition": "תאי ectoderm משולי ה־neural tube שנודדים ויוצרים את רוב ה־PNS, את ה־adrenal medulla ותאי פיגמנט."
+        }
+      ],
+      "slides": [
+        {
+          "src": "/images/neuro-lesson05/slide-19.jpg",
+          "slide": 19,
+          "alt": "לאן תאי ה־neural crest נודדים"
+        }
+      ],
+      "check": {
+        "question": "מאיפה מגיעים הנוירונים של ה־dorsal root ganglia?",
+        "options": [
+          "מ־neural crest",
+          "מה־neural tube",
+          "מה־notochord"
+        ],
+        "correctAnswer": 0,
+        "explanation": "ה־neural tube יוצר את ה־CNS. גופי התאים של ה־primary afferents בגנגליון הדורסלי מגיעים מ־neural crest."
+      }
+    },
+    {
+      "id": "neuro-l5-08",
+      "title": "איך תא \"יודע\" להיות סנסורי או מוטורי?",
+      "shortTitle": "גרדיאנטים ו־alar/basal plate",
+      "slidePages": [
+        20,
+        21,
+        22
+      ],
+      "bottomLine": "ההתמיינות נקבעת לפי **גרדיאנטים** של חומרים בשני צירים. בציר דורסלי–ונטרלי: **BMP** מלמעלה ו**SHH** מלמטה. בשבוע הרביעי: ה־**alar plate** (דורסלי) ← נוירונים **סנסוריים**, וה־**basal plate** (ונטרלי) ← **מוטוריים**.",
+      "table": {
+        "title": "החומרים בכל כיוון",
+        "columns": [
+          "כיוון",
+          "חומר"
+        ],
+        "rows": [
+          [
+            "Dorsal",
+            "bone morphogenetic proteins (BMPs)"
+          ],
+          [
+            "Ventral",
+            "sonic hedgehog (SHH)"
+          ],
+          [
+            "Rostral",
+            "Noggin (השם הנוסף לא חובה לזכור)"
+          ],
+          [
+            "Caudal",
+            "WNT (השם הנוסף לא חובה לזכור)"
+          ]
+        ],
+        "caption": "בשקופית 21 כתוב במפורש: no need to remember these additional names."
+      },
+      "body": [
+        "ה־**sulcus limitans** מפריד בין ה־alar plate ל־basal plate.",
+        "הארגון הזה נשמר במוח הבוגר: בחוט השדרה הקרן האחורית (posterior horn) סנסורית, והקרן הקדמית (anterior horn) מוטורית."
+      ],
+      "terms": [
+        {
+          "term": "Alar plate",
+          "definition": "החלק הדורסלי של ה־neural tube: נוירונים סנסוריים (מגע וכאב מהגוף)."
+        },
+        {
+          "term": "Basal plate",
+          "definition": "החלק הוונטרלי של ה־neural tube: נוירונים מוטוריים."
+        },
+        {
+          "term": "Sulcus limitans",
+          "definition": "החריץ שמפריד בין ה־alar plate ל־basal plate."
+        }
+      ],
+      "slides": [
+        {
+          "src": "/images/neuro-lesson05/slide-20.jpg",
+          "slide": 20,
+          "alt": "גרדיאנט דורסלי–ונטרלי"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-21.jpg",
+          "slide": 21,
+          "alt": "גרדיאנט רוסטרלי–קאודלי"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-22.jpg",
+          "slide": 22,
+          "alt": "חוט השדרה: שבוע 4, שבוע 6, בוגר"
+        }
+      ],
+      "check": {
+        "question": "אילו תאים יתפתחו מה־basal plate?",
+        "options": [
+          "נוירונים מוטוריים",
+          "נוירונים סנסוריים",
+          "תאי neural crest"
+        ],
+        "correctAnswer": 0,
+        "explanation": "ה־basal plate ונטרלי ומתמיין לנוירונים מוטוריים. ה־alar plate הדורסלי הופך לסנסורי."
+      }
+    },
+    {
+      "id": "neuro-l5-09",
+      "title": "איך 3 שלפוחיות הופכות ל־5, ומה כל אחת תהיה?",
+      "shortTitle": "שלפוחיות המוח",
+      "slidePages": [
+        23,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "bottomLine": "**שבוע 4:** 3 שלפוחיות (forebrain, midbrain, hindbrain). **שבוע 5:** 5 שלפוחיות: ה־forebrain מתחלק ל־**telencephalon** ו־**diencephalon**, וה־hindbrain ל־**metencephalon** ו־**myelencephalon**. ה־midbrain לא מתחלק.",
+      "visual": {
+        "type": "lab",
+        "widget": "vesicles",
+        "title": "מהשלפוחית למבנה הבוגר",
+        "lead": "בחרי שלב ולחצי על שלפוחית: מה נוצר ממנה במוח הבוגר, ואיזה חדר נמצא בתוכה."
+      },
+      "table": {
+        "title": "מהשלפוחיות למוח הבוגר",
+        "columns": [
+          "3 שלפוחיות",
+          "5 שלפוחיות",
+          "במוח הבוגר"
+        ],
+        "rows": [
+          [
+            "Prosencephalon (forebrain)",
+            "Telencephalon",
+            "קורטקס צרברלי, גרעיני הבסיס, היפוקמפוס, אמיגדלה"
+          ],
+          [
+            "",
+            "Diencephalon",
+            "תלמוס, היפותלמוס (והרשתית)"
+          ],
+          [
+            "Mesencephalon (midbrain)",
+            "Mesencephalon",
+            "Midbrain"
+          ],
+          [
+            "Rhombencephalon (hindbrain)",
+            "Metencephalon",
+            "פונס, צרבלום"
+          ],
+          [
+            "",
+            "Myelencephalon",
+            "מדולה"
+          ]
+        ]
+      },
+      "examTip": "שימי לב לזוגות שמתבלבלים: **met**encephalon = **פונס וצרבלום**, **myel**encephalon = **מדולה**.",
+      "terms": [
+        {
+          "term": "Telencephalon",
+          "definition": "השלפוחית הקדמית ביותר: קורטקס, גרעיני בסיס, היפוקמפוס ואמיגדלה."
+        },
+        {
+          "term": "Metencephalon",
+          "definition": "חלק של ה־hindbrain: פונס וצרבלום."
+        },
+        {
+          "term": "Myelencephalon",
+          "definition": "חלק של ה־hindbrain: מדולה."
+        }
+      ],
+      "slides": [
+        {
+          "src": "/images/neuro-lesson05/slide-23.jpg",
+          "slide": 23,
+          "alt": "3 שלפוחיות בשבוע הרביעי"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-25.jpg",
+          "slide": 25,
+          "alt": "2 כיפופים"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-27.jpg",
+          "slide": 27,
+          "alt": "5 שלפוחיות בשבוע החמישי"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-29.jpg",
+          "slide": 29,
+          "alt": "עץ המבנים המלא"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-30.jpg",
+          "slide": 30,
+          "alt": "המבנים במוח הבוגר"
+        }
+      ],
+      "check": {
+        "question": "מאיזו שלפוחית נוצר הצרבלום?",
+        "options": [
+          "Metencephalon",
+          "Myelencephalon",
+          "Mesencephalon"
+        ],
+        "correctAnswer": 0,
+        "explanation": "ה־metencephalon (חלק מה־hindbrain) נותן את הפונס ואת הצרבלום. ה־myelencephalon נותן את המדולה."
+      }
+    },
+    {
+      "id": "neuro-l5-10",
+      "title": "מה הכיפופים של הצינור משנים?",
+      "shortTitle": "Flexures וגזע המוח",
+      "slidePages": [
+        25,
+        31,
+        32
+      ],
+      "bottomLine": "הצינור מתכופף: ה־**cephalic flexure** נשאר, ה־**cervical flexure** נעלם, וה־**pontine flexure** נוצר בשבוע החמישי. ליד ה־pontine flexure יהיה **החדר הרביעי**, והכיפוף **פותח** את הצינור ומשנה את הארגון של גזע המוח.",
+      "table": {
+        "title": "חוט השדרה מול גזע המוח",
+        "columns": [
+          "",
+          "חוט השדרה",
+          "גזע המוח (אחרי ה־pontine flexure)"
+        ],
+        "rows": [
+          [
+            "צורת החלל",
+            "תעלה מרכזית צרה",
+            "רחבה ופתוחה: החדר הרביעי"
+          ],
+          [
+            "Alar plate (סנסורי)",
+            "דורסלי",
+            {
+              "text": "לטרלי",
+              "tone": "warn"
+            }
+          ],
+          [
+            "Basal plate (מוטורי)",
+            "ונטרלי",
+            {
+              "text": "מדיאלי",
+              "tone": "warn"
+            }
+          ],
+          [
+            "הגבול",
+            "Sulcus limitans",
+            "Sulcus limitans"
+          ]
+        ]
+      },
+      "body": [
+        "כשהדופן הדורסלית נפתחת כמו ספר, האזורים הסנסוריים זזים הצידה. לכן גם בגזע המוח הבוגר גרעינים סנסוריים של עצבים קרניאליים נמצאים לטרלית לגרעינים המוטוריים."
+      ],
+      "slides": [
+        {
+          "src": "/images/neuro-lesson05/slide-31.jpg",
+          "slide": 31,
+          "alt": "Pontine flexure והחדר הרביעי"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-32.jpg",
+          "slide": 32,
+          "alt": "השפעה על ארגון גזע המוח"
+        }
+      ],
+      "check": {
+        "question": "איפה יהיו הגרעינים הסנסוריים בגזע המוח הבוגר ביחס למוטוריים?",
+        "options": [
+          "לטרליים להם",
+          "מדיאליים להם",
+          "דורסליים להם בדיוק כמו בחוט השדרה"
+        ],
+        "correctAnswer": 0,
+        "explanation": "ה־pontine flexure פותח את הצינור, וה־alar plate הסנסורי זז לצדדים (לטרלי)."
+      }
+    },
+    {
+      "id": "neuro-l5-11",
+      "title": "איך ה־telencephalon גדל ומקבל צורת C?",
+      "shortTitle": "גדילת ה־telencephalon",
+      "slidePages": [
+        33,
+        34,
+        35,
+        36
+      ],
+      "bottomLine": "ה־telencephalon גדל מהר ועוטף את שאר המוח. ההמיספרות מקבלות **צורת C** על ידי **גדילה וסיבוב**. התעבות ב־telencephalon יוצרת את **גרעיני הבסיס**, והתעבות ב־diencephalon את **התלמוס וההיפותלמוס**. ה־**insula** נמצאת במקום שבו השניים מתחברים.",
+      "flow": [
+        {
+          "kind": "visual",
+          "block": {
+            "type": "process",
+            "static": true,
+            "title": "הגדילה לפי חודשים",
+            "steps": [
+              {
+                "title": "חודש שני",
+                "description": "ה־telencephalon מתחיל להתרחב. כאן נמצא המקום של ה־insula"
+              },
+              {
+                "title": "חודש שלישי",
+                "description": "ההמיספרה מתכופפת ומתחילה לקבל צורת C"
+              },
+              {
+                "title": "חודש רביעי",
+                "description": "הסיבוב נמשך: אונה טמפורלית יורדת קדימה, וה־insula מוסתרת בעומק"
+              }
+            ]
+          }
+        }
+      ],
+      "body": [
+        "הסיבוב מסביר למה מבנים רבים במוח הבוגר הם בצורת C: החדרים הלטרליים, ה־caudate, ה־fornix וההיפוקמפוס."
+      ],
+      "slides": [
+        {
+          "src": "/images/neuro-lesson05/slide-33.jpg",
+          "slide": 33,
+          "alt": "התעבויות: גרעיני בסיס ותלמוס"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-34.jpg",
+          "slide": 34,
+          "alt": "צורת C"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-35.jpg",
+          "slide": 35,
+          "alt": "המוח בשבועות שונים"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-36.jpg",
+          "slide": 36,
+          "alt": "המשך הגדילה"
+        }
+      ],
+      "check": {
+        "question": "מאיזו התעבות נוצרים גרעיני הבסיס?",
+        "options": [
+          "של ה־telencephalon",
+          "של ה־diencephalon",
+          "של ה־mesencephalon"
+        ],
+        "correctAnswer": 0,
+        "explanation": "התעבות ב־telencephalon נותנת את גרעיני הבסיס. ההתעבות של ה־diencephalon נותנת תלמוס והיפותלמוס."
+      }
+    },
+    {
+      "id": "neuro-l5-12",
+      "title": "מתי נוצרים קיפולי הקורטקס?",
+      "shortTitle": "קיפולי הקורטקס",
+      "slidePages": [
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "bottomLine": "בשבועות 19–21 המוח עוד כמעט **חלק**. הקיפולים מופיעים בהדרגה, ועד שבוע **32** הם ברורים. לפי Xu et al. (2022), שטח הפנים של הקורטקס גדל **באופן אקספוננציאלי** בשליש השני והשלישי.",
+      "table": {
+        "title": "מדדי הקורטקס לפי Xu et al. (2022)",
+        "columns": [
+          "מדד",
+          "דפוס השינוי"
+        ],
+        "rows": [
+          [
+            "שטח פנים (surface area)",
+            "גדילה אקספוננציאלית"
+          ],
+          [
+            "עובי (thickness)",
+            "שינוי דו־פאזי"
+          ],
+          [
+            "עקמומיות (curvature)",
+            "עלייה לא ליניארית"
+          ],
+          [
+            "עומק החריצים (sulcal depth)",
+            "עלייה ליניארית"
+          ]
+        ],
+        "caption": "אטלס מ־90 מוחות; סריקות MRI של 219 נשים בהיריון תקין, בשבועות 20–40."
+      },
+      "body": [
+        "ב־MRI עוברי (T2) רואים איך ה־lateral sulcus (Sylvian) מעמיק ומסתיר את ה־insula, וה־subarachnoid space מצטמצם ככל שהמוח גדל.",
+        "החריצים המוקדמים: Sylvian fissure, אחריו central sulcus, ואז ה־precentral וה־postcentral gyri."
+      ],
+      "slides": [
+        {
+          "src": "/images/neuro-lesson05/slide-37.jpg",
+          "slide": 37,
+          "alt": "קיפולים ב־MRI עוברי"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-38.jpg",
+          "slide": 38,
+          "alt": "שבועות 19 ו־21"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-39.jpg",
+          "slide": 39,
+          "alt": "שבועות 25 ו־26"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-40.jpg",
+          "slide": 40,
+          "alt": "שבוע 32"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-41.jpg",
+          "slide": 41,
+          "alt": "גדילת שטח הפנים"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-42.jpg",
+          "slide": 42,
+          "alt": "עובי, עקמומיות ועומק"
+        }
+      ],
+      "check": {
+        "question": "איך גדל שטח הפנים של הקורטקס בין שבוע 24 ל־38?",
+        "options": [
+          "אקספוננציאלית",
+          "ליניארית",
+          "הוא קבוע"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Xu et al. מצאו exponential expansion של שטח הפנים, שמתאים להופעת הקיפולים."
+      }
+    },
+    {
+      "id": "neuro-l5-13",
+      "title": "איך נוצרים החדרים וה־choroid plexus?",
+      "shortTitle": "החדרים ו־choroid plexus",
+      "slidePages": [
+        43,
+        44,
+        45,
+        46
+      ],
+      "bottomLine": "החלל של ה־neural tube הופך לחדרים: הוא **מתרחב** בשלפוחיות (חדרים לטרליים, שלישי ורביעי) ונשאר **צר** ב־midbrain (aqueduct). ה־**choroid plexus** נוצר כשכלי דם **נכנסים** לתוך חלל החדרים.",
+      "table": {
+        "title": "איזה חדר בכל שלפוחית",
+        "columns": [
+          "שלפוחית",
+          "החלל הבוגר"
+        ],
+        "rows": [
+          [
+            "Telencephalon",
+            "חדרים לטרליים"
+          ],
+          [
+            "Diencephalon",
+            "חדר שלישי"
+          ],
+          [
+            "Mesencephalon",
+            "Cerebral aqueduct"
+          ],
+          [
+            "Rhombencephalon",
+            "חדר רביעי (עם גג דק שהוא ממברנה)"
+          ],
+          [
+            "חוט השדרה",
+            "Central canal"
+          ]
+        ]
+      },
+      "body": [
+        "החדרים הלטרליים מתחברים לשלישי דרך ה־interventricular foramen. המבנה הסופי נראה בשקופית 45: corpus callosum, חדר לטרלי, חדר שלישי, aqueduct וחדר רביעי.",
+        "ה־choroid plexus: בשבוע 6 הכניסה של כלי הדם מתחילה, ובשבוע 15 היא בולטת בתוך החדר."
+      ],
+      "slides": [
+        {
+          "src": "/images/neuro-lesson05/slide-43.jpg",
+          "slide": 43,
+          "alt": "החדרים בימים 37–50"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-44.jpg",
+          "slide": 44,
+          "alt": "מעובר ועד יילוד"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-45.jpg",
+          "slide": 45,
+          "alt": "החדרים במוח הבוגר"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-46.jpg",
+          "slide": 46,
+          "alt": "Choroid plexus"
+        }
+      ],
+      "check": {
+        "question": "איזה חלל נוצר מהחלל של ה־mesencephalon?",
+        "options": [
+          "Cerebral aqueduct",
+          "חדר שלישי",
+          "חדר רביעי"
+        ],
+        "correctAnswer": 0,
+        "explanation": "ה־mesencephalon כמעט לא מתרחב, ולכן החלל שלו נשאר צר: ה־cerebral aqueduct."
+      }
+    },
+    {
+      "id": "neuro-l5-14",
+      "title": "מהי holoprosencephaly?",
+      "shortTitle": "Holoprosencephaly",
+      "slidePages": [
+        53,
+        54
+      ],
+      "bottomLine": "**Holoprosencephaly** היא בעיה ב**הפרדה** של ה־prosencephalon ל־telencephalon ול־diencephalon, תהליך שמתחיל בשבוע **הרביעי** ומסתיים במהלך החודש **השני**. התוצאה: מוח קדמי שלא התחלק כראוי.",
+      "pitfall": "זה **לא** ליקוי סגירה של ה־neural tube. הצינור נסגר, אבל השלפוחית הקדמית לא התחלקה.",
+      "terms": [
+        {
+          "term": "Holoprosencephaly",
+          "definition": "כישלון בהפרדת ה־prosencephalon ל־telencephalon ול־diencephalon."
+        }
+      ],
+      "slides": [
+        {
+          "src": "/images/neuro-lesson05/slide-53.jpg",
+          "slide": 53,
+          "alt": "הפרדת ה־prosencephalon"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-54.jpg",
+          "slide": 54,
+          "alt": "Holoprosencephaly"
+        }
+      ],
+      "check": {
+        "question": "איזה תהליך השתבש ב־holoprosencephaly?",
+        "options": [
+          "חלוקת ה־forebrain לשתי שלפוחיות",
+          "סגירת ה־rostral neuropore",
+          "נדידה של נוירונים"
+        ],
+        "correctAnswer": 0,
+        "explanation": "ה־prosencephalon לא מתחלק כראוי ל־telencephalon ול־diencephalon."
+      }
+    },
+    {
+      "id": "neuro-l5-15",
+      "title": "מה קורה ברמת התא: התרבות, נדידה והתמיינות",
+      "shortTitle": "התרבות, נדידה, התמיינות",
+      "slidePages": [
+        55,
+        57,
+        58,
+        59,
+        60,
+        61
+      ],
+      "bottomLine": "שלושה שלבים: (1) **התרבות**: תאי גזע ← neuroblasts (נוירונים) ו־glioblasts (גליה). (2) **נדידה** לאורך **radial glia**, כשהשכבות **העמוקות נוצרות ראשונות**. (3) **התמיינות**: קודם האקסון, ורק ביעד הדנדריטים. ההתרבות והנדידה בעיקר בחודשים **3–5**.",
+      "table": {
+        "title": "שלושת השלבים",
+        "columns": [
+          "שלב",
+          "מה קורה"
+        ],
+        "rows": [
+          [
+            "1. Proliferation (התרבות)",
+            "תאי גזע מתחלקים שוב ושוב. Neuroblasts ← נוירונים, glioblasts ← גליה"
+          ],
+          [
+            "2. Migration (נדידה)",
+            "הנוירונים נעים ליעד בהכוונת גורמים ספציפיים, על תאי radial glia (Rakic, 1974). השכבות העמוקות של הקורטקס נוצרות ראשונות"
+          ],
+          [
+            "3. Differentiation (התמיינות)",
+            "התא מקבל צורה, עם אקסון ודנדריטים. האקסון גדל **לפני** הדנדריטים ויכול להיגרר אחריו כמו זנב. הדנדריטים מתרבים כשהתא מגיע ליעד הסופי"
+          ]
+        ]
+      },
+      "body": [
+        "**ליקויים בהתרבות ובנדידה** (לא קשורים לסגירת ה־neural tube):",
+        "**Abnormal gyral patterns**, ו**Ectopic gray matter**: חומר אפור במקום לא נכון. ב־**heterotopia** נוירונים לא הגיעו ליעד (בשקופית: תינוקת בת שבועיים עם פרכוסים). **Lissencephaly**: מוח **חלק** בלי קיפולים, בגלל פגם בנדידה."
+      ],
+      "terms": [
+        {
+          "term": "Radial glia",
+          "definition": "תאי גליה רדיאליים שעליהם הנוירונים נודדים אל השכבות של הקורטקס."
+        },
+        {
+          "term": "Heterotopia",
+          "definition": "ריכוז של נוירונים במקום לא תקין, בגלל נדידה פגומה. קשור לפרכוסים."
+        },
+        {
+          "term": "Lissencephaly",
+          "definition": "מוח חלק, בלי קיפולים, בגלל פגם בנדידת תאים."
+        }
+      ],
+      "slides": [
+        {
+          "src": "/images/neuro-lesson05/slide-57.jpg",
+          "slide": 57,
+          "alt": "שלושת השלבים"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-58.jpg",
+          "slide": 58,
+          "alt": "Radial glia"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-59.jpg",
+          "slide": 59,
+          "alt": "בניית שכבות הקורטקס"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-60.jpg",
+          "slide": 60,
+          "alt": "Heterotopia"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-61.jpg",
+          "slide": 61,
+          "alt": "Lissencephaly"
+        }
+      ],
+      "check": {
+        "question": "איזה שלב השתבש ב־lissencephaly?",
+        "options": [
+          "נדידת הנוירונים",
+          "סגירת ה־neural tube",
+          "מיאלינציה"
+        ],
+        "correctAnswer": 0,
+        "explanation": "כשהנדידה פגומה, השכבות של הקורטקס לא נבנות כראוי והקיפולים לא נוצרים."
+      }
+    },
+    {
+      "id": "neuro-l5-16",
+      "title": "מתי מסתיימת יצירת המיאלין?",
+      "shortTitle": "מיאלינציה",
+      "slidePages": [
+        62,
+        63,
+        64,
+        65,
+        66
+      ],
+      "bottomLine": "**מיאלינציה** מתחילה ב**חוט השדרה** וממשיכה ל**מוח**, עם תאי גליה שיוצרים את העטיפה השומנית. היא **נמשכת הרבה אחרי הלידה**, עד לבגרות, ומתרחשת ב**גלים**.",
+      "body": [
+        "לפי de Faria et al. (2021), המיאלין עולה ב**ילדות המוקדמת** וב**התבגרות** (הגלים המסומנים), מגיע לשיא בבגרות, ויורד בזקנה.",
+        "ב־MRI רואים את ההבדל בחומר הלבן (corpus callosum, internal capsule) בין גיל 5 חודשים ל־24 חודשים, ושינוי ממושך עד גיל 22.",
+        "**Callosal agenesis:** היעדר של corpus callosum. השקופית מראה דוגמה ב־**fetal alcohol syndrome**."
+      ],
+      "slides": [
+        {
+          "src": "/images/neuro-lesson05/slide-62.jpg",
+          "slide": 62,
+          "alt": "מיאלינציה"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-63.jpg",
+          "slide": 63,
+          "alt": "מיאלין אחרי הלידה"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-65.jpg",
+          "slide": 65,
+          "alt": "המיאלין לאורך החיים"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-66.jpg",
+          "slide": 66,
+          "alt": "Callosal agenesis"
+        }
+      ],
+      "check": {
+        "question": "איפה מתחילה המיאלינציה?",
+        "options": [
+          "בחוט השדרה",
+          "בקורטקס הפרונטלי",
+          "בכל המוח בו־זמנית"
+        ],
+        "correctAnswer": 0,
+        "explanation": "המיאלינציה מתחילה בחוט השדרה ואחריו במוח, בתהליך שנמשך עד הבגרות."
+      }
+    },
+    {
+      "id": "neuro-l5-17",
+      "title": "איך הניסיון מעצב את הסינפסות?",
+      "shortTitle": "סינפסות וגיזום",
+      "slidePages": [
+        67,
+        68,
+        69,
+        70
+      ],
+      "bottomLine": "**Synaptogenesis** מתחילה סביב שבוע **27** להיריון. אחר כך מתרחש **גיזום** (pruning): סינפסות חלשות מסולקות וחזקות נשמרות, לפי **הניסיון**: מה שפעיל יותר נשמר. נוירונים מיותרים מתים ב**אפופטוזיס**.",
+      "table": {
+        "title": "צפיפות הסינפסות לאורך החיים (שקופית 68)",
+        "columns": [
+          "שלב",
+          "מה קורה"
+        ],
+        "rows": [
+          [
+            "לפני הלידה",
+            "experience independent: בנייה בלי תלות בניסיון"
+          ],
+          [
+            "אחרי הלידה ובילדות",
+            "experience expectant: עלייה חדה ושיא"
+          ],
+          [
+            "התבגרות",
+            "גיזום: ירידה"
+          ],
+          [
+            "בגרות",
+            "experience dependent: שינוי לפי למידה"
+          ]
+        ]
+      },
+      "body": [
+        "בקורטקס האנושי השיא ב־**striate cortex** (ראייה) מגיע **לפני** ה־**prefrontal cortex**. האזורים הקדמיים מבשילים מאוחר יותר.",
+        "**Dendritic arborization:** בשקופית 69 רואים את עץ הדנדריטים ב־Broca's area גדל ומסתעף מהלידה ועד גיל 24 חודשים."
+      ],
+      "terms": [
+        {
+          "term": "Synaptogenesis",
+          "definition": "יצירת סינפסות, מסביב לשבוע 27 ואילך."
+        },
+        {
+          "term": "Synaptic pruning",
+          "definition": "סילוק סינפסות חלשות וחיזוק הפעילות יותר, בהתאם לניסיון."
+        },
+        {
+          "term": "Apoptosis",
+          "definition": "מוות תאי מתוכנת של נוירונים בהתפתחות."
+        }
+      ],
+      "slides": [
+        {
+          "src": "/images/neuro-lesson05/slide-68.jpg",
+          "slide": 68,
+          "alt": "יצירה וגיזום של סינפסות"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-69.jpg",
+          "slide": 69,
+          "alt": "Dendritic arborization"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-70.jpg",
+          "slide": 70,
+          "alt": "התהליכים בשליש השני והשלישי"
+        }
+      ],
+      "check": {
+        "question": "מה קובע אילו סינפסות יישמרו?",
+        "options": [
+          "מידת הפעילות שלהן, לפי הניסיון",
+          "הגודל של הנוירון",
+          "הן נשמרות כולן"
+        ],
+        "correctAnswer": 0,
+        "explanation": "קשרים שהופעלו הרבה נשמרים ומתחזקים. החלשים מסולקים."
+      }
+    },
+    {
+      "id": "neuro-l5-18",
+      "title": "ציר הזמן: מה קורה ומתי?",
+      "shortTitle": "סיכום: ציר הזמן",
+      "slidePages": [
+        49,
+        50,
+        51,
+        71
+      ],
+      "bottomLine": "**שבועות 3–4:** הצינור נבנה ונסגר. **שבוע 5:** 5 שלפוחיות. **שבועות 8–16:** התרבות ונדידה. **משבוע 16:** קיפולים וסינפסות. **אחרי הלידה:** מיאלינציה, גיזום והבשלה.",
+      "table": {
+        "title": "ציר הזמן והליקויים (שקופיות 49–51)",
+        "columns": [
+          "שבוע",
+          "מה קורה",
+          "ליקויים אפשריים"
+        ],
+        "rows": [
+          [
+            "3",
+            "Neural groove ו־folds, 3 שלפוחיות, cervical ו־cephalic flexures, נוירונים מוטוריים",
+            "ליקויי סגירה"
+          ],
+          [
+            "4",
+            "הצינור מתחיל להיסגר (יום 22), הקצה הקדמי נסגר (24) והאחורי (26), neural crest מתחיל לנדוד",
+            "ליקויי סגירה, holoprosencephaly"
+          ],
+          [
+            "5",
+            "Pontine flexure, 5 שלפוחיות, sulcus limitans, גרעיני הבסיס, תלמוס והיפותלמוס מתחילים",
+            "Holoprosencephaly, ליקויים בחוט השדרה הסקרלי"
+          ],
+          [
+            "6–7",
+            "Telencephalon גדל, צרבלום, choroid plexus, insula",
+            ""
+          ],
+          [
+            "8–12",
+            "התרבות נוירונים, קורטקס צרברלי וצרבלרי מתחילים, internal capsule, רפלקסים מופיעים",
+            "בעיות בהתרבות ובנדידה"
+          ],
+          [
+            "12–16",
+            "התרבות ונדידה, התמיינות גליה, corpus callosum",
+            "בעיות בהתרבות ובנדידה (למשל gyri לא תקינים)"
+          ],
+          [
+            "16–40",
+            "נדידה, sulci, התרבות גליה, קצת מיאלין (רובו אחרי הלידה), סינפסות",
+            "דימום ואירועים הרסניים אחרים"
+          ]
+        ]
+      },
+      "body": [
+        "**עקומות הגדילה (Bethlehem et al., 2022; יותר מ־120,000 סריקות):** עובי הקורטקס מגיע לשיא בינקות המאוחרת, נפח החומר האפור בילדות, החומר הלבן בבגרות הצעירה. נפח החדרים גדל מהר רק בגיל מבוגר."
+      ],
+      "visual": {
+        "type": "lab",
+        "widget": "quiz",
+        "title": "איזה שלב השתבש?",
+        "lead": "לכל ליקוי או מצב בחרי את השלב שקשור אליו.",
+        "choices": [
+          "סגירת ה־neural tube",
+          "הפרדת ה־prosencephalon",
+          "נדידת נוירונים",
+          "מיאלינציה",
+          "סינפסות וגיזום"
+        ],
+        "items": [
+          {
+            "q": "Spina bifida",
+            "answer": 0,
+            "why": "אי סגירה של הקצה האחורי של ה־neural tube (שבוע 4)."
+          },
+          {
+            "q": "Lissencephaly: מוח חלק בלי קיפולים",
+            "answer": 2,
+            "why": "נדידה פגומה של תאים, ולכן הקיפולים לא נוצרים."
+          },
+          {
+            "q": "Holoprosencephaly",
+            "answer": 1,
+            "why": "ה־prosencephalon לא מתחלק כראוי ל־telencephalon ול־diencephalon (שבועות 4–8)."
+          },
+          {
+            "q": "Anencephaly",
+            "answer": 0,
+            "why": "אי סגירה של ה־rostral neuropore."
+          },
+          {
+            "q": "Heterotopia עם פרכוסים",
+            "answer": 2,
+            "why": "נוירונים שנתקעו במקום לא נכון בזמן הנדידה."
+          },
+          {
+            "q": "תהליך שנמשך עד הבגרות ומתחיל בחוט השדרה",
+            "answer": 3,
+            "why": "המיאלינציה."
+          },
+          {
+            "q": "סילוק קשרים חלשים לפי הניסיון",
+            "answer": 4,
+            "why": "Synaptic pruning."
+          },
+          {
+            "q": "Craniorachischisis",
+            "answer": 0,
+            "why": "אי סגירה מוחלטת של ה־neural tube."
+          }
+        ]
+      },
+      "slides": [
+        {
+          "src": "/images/neuro-lesson05/slide-49.jpg",
+          "slide": 49,
+          "alt": "שבועות 3–5"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-50.jpg",
+          "slide": 50,
+          "alt": "שבועות 6–12"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-51.jpg",
+          "slide": 51,
+          "alt": "שבועות 12–40"
+        },
+        {
+          "src": "/images/neuro-lesson05/slide-71.jpg",
+          "slide": 71,
+          "alt": "עקומות גדילה של המוח"
+        }
+      ],
+      "check": {
+        "question": "מה מגיע לשיא ראשון לפי עקומות הגדילה?",
+        "options": [
+          "עובי הקורטקס",
+          "נפח החומר הלבן",
+          "נפח החדרים"
+        ],
+        "correctAnswer": 0,
+        "explanation": "עובי הקורטקס מגיע לשיא בינקות, אחריו החומר האפור בילדות, החומר הלבן בבגרות הצעירה, והחדרים גדלים רק בגיל מבוגר."
+      }
+    }
+  ],
+  "concepts": [
+    {
+      "term": "Ectoderm",
+      "definition": "השכבה העוברית החיצונית. ממנה נוצרים מערכת העצבים והאפידרמיס."
+    },
+    {
+      "term": "Mesoderm",
+      "definition": "השכבה העוברית האמצעית: שלד, שרירים וכלי דם. ממנה נוצר ה־notochord."
+    },
+    {
+      "term": "Primary neurulation",
+      "definition": "התהליך שבו neural plate מתקפל ל־neural groove ונסגר ל־neural tube."
+    },
+    {
+      "term": "Somite",
+      "definition": "גוש של mesoderm לצד ה־neural tube. ממנו יתפתחו חוליות ושרירים."
+    },
+    {
+      "term": "Rostral neuropore",
+      "definition": "הפתח הקדמי של ה־neural tube. נסגר ביום 24."
+    },
+    {
+      "term": "Caudal neuropore",
+      "definition": "הפתח האחורי של ה־neural tube. נסגר סביב יום 26–27."
+    },
+    {
+      "term": "Anencephaly",
+      "definition": "אי סגירה של החלק הקדמי של ה־neural tube: ה־forebrain חסר."
+    },
+    {
+      "term": "Spina bifida",
+      "definition": "אי סגירה של החלק האחורי של ה־neural tube."
+    },
+    {
+      "term": "Alpha-fetoprotein",
+      "definition": "חלבון עוברי שבדיקה שלו מסייעת לזהות ליקויי סגירה."
+    },
+    {
+      "term": "Neural crest",
+      "definition": "תאי ectoderm משולי ה־neural tube שנודדים ויוצרים את רוב ה־PNS, את ה־adrenal medulla ותאי פיגמנט."
+    },
+    {
+      "term": "Alar plate",
+      "definition": "החלק הדורסלי של ה־neural tube: נוירונים סנסוריים (מגע וכאב מהגוף)."
+    },
+    {
+      "term": "Basal plate",
+      "definition": "החלק הוונטרלי של ה־neural tube: נוירונים מוטוריים."
+    },
+    {
+      "term": "Sulcus limitans",
+      "definition": "החריץ שמפריד בין ה־alar plate ל־basal plate."
+    },
+    {
+      "term": "Telencephalon",
+      "definition": "השלפוחית הקדמית ביותר: קורטקס, גרעיני בסיס, היפוקמפוס ואמיגדלה."
+    },
+    {
+      "term": "Metencephalon",
+      "definition": "חלק של ה־hindbrain: פונס וצרבלום."
+    },
+    {
+      "term": "Myelencephalon",
+      "definition": "חלק של ה־hindbrain: מדולה."
+    },
+    {
+      "term": "Holoprosencephaly",
+      "definition": "כישלון בהפרדת ה־prosencephalon ל־telencephalon ול־diencephalon."
+    },
+    {
+      "term": "Radial glia",
+      "definition": "תאי גליה רדיאליים שעליהם הנוירונים נודדים אל השכבות של הקורטקס."
+    },
+    {
+      "term": "Heterotopia",
+      "definition": "ריכוז של נוירונים במקום לא תקין, בגלל נדידה פגומה. קשור לפרכוסים."
+    },
+    {
+      "term": "Lissencephaly",
+      "definition": "מוח חלק, בלי קיפולים, בגלל פגם בנדידת תאים."
+    },
+    {
+      "term": "Synaptogenesis",
+      "definition": "יצירת סינפסות, מסביב לשבוע 27 ואילך."
+    },
+    {
+      "term": "Synaptic pruning",
+      "definition": "סילוק סינפסות חלשות וחיזוק הפעילות יותר, בהתאם לניסיון."
+    },
+    {
+      "term": "Apoptosis",
+      "definition": "מוות תאי מתוכנת של נוירונים בהתפתחות."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "neuro-l5-q1",
+      "type": "single",
+      "question": "מה נוצר מהחלל של ה־neural tube?",
+      "options": [
+        "ה־subarachnoid space",
+        "מערכת החדרים",
+        "ה־notochord"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "explanation": "החלל של הצינור הופך לחדרים ול־central canal. ה־subarachnoid space הוא מחוץ לרקמת העצבים.",
+      "source": "שקופית 18"
+    },
+    {
+      "id": "neuro-l5-q2",
+      "type": "single",
+      "question": "באיזה סדר נוצרות שכבות הקורטקס?",
+      "options": [
+        "החיצוניות קודם והעמוקות אחריהן",
+        "כולן יחד",
+        "העמוקות קודם והחיצוניות אחריהן"
+      ],
+      "correctAnswers": [
+        2
+      ],
+      "explanation": "\"Deeper cortical layers are formed first\": כל גל חדש של נוירונים חולף על פני הקודם, לאורך ה־radial glia.",
+      "source": "שקופית 57"
+    },
+    {
+      "id": "neuro-l5-q3",
+      "type": "single",
+      "question": "מה מהבאים נוצר מ־neural crest?",
+      "options": [
+        "תאי שוואן",
+        "אוליגודנדרוציטים",
+        "תאי Purkinje"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "explanation": "הגליה של העצבים הפריפריים מגיעה מ־neural crest. אוליגודנדרוציטים ותאי Purkinje הם ב־CNS, שנוצר מה־neural tube.",
+      "source": "שקופית 19"
+    },
+    {
+      "id": "neuro-l5-q4",
+      "type": "single",
+      "question": "איזה ליקוי אינו קשור לסגירת ה־neural tube?",
+      "options": [
+        "Lissencephaly",
+        "Anencephaly",
+        "Spina bifida"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "explanation": "Lissencephaly היא בעיה בנדידה, שקורית הרבה אחרי סגירת הצינור.",
+      "source": "שקופיות 52, 61"
+    },
+    {
+      "id": "neuro-l5-q5",
+      "type": "single",
+      "question": "איזה מבנה נוצר מה־myelencephalon?",
+      "options": [
+        "פונס",
+        "צרבלום",
+        "מדולה"
+      ],
+      "correctAnswers": [
+        2
+      ],
+      "explanation": "ה־myelencephalon נותן את המדולה. ה־metencephalon נותן את הפונס ואת הצרבלום.",
+      "source": "שקופית 29"
+    },
+    {
+      "id": "neuro-l5-q6",
+      "type": "single",
+      "question": "מה קורה ל־alar plate בגזע המוח אחרי ה־pontine flexure?",
+      "options": [
+        "זז מדיאלית",
+        "זז לטרלית",
+        "הופך למוטורי"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "explanation": "הצינור נפתח בצד הדורסלי, והאזור הסנסורי זז לצדדים.",
+      "source": "שקופית 32"
+    },
+    {
+      "id": "neuro-l5-q7",
+      "type": "single",
+      "question": "ההתמיינות לדורסלי או ונטרלי בחוט השדרה נקבעת לפי:",
+      "options": [
+        "גרדיאנטים של BMP ו־SHH",
+        "מספר הסינפסות",
+        "המיאלין"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "explanation": "BMP מופרש בצד הדורסלי ו־SHH בצד הוונטרלי (מה־notochord ומה־floor plate).",
+      "source": "שקופית 20"
+    },
+    {
+      "id": "neuro-l5-q8",
+      "type": "single",
+      "question": "איזו טענה נכונה לגבי צפיפות הסינפסות בבני אדם?",
+      "options": [
+        "השיא ב־prefrontal cortex הוא לפני הלידה",
+        "השיא ב־striate cortex מוקדם מהשיא ב־prefrontal cortex",
+        "אין ירידה בגיל ההתבגרות"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "explanation": "אזורי ראייה מבשילים לפני האזורים הקדמיים, ובגיל ההתבגרות יש ירידה בגלל הגיזום.",
+      "source": "שקופית 68"
+    }
+  ],
+  "layout": "v2"
+}
