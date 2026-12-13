@@ -8,6 +8,7 @@ import NeuroLab, { NEURO_WIDGETS } from "./NeuroLab";
 import ImagingLab, { IMAGING_WIDGETS } from "./ImagingLab";
 import AppliedLab, { APPLIED_WIDGETS } from "./AppliedLab";
 import CompLab, { COMP_WIDGETS } from "./CompLab";
+import MolLab, { MOL_WIDGETS } from "./MolLab";
 import WorkedExample, { Equations } from "./WorkedExample";
 import { Rich } from "./labKit";
 import LessonVisual from "./LessonVisual";
@@ -131,6 +132,7 @@ function Visual({ block }) {
       {block.type === "lab" ? (IMAGING_WIDGETS[block.widget] ? <ImagingLab block={block} />
         : APPLIED_WIDGETS[block.widget] ? <AppliedLab block={block} />
         : COMP_WIDGETS[block.widget] ? <CompLab block={block} />
+        : MOL_WIDGETS[block.widget] ? <MolLab block={block} />
         : NEURO_WIDGETS[block.widget] ? <NeuroLab block={block} /> : <GeneticsLab block={block} />)
         : block.type === "process" ? <ProcessFlow block={block} /> : <LessonVisual block={block} />}
     </div>
@@ -200,7 +202,7 @@ function scrollToTopic(id) {
 }
 
 export default function LessonSummaryV2({
-  sections: rawSections = [], lessonId, topicRequest,
+  sections: rawSections = [], parts, lessonId, topicRequest,
   savedTopicIds = [], onTopicBookmark, onActiveTopicChange
 }) {
   const sections = useMemo(() => rawSections.map(toV2Section), [rawSections]);
@@ -251,13 +253,25 @@ export default function LessonSummaryV2({
         const saved = savedTopicIds.includes(section.id);
         const hasRail = section.terms?.length > 0 || section.slides?.length > 0;
         const pages = section.slidePages || [];
+        // A lesson may hold several parts (the lecture, then each paper). A part opens with its own heading.
+        const part = section.part && section.part !== sections[index - 1]?.part ? parts?.find(p => p.id === section.part) : null;
         return (
-          <article key={section.id} id={`topic-${section.id}`} className={`v2-topic${hasRail ? "" : " v2-topic--no-rail"}`}>
+          <React.Fragment key={section.id}>
+          {part && (
+            <header className={`v2-part${index ? "" : " v2-part--first"}`}>
+              <span className="v2-label">{part.kicker}</span>
+              <h2>{isolateLtr(part.title)}</h2>
+              {part.lead && <p><Rich text={part.lead} /></p>}
+              {part.cite && <p className="v2-part-cite" dir="ltr">{part.href ? <a href={part.href} target="_blank" rel="noreferrer">{part.cite}</a> : part.cite}</p>}
+            </header>
+          )}
+          <article id={`topic-${section.id}`} className={`v2-topic${hasRail ? "" : " v2-topic--no-rail"}`}>
             <div className="v2-topic-main">
               <div className="v2-topic-head">
                 <div>
                   <span className="v2-kicker">
                     נושא {index + 1} מתוך {sections.length}
+                    {section.source && ` · ${section.source}`}
                     {pages.length > 0 && ` · ${pages.length > 1 ? "שקופיות" : "שקופית"} ${pages.join(", ")}`}
                   </span>
                   <h2>{isolateLtr(section.title)}</h2>
@@ -351,6 +365,7 @@ export default function LessonSummaryV2({
               </aside>
             )}
           </article>
+          </React.Fragment>
         );
       })}
       {openSlide && <SlideViewer slide={openSlide} onClose={closeSlide} />}

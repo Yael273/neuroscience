@@ -475,65 +475,45 @@ export const subjects = [
     progress: 0,
     color: "#4773bd",
     soft: "#ebf1ff",
-    subtitle: "העברה סינפטית ומודל מאגרי הווזיקולות",
+    subtitle: "מהשלפוחית הבודדת ועד ארגון הסינפסה בננומטרים",
     search: "חיפוש בנוירוביולוגיה מולקולרית",
     chapters: [
       {
         id: "molecular-synaptic-transmission",
-        name: "הרצאה 1 — העברה סינפטית",
-        description: "מבט מולקולרי וכמותי על העברה סינפטית",
+        name: "הרצאה 1 — העברה סינפטית ומאגרי השלפוחיות",
+        description: "מנות קבועות, n·p·q, התלות בסידן, הגברה ודיכוי, מאגרי השלפוחיות ומיחזור",
         lessons: 1,
-        duration: 0,
-        lessonIds: ["molecular-neurobiology-synaptic-transmission-01"],
-        topics: ["העברה סינפטית ומודל מאגרי הווזיקולות"]
+        duration: null,
+        lessonIds: [molecularLecture.id],
+        topics: molecularLecture.sections.map(section => section.shortTitle || section.title)
       },
       {
         id: "molecular-synaptic-organization",
-        name: "הרצאה 2 — ארגון קדם ובתר־סינפטי",
-        description: "הפרדת פאזות, קונדנסטים וננו־עמודות סינפטיות",
+        name: "הרצאה 2 — ארגון הסינפסה והפרדת פאזות",
+        description: "קונדנסטים, האזור הפעיל, ננו־עמודות וסופר־רזולוציה, עם המאמרים Zhang, Pechstein ו־Penn",
         lessons: 1,
-        duration: 0,
-        lessonIds: ["molecular-neurobiology-synaptic-organization-02"],
-        topics: [
-          "הפרדת פאזות וקונדנסט הסינפסין",
-          "חשיבות הפרדת הפאזות בתא העצב",
-          "ננו־עמודות טרנס־סינפטיות",
-          "תכונות החומר של ה־PSD"
-        ]
+        duration: null,
+        lessonIds: [molecularLecture2.id],
+        topics: molecularLecture2.sections.map(section => section.shortTitle || section.title)
       },
       {
         id: "molecular-exocytosis-mechanism",
         name: "הרצאה 3 — מנגנון האקסוציטוזה",
-        description: "איחוי שלפוחיות סינפטיות, חלבוני SNARE, חיישן הסידן ותעלות סידן",
+        description: "קומפלקס SNARE ומודל הרוכסן, NSF, Munc13 ו־Munc18, Synaptotagmin, Complexin ותעלות סידן",
         lessons: 1,
-        duration: 0,
-        lessonIds: ["molecular-neurobiology-lecture-03"],
-        topics: [
-          "מנגנון האיחוי של שלפוחיות סינפטיות",
-          "מבנה קומפלקס SNARE ומודל הרוכסן",
-          "פירוק קומפלקס SNARE — NSF ו־α-SNAP",
-          "Docking ו־Priming — חלבוני Munc13, Munc18 ו־RIM",
-          "Synaptotagmin — חיישן הסידן",
-          "Complexin ובקרת שחרור הנוירוטרנסמיטרים",
-          "שחרור סינכרוני ואסינכרוני",
-          "ננו־דומיינים ומיקרו־דומיינים של סידן",
-          "תעלות סידן מסוג CaV וארגונן באזור הפעיל",
-          "הקשר בין ארגון הסינפסה לתכונות השחרור"
-        ]
+        duration: null,
+        lessonIds: [molecularLecture03.id],
+        topics: molecularLecture03.sections.map(section => section.shortTitle || section.title)
       },
       {
         id: "molecular-neurobiology-chapter-04",
-        name: "שיעור 4 — שלד התא הנוירונלי והסינפסות",
-        description:
-          "חרוט גדילה, ניווט אקסונים, אקטין ומיקרוטובולים, הובלה אקסונלית ושינויים בסינפסה",
+        name: "הרצאה 4 — שלד התא, הובלה אקסונלית וסינפסות",
+        description: "חרוט גדילה וניווט אקסונים, מנועים וקצבי הובלה, טבעות אקטין ו־LTP, עם המאמר Hafner",
         lessons: 1,
         duration: null,
         lessonIds: [molecularLecture04.id],
-        topics: molecularLecture04.sections.map(
-          (section) => section.title
-        ),
+        topics: molecularLecture04.sections.map(section => section.shortTitle || section.title)
       },
-
     ]
   },
 
