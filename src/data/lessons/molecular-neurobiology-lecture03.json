@@ -2,2140 +2,1424 @@
   "id": "molecular-neurobiology-lecture-03",
   "subjectId": "molecular_neurobiology",
   "type": "lecture",
-  "title": "הרצאה 3 — ארגון מנגנון האקסוציטוזה, חיישן הסידן ותעלות הסידן",
+  "title": "הרצאה 3 — מנגנון האקסוציטוזה",
   "number": 3,
   "lecturer": "פרופ׳ דניאל גיטלר",
-  "description": "סיכום לימודי מפורט של 30 שקופיות: מחזור SNARE, NSF ו־α-SNAP, zippering, Munc13/Munc18/RIM, Synaptotagmin, Complexin, ננו־ומיקרו־דומיינים של סידן, CaV וניסויים. כולל דוגמאות, פרשנות לניסויים, טבלאות, תהליכים ושאלות.",
+  "description": "איך שלפוחית מתאחה: קומפלקס SNARE ומודל הרוכסן, NSF, Munc13 ו־Munc18, Synaptotagmin, Complexin, תחומי סידן ותעלות CaV.",
   "duration": {
     "lectureMinutes": null,
     "estimatedStudyMinutes": null
   },
-  "slides": {
-    "file": "3 Organization of the exocytosis mechanism.pptx",
-    "pages": 30,
-    "contentStartsAtPage": 2
-  },
   "sections": [
     {
       "id": "mn-l3-s1",
-      "title": "המחזור הבסיסי של איחוי שלפוחית: trans-SNARE ו־cis-SNARE",
+      "title": "למה בכלל צריך חלבונים כדי לאחות שתי ממברנות?",
+      "shortTitle": "מחסום האנרגיה",
+      "slidePages": [
+        9
+      ],
+      "bottomLine": "שתי ממברנות דוחות זו את זו. האיחוי דורש **אנרגיה**, ו־SNAREs הם שמספקים אותה.",
+      "figures": [
+        {
+          "src": "/images/molneuro-l3/fusion.jpg",
+          "slide": 9,
+          "alt": "שלבי האיחוי ומחסום האנרגיה",
+          "caption": "מלמעלה: התקרבות ל־3–10 ננומטר, הצמדה הדוקה מתחת לננומטר, פרימת זנבות השומן, גבעול המיפיוז׳ן, פתיחת נקב והרחבתו. למטה: האנרגיה בכל שלב."
+        }
+      ],
+      "flow": [
+        {
+          "kind": "visual",
+          "block": {
+            "type": "process",
+            "static": true,
+            "title": "חמשת השלבים",
+            "steps": [
+              {
+                "title": "התקרבות",
+                "description": "מ־3–10 ננומטר, נגד כוחות דחייה."
+              },
+              {
+                "title": "הצמדה הדוקה",
+                "description": "פחות מננומטר. צריך לסלק את המים שבין הממברנות."
+              },
+              {
+                "title": "פרימת הזנבות",
+                "description": "זנבות שומניים מתפרשים החוצה."
+              },
+              {
+                "title": "המיפיוז׳ן",
+                "description": "השכבות החיצוניות מתמזגות, והפנימיות עוד לא."
+              },
+              {
+                "title": "נקב איחוי",
+                "description": "נפתח ומתרחב, והנוירוטרנסמיטר יוצא."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "note",
+          "title": "הרעיון המרכזי",
+          "text": "האיחוי אינו קורה מעצמו. ה־SNAREs **נשזרים זה בזה**, והאנרגיה שמשתחררת בשזירה דוחפת את הממברנות זו לזו."
+        }
+      ],
+      "terms": [
+        {
+          "term": "Hemifusion",
+          "definition": "שלב ביניים: השכבות החיצוניות של שתי הממברנות התמזגו, והפנימיות עדיין לא."
+        },
+        {
+          "term": "נקב איחוי (fusion pore)",
+          "definition": "הפתח הראשון שנוצר בין פנים השלפוחית למרווח הסינפטי."
+        }
+      ],
+      "check": {
+        "question": "מאיפה מגיעה האנרגיה לאיחוי?",
+        "options": [
+          "מהידרוליזת ATP בזמן האיחוי",
+          "משזירת ה־SNAREs זה בזה",
+          "מכניסת הסידן עצמה"
+        ],
+        "correctAnswer": 1,
+        "explanation": "ATP נחוץ בשלב אחר: פירוק הקומפלקס אחרי האיחוי."
+      }
+    },
+    {
+      "id": "mn-l3-s3",
+      "title": "מי הם ה־SNAREs?",
+      "shortTitle": "ארבעה הליקסים",
+      "slidePages": [
+        10,
+        11
+      ],
+      "bottomLine": "ארבעה הליקסים משלושה חלבונים: **Synaptobrevin** (R) מהשלפוחית, **Syntaxin** (Qa) ו־**SNAP-25** (Qb ו־Qc) מהממברנה.",
+      "figures": [
+        {
+          "src": "/images/molneuro-l3/snares.jpg",
+          "slide": 10,
+          "alt": "חלבוני הסינפסה סביב השלפוחית",
+          "caption": "מימין: השלפוחית. Synaptobrevin יוצא ממנה, Syntaxin ו־SNAP-25 מהממברנה, ובמרכז הקומפלקס השזור."
+        }
+      ],
+      "flow": [
+        {
+          "kind": "table",
+          "table": {
+            "title": "מי מאיפה?",
+            "columns": [
+              "חלבון",
+              "איפה הוא?",
+              "כמה הליקסים?",
+              "הסוג"
+            ],
+            "rows": [
+              [
+                "Synaptobrevin 2 / VAMP2",
+                "על השלפוחית (v-SNARE)",
+                "1",
+                "R"
+              ],
+              [
+                "Syntaxin",
+                "בממברנת המטרה (t-SNARE)",
+                "1",
+                "Qa"
+              ],
+              [
+                "SNAP-25",
+                "בממברנת המטרה (t-SNARE)",
+                "2",
+                "Qb ו־Qc"
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "figures",
+          "items": [
+            {
+              "src": "/images/molneuro-l3/bundle.jpg",
+              "slide": 11,
+              "alt": "המבנה המפותל של ארבעת ההליקסים",
+              "caption": "a: הקומפלקס מעל הממברנה. b: חתכים לאורך הקומפלקס, מ־7− ועד 8+. c: שכבת ה־0, שבה שלושה גלוטמינים (Q) וארגינין אחד (R)."
+            }
+          ]
+        },
+        {
+          "kind": "subhead",
+          "title": "שכבות",
+          "text": "לאורך הקומפלקס, ארבע חומצות אמינו מכל ההליקסים נפגשות ויוצרות **שכבה**. רוב השכבות מימניות. שכבת **0** היא היחידה הטעונה, ושלושת ה־Q וה־R שבה הם שנותנים לחלבונים את שמותיהם."
+        },
+        {
+          "kind": "note",
+          "title": "למה המבנה הזה שימושי?",
+          "text": "השזירה מתחילה בקצה אחד ונמשכת כמו **רוכסן**. לכן אפשר לעצור אותה באמצע, ולהמשיך רק כשיגיע האות."
+        }
+      ],
+      "terms": [
+        {
+          "term": "v-SNARE / t-SNARE",
+          "definition": "SNARE שעל השלפוחית (vesicle), לעומת SNARE שבממברנת המטרה (target)."
+        },
+        {
+          "term": "Qa, Qb, Qc, R",
+          "definition": "סיווג ההליקסים לפי חומצת האמינו בשכבת ה־0: גלוטמין או ארגינין."
+        },
+        {
+          "term": "Coiled-coil",
+          "definition": "כמה הליקסים שמתפתלים זה סביב זה ויוצרים מבנה הדוק."
+        }
+      ],
+      "check": {
+        "question": "כמה הליקסים תורם SNAP-25?",
+        "options": [
+          "אחד",
+          "ארבעה",
+          "שניים"
+        ],
+        "correctAnswer": 2,
+        "explanation": "לכן שלושה חלבונים נותנים ארבעה הליקסים."
+      }
+    },
+    {
+      "id": "mn-l3-s1b",
+      "title": "מה ההבדל בין trans ל־cis?",
+      "shortTitle": "trans ו־cis",
       "slidePages": [
         2,
         3,
         4,
         5
       ],
-      "summary": "כדי להעביר אות כימי בסינפסה, שלפוחית סינפטית (SV) צריכה להתאחות עם ממברנת התא הפרה־סינפטי ולשחרר נוירוטרנסמיטר. שתי ממברנות נוטות להישאר נפרדות בשל חסמי אנרגיה פיזיקליים; קומפלקס SNARE מספק את הכוח המולקולרי המקרב אותן ומאפשר איחוי.",
-      "details": [
+      "bottomLine": "**trans**: ה־SNAREs על שתי ממברנות שונות, והאנרגיה עוד אצורה. **cis**: אחרי האיחוי, כולם על אותה ממברנה, והאנרגיה כבר נוצלה.",
+      "figures": [
         {
-          "term": "v-SNARE",
-          "explanation": "חלבון SNARE בממברנת השלפוחית."
+          "src": "/images/molneuro-l3/apart.jpg",
+          "slide": 2,
+          "alt": "לפני העגינה",
+          "caption": "השלפוחית רחוקה. ה־v-SNARE וה־t-SNAREs נפרדים."
         },
         {
-          "term": "t-SNARE",
-          "explanation": "רכיב SNARE בממברנת המטרה."
-        },
-        {
-          "term": "trans-SNARE",
-          "explanation": "קומפלקס מחבר שתי ממברנות שונות לפני האיחוי."
-        },
-        {
-          "term": "cis-SNARE",
-          "explanation": "קומפלקס שנמצא כולו באותה ממברנה לאחר האיחוי."
+          "src": "/images/molneuro-l3/trans.jpg",
+          "slide": 3,
+          "alt": "קומפלקס trans",
+          "caption": "השלפוחית עוגנה. הקומפלקס משתרע בין שתי הממברנות ומחזיק את האנרגיה לאיחוי."
         }
       ],
-      "visualBlocks": [
+      "flow": [
         {
-          "type": "process",
-          "title": "ארבעת השלבים המרכזיים",
-          "steps": [
+          "kind": "figures",
+          "items": [
             {
-              "title": "1. שלפוחית מרוחקת",
-              "description": "רכיבי SNARE מופרדים בין שתי הממברנות",
-              "visual": {
-                "type": "molecular-animation",
-                "scene": "l3-snare-cycle",
-                "phase": 0,
-                "caption": "המחשה סכמטית של התהליך — ארבעת השלבים המרכזיים"
-              }
+              "src": "/images/molneuro-l3/cis.jpg",
+              "slide": 4,
+              "alt": "האיחוי יצר קומפלקס cis",
+              "caption": "אחרי האיחוי כל ה־SNAREs על אותה ממברנה, והאנרגיה נוצלה."
             },
             {
-              "title": "2. עגינה",
-              "description": "נוצר trans-SNARE המביא את הממברנות לקרבה",
-              "visual": {
-                "type": "molecular-animation",
-                "scene": "l3-snare-cycle",
-                "phase": 1,
-                "caption": "המחשה סכמטית של התהליך — ארבעת השלבים המרכזיים"
-              }
-            },
-            {
-              "title": "3. איחוי",
-              "description": "הקומפלקס הופך ל־cis-SNARE",
-              "visual": {
-                "type": "molecular-animation",
-                "scene": "l3-snare-cycle",
-                "phase": 2,
-                "caption": "המחשה סכמטית של התהליך — ארבעת השלבים המרכזיים"
-              }
-            },
-            {
-              "title": "4. מחזור",
-              "description": "נדרש פירוק אנזימטי של הקומפלקס היציב",
-              "visual": {
-                "type": "molecular-animation",
-                "scene": "l3-snare-cycle",
-                "phase": 3,
-                "caption": "המחשה סכמטית של התהליך — ארבעת השלבים המרכזיים"
-              }
+              "src": "/images/molneuro-l3/after.jpg",
+              "slide": 5,
+              "alt": "למה צריך לפרק אותו?",
+              "caption": "קומפלקס ה־cis יציב מאוד, ועמיד אפילו ל־SDS. בלי פירוק לא תתרחש אנדוציטוזה."
             }
           ]
         },
         {
-          "type": "comparison",
-          "title": "איך מבדילים בין trans ל־cis?",
-          "columns": [
-            "מצב",
-            "מיקום החלבונים",
-            "תפקיד"
-          ],
-          "rows": [
-            [
+          "kind": "table",
+          "table": {
+            "title": "ההבדל",
+            "columns": [
+              "",
               "trans",
-              "על שתי ממברנות",
-              "קירוב הממברנות לקראת איחוי"
+              "cis"
             ],
-            [
-              "cis",
-              "על אותה ממברנה",
-              "תוצר האיחוי; יש לפרק כדי למחזר"
+            "rows": [
+              [
+                "הממברנות",
+                "שתיים",
+                "אחת"
+              ],
+              [
+                "האנרגיה",
+                "אצורה",
+                "נוצלה"
+              ],
+              [
+                "יציבות",
+                "ביניים",
+                "גבוהה מאוד, עמיד ל־SDS"
+              ],
+              [
+                "מה הלאה?",
+                "איחוי",
+                "פירוק על ידי NSF"
+              ]
             ]
+          }
+        },
+        {
+          "kind": "figures",
+          "items": [
+            {
+              "src": "/images/molneuro-l3/cisem.jpg",
+              "slide": 4,
+              "alt": "מבנה הקומפלקס בממברנה",
+              "caption": "ארבעת ההליקסים יוצאים מהממברנה כאגד אחד."
+            }
           ]
+        },
+        {
+          "kind": "note",
+          "title": "זהו אותו קומפלקס",
+          "text": "trans ו־cis אינם חלבונים שונים. זהו **אותו קומפלקס, במיקום אחר** ביחס לממברנות."
         }
       ],
-      "learningQuestion": "מה מאפיין את קומפלקס ה־SNARE מיד לאחר האיחוי?",
-      "learningFlow": [
+      "terms": [
         {
-          "type": "paragraph",
-          "text": "כדי להעביר אות כימי בסינפסה, שלפוחית סינפטית (SV) צריכה להתאחות עם ממברנת התא הפרה־סינפטי ולשחרר נוירוטרנסמיטר. שתי ממברנות נוטות להישאר נפרדות בשל חסמי אנרגיה פיזיקליים; קומפלקס SNARE מספק את הכוח המולקולרי המקרב אותן ומאפשר איחוי.",
-          "slidePages": [
-            2,
-            3
-          ]
+          "term": "trans-SNARE complex",
+          "definition": "קומפלקס שחלבוניו נמצאים על שתי ממברנות. מחזיק את האנרגיה לאיחוי."
         },
         {
-          "type": "explanation",
-          "title": "לפני עגינה: חלבונים על שתי ממברנות שונות",
-          "text": "בשלב ההתחלתי השלפוחית מרוחקת מן האזור הפעיל (active zone). ה־v-SNARE ממוקם בממברנת השלפוחית, ואילו ה־t-SNAREs בממברנת המטרה. החלבונים טרם יצרו קומפלקס משותף, ולכן אין מנגנון מאורגן המושך את שתי הממברנות זו אל זו.",
-          "slidePages": [
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "type": "image",
-          "src": "/images/molecular-neurobiology-lecture03/slide-03.jpg",
-          "alt": "שלפוחית מעוגנת וקומפלקס trans-SNARE",
-          "caption": "שלפוחית מעוגנת וקומפלקס trans-SNARE · מתוך שקופית 3 במצגת ההרצאה",
-          "slide": 3
-        },
-        {
-          "type": "explanation",
-          "title": "יצירת trans-SNARE",
-          "text": "כאשר השלפוחית מתקרבת ונעגנת, חלקי ה־SNARE הממוקמים על שתי ממברנות שונות מתחברים ויוצרים trans-SNARE complex. הרכבת הקומפלקס היא תהליך אנרגטי: היצמדות ההליקסים מאפשרת להמיר את אנרגיית הקישור לעבודה מכנית המקרבת את הממברנות.",
-          "slidePages": [
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "type": "explanation",
-          "title": "לאחר האיחוי: cis-SNARE",
-          "text": "לאחר שהתמזגו הממברנות, כל רכיבי הקומפלקס נמצאים באותה ממברנה: זהו cis-SNARE complex. בשלב זה האנרגיה ששימשה לקירוב הממברנות כבר נוצלה, אך הקומפלקס עצמו יציב מאוד. בהרצאה מצוין שהוא עמיד אפילו בתנאי SDS מסוימים.",
-          "slidePages": [
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "type": "image",
-          "src": "/images/molecular-neurobiology-lecture03/slide-04.jpg",
-          "alt": "היווצרות cis-SNARE לאחר איחוי",
-          "caption": "היווצרות cis-SNARE לאחר איחוי · מתוך שקופית 4 במצגת ההרצאה",
-          "slide": 4
-        },
-        {
-          "type": "explanation",
-          "title": "למה צריך לפרק את הקומפלקס?",
-          "text": "לאחר האקסוציטוזה יש למחזר את מרכיבי המערכת. קומפלקס cis-SNARE אינו נפרד בקלות מעצמו ולכן נדרשת פעילות אנזימטית לפרוק אותו. השקופיות מדגישות שיש להפריד את מרכיבי ה־SNARE כדי לאפשר מחזור של השלפוחית והחלבונים.",
-          "slidePages": [
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "type": "visual",
-          "index": 0
-        },
-        {
-          "type": "visual",
-          "index": 1
-        },
-        {
-          "type": "takeaway",
-          "title": "מה חשוב להבין?",
-          "text": "ההבדל אינו בזהות החלבונים אלא במיקום שלהם ביחס לממברנות: trans לפני האיחוי, cis לאחריו. יציבות cis מחייבת מנגנון פירוק ייעודי.",
-          "slidePages": [
-            2,
-            3,
-            4,
-            5
-          ]
+          "term": "cis-SNARE complex",
+          "definition": "קומפלקס שכל חלבוניו על אותה ממברנה, אחרי האיחוי. יציב מאוד."
         }
       ],
       "check": {
-        "question": "מה מאפיין את קומפלקס ה־SNARE מיד לאחר האיחוי?",
+        "question": "למה חייבים לפרק את קומפלקס ה־cis?",
         "options": [
-          "הוא נמצא על שתי ממברנות נפרדות",
-          "זהו קומפלקס cis יציב שכל מרכיביו באותה ממברנה",
-          "הוא מתפרק מאליו מיד"
+          "אחרת אין אנדוציטוזה, ואין חלבונים חופשיים למחזור הבא",
+          "כי הוא מפריע לסידן להיכנס",
+          "כי הוא מייצר ATP"
         ],
-        "correctAnswer": 1,
-        "explanation": "ההבדל אינו בזהות החלבונים אלא במיקום שלהם ביחס לממברנות: trans לפני האיחוי, cis לאחריו. יציבות cis מחייבת מנגנון פירוק ייעודי."
-      },
-      "image": {
-        "src": "/images/molecular-neurobiology-lecture03/slide-03.jpg",
-        "alt": "שלפוחית מעוגנת וקומפלקס trans-SNARE",
-        "slide": 3
+        "correctAnswer": 0,
+        "explanation": "ה־Synaptobrevin צריך לחזור לשלפוחית חדשה."
       }
     },
     {
       "id": "mn-l3-s2",
-      "title": "NSF ו־α-SNAP: פירוק קומפלקס SNARE ומחזור המערכת",
+      "title": "איך מפרקים קומפלקס כל כך יציב?",
+      "shortTitle": "NSF ו־α-SNAP",
       "slidePages": [
         6,
         7,
         8,
         20
       ],
-      "summary": "בניית SNARE complex היא רק מחצית המחזור. צריך גם לפרק את הקומפלקס היציב שנוצר לאחר האיחוי, בלי לדרוש שהחלבונים ייפרדו באופן ספונטני. המצגת מציגה את NSF ואת α-SNAP כמרכיבים מרכזיים של מנגנון הפירוק התלוי ב־ATP.",
-      "details": [
+      "bottomLine": "**α-SNAP** מזהה את הקומפלקס ומגייס את **NSF**. NSF הוא ATPase שמסובב ומפרק את הקומפלקס, תוך הידרוליזה של ATP.",
+      "figures": [
+        {
+          "src": "/images/molneuro-l3/nsf.jpg",
+          "slide": 6,
+          "alt": "NSF, α-SNAP וקומפלקס 7S",
+          "caption": "הקומפלקס לבדו נקרא 7S. NSF הוא חבית, ו־α-SNAP מחבר ביניהם."
+        },
+        {
+          "src": "/images/molneuro-l3/nsfem.jpg",
+          "slide": 6,
+          "alt": "NSF במיקרוסקופ אלקטרונים",
+          "caption": "מלמעלה: שישה עותקים סביב ציר. מהצד: שתי טבעות."
+        }
+      ],
+      "flow": [
+        {
+          "kind": "figures",
+          "items": [
+            {
+              "src": "/images/molneuro-l3/nsfatp.jpg",
+              "slide": 7,
+              "alt": "קומפלקס 20S נתפס עם ATPγS",
+              "caption": "כשמוסיפים ATPγS, שאפשר לקשור אך לא לפרק, מתקבל קומפלקס 20S תקוע. כך אפשר לצלם אותו."
+            }
+          ]
+        },
+        {
+          "kind": "subhead",
+          "title": "למה ATPγS הוא כלי כל כך שימושי?",
+          "text": "ATPγS דומה ל־ATP מספיק כדי להיקשר, אבל **לא ניתן להידרוליזה**. האנזים נקשר ונתקע. כך תופסים שלב ביניים שבדרך כלל חולף מהר מכדי לראותו."
+        },
+        {
+          "kind": "figures",
+          "items": [
+            {
+              "src": "/images/molneuro-l3/nsfcycle.jpg",
+              "slide": 20,
+              "alt": "המחזור המלא",
+              "caption": "מ־Syntaxin סגורה, דרך ההרכבה, trans, האיחוי, ה־cis, ועד הפירוק על ידי NSF ו־ATP."
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "table": {
+            "title": "שני קומפלקסים, שני שמות",
+            "columns": [
+              "שם",
+              "מה בו?"
+            ],
+            "rows": [
+              [
+                "7S",
+                "קומפלקס ה־SNARE לבדו"
+              ],
+              [
+                "20S",
+                "SNARE + α-SNAP + NSF, לפני הפירוק"
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "figures",
+          "items": [
+            {
+              "src": "/images/molneuro-l3/free.jpg",
+              "slide": 8,
+              "alt": "אחרי הפירוק",
+              "caption": "החלבונים חופשיים שוב, והשאלה הבאה: איך מונעים הרכבה מיידית ומיותרת?"
+            }
+          ]
+        }
+      ],
+      "terms": [
         {
           "term": "NSF",
-          "explanation": "ATPase הקסמרי המבצע פירוק של מכלול SNARE."
+          "definition": "ATPase בעל שש יחידות. מפרק את קומפלקס ה־cis."
         },
         {
           "term": "α-SNAP",
-          "explanation": "חלבון מסייע הקושר את קומפלקס SNARE ומגייס אליו NSF."
+          "definition": "מגייס את NSF אל הקומפלקס."
         },
         {
           "term": "ATPγS",
-          "explanation": "אנלוג ATP המשמש ללכידת מכלולים כאשר הידרוליזה אינה מתקדמת כרגיל."
+          "definition": "אנלוג של ATP שנקשר אך אינו מתפרק. נועד ללכידת שלבי ביניים."
         },
         {
-          "term": "20S complex",
-          "explanation": "מכלול NSF–α-SNAP–SNARE המתואר במצגת."
-        }
-      ],
-      "visualBlocks": [
-        {
-          "type": "process",
-          "title": "מחזור פירוק SNARE",
-          "steps": [
-            {
-              "title": "cis-SNARE יציב",
-              "description": "רכיבי החלבון צמודים לאחר האיחוי",
-              "visual": {
-                "type": "molecular-animation",
-                "scene": "l3-nsf-recycle",
-                "phase": 0,
-                "caption": "המחשה סכמטית של התהליך — מחזור פירוק SNARE"
-              }
-            },
-            {
-              "title": "גיוס α-SNAP ו־NSF",
-              "description": "נוצר מכלול גדול על גבי SNARE",
-              "visual": {
-                "type": "molecular-animation",
-                "scene": "l3-nsf-recycle",
-                "phase": 1,
-                "caption": "המחשה סכמטית של התהליך — מחזור פירוק SNARE"
-              }
-            },
-            {
-              "title": "ATP hydrolysis",
-              "description": "NSF מניע את פירוק הקומפלקס",
-              "visual": {
-                "type": "molecular-animation",
-                "scene": "l3-nsf-recycle",
-                "phase": 2,
-                "caption": "המחשה סכמטית של התהליך — מחזור פירוק SNARE"
-              }
-            },
-            {
-              "title": "רכיבים חופשיים",
-              "description": "אפשר להכין אותם למחזור איחוי נוסף",
-              "visual": {
-                "type": "molecular-animation",
-                "scene": "l3-nsf-recycle",
-                "phase": 3,
-                "caption": "המחשה סכמטית של התהליך — מחזור פירוק SNARE"
-              }
-            }
-          ]
-        }
-      ],
-      "learningQuestion": "מדוע ATPγS מאפשר ללכוד קומפלקס 20S?",
-      "learningFlow": [
-        {
-          "type": "paragraph",
-          "text": "בניית SNARE complex היא רק מחצית המחזור. צריך גם לפרק את הקומפלקס היציב שנוצר לאחר האיחוי, בלי לדרוש שהחלבונים ייפרדו באופן ספונטני. המצגת מציגה את NSF ואת α-SNAP כמרכיבים מרכזיים של מנגנון הפירוק התלוי ב־ATP.",
-          "slidePages": [
-            6,
-            7
-          ]
-        },
-        {
-          "type": "explanation",
-          "title": "α-SNAP מזהה ומגייס, NSF מבצע עבודה",
-          "text": "α-SNAP נקשר לקומפלקס ה־SNARE ומסייע בגיוס NSF, חלבון ATPase בעל ארגון הקסמרי (שש תת־יחידות). המכלול שנוצר נקרא במצגת 20S complex, בשונה מקומפלקס SNARE הבסיסי המכונה 7S. אלו שמות המתייחסים להתנהגות סדימנטציה של מכלולים, ולא ל־20 או ל־7 חלבונים.",
-          "slidePages": [
-            6,
-            7,
-            8,
-            20
-          ]
-        },
-        {
-          "type": "image",
-          "src": "/images/molecular-neurobiology-lecture03/slide-07.jpg",
-          "alt": "קומפלקס 20S בנוכחות NSF ו־α-SNAP",
-          "caption": "קומפלקס 20S בנוכחות NSF ו־α-SNAP · מתוך שקופית 7 במצגת ההרצאה",
-          "slide": 7
-        },
-        {
-          "type": "explanation",
-          "title": "למה הידרוליזת ATP חשובה?",
-          "text": "הידרוליזת ATP מאפשרת ל־NSF להפעיל כוח ולהפריד בין הליקסי ה־SNARE הצמודים. כך מתקבלים שוב רכיבים היכולים להשתתף בסבב איחוי נוסף. חשוב להבדיל: אנרגיית ה־SNARE משמשת בשלב קירוב הממברנות, ואילו ATP של NSF משמש בפירוק הקומפלקס לאחר מכן.",
-          "slidePages": [
-            6,
-            7,
-            8,
-            20
-          ]
-        },
-        {
-          "type": "explanation",
-          "title": "מה מלמד הניסוי עם ATPγS?",
-          "text": "בשקופית 7 מצוין ש־ATPγS יכול להיקשר לאנזים במקום ATP אך אינו עובר הידרוליזה ביעילות בתנאי הניסוי. לכן ניתן ללכוד קומפלקס יציב של NSF, α-SNAP ו־SNAREs — מעין מצב ביניים שאינו מתקדם לפירוק. זו דרך ניסויית להפריד בין קישור נוקלאוטיד לבין פירוק המכלול.",
-          "slidePages": [
-            6,
-            7,
-            8,
-            20
-          ]
-        },
-        {
-          "type": "explanation",
-          "title": "מה מונע הרכבה מחדש מיד אחרי פירוק?",
-          "text": "המרכיבים שנפרדו נמצאים בקרבה על פני אותה ממברנה ועלולים להיקשר מחדש. בהמשך ההרצאה מוצג מנגנון שבו Syntaxin יכולה לעבור לקונפורמציה סגורה בעזרת Habc ו־Munc18; הדבר מסייע לווסת מתי ייווצר שוב קומפלקס פעיל.",
-          "slidePages": [
-            6,
-            7,
-            8,
-            20
-          ]
-        },
-        {
-          "type": "visual",
-          "index": 0
-        },
-        {
-          "type": "takeaway",
-          "title": "מה חשוב להבין?",
-          "text": "בשקופית ATPγS משמש כמלכודת ביוכימית: הוא מאפשר קישור אך אינו מקדם את שלב הידרוליזת הנוקלאוטיד הדרוש לפירוק קומפלקס SNARE.",
-          "slidePages": [
-            6,
-            7,
-            8,
-            20
-          ]
+          "term": "קומפלקס 20S",
+          "definition": "SNARE יחד עם α-SNAP ו־NSF."
         }
       ],
       "check": {
-        "question": "מדוע ATPγS מאפשר ללכוד קומפלקס 20S?",
+        "question": "מה היה קורה בלי ATPγS?",
         "options": [
-          "משום שהוא מספק יותר אנרגיה מ־ATP",
-          "משום שקישור אפשרי אך פירוק התלוי בהידרוליזה מעוכב",
-          "משום שהוא מפרק SNARE ללא NSF"
+          "NSF לא היה נקשר כלל",
+          "הקומפלקס היה מתפרק, ולא היינו רואות את שלב הביניים",
+          "הקומפלקס לא היה נוצר"
         ],
         "correctAnswer": 1,
-        "explanation": "בשקופית ATPγS משמש כמלכודת ביוכימית: הוא מאפשר קישור אך אינו מקדם את שלב הידרוליזת הנוקלאוטיד הדרוש לפירוק קומפלקס SNARE."
-      },
-      "image": {
-        "src": "/images/molecular-neurobiology-lecture03/slide-07.jpg",
-        "alt": "קומפלקס 20S בנוכחות NSF ו־α-SNAP",
-        "slide": 7
-      }
-    },
-    {
-      "id": "mn-l3-s3",
-      "title": "הרכב ה־SNARE הנוירונלי ומודל הרוכסן (zippering)",
-      "slidePages": [
-        9,
-        10,
-        11,
-        12,
-        13
-      ],
-      "summary": "מנגנון SNARE נשען על ארבעה הליקסי α היוצרים יחד מבנה coiled-coil. בהרצאה מוצגים גם שמות החלבונים הנוירונליים וגם המודל המבני המסביר איך היצמדות הדרגתית יכולה לספק אנרגיה לאיחוי.",
-      "details": [
-        {
-          "term": "Synaptobrevin 2 / VAMP2",
-          "explanation": "v-SNARE; תורם הליקס R."
-        },
-        {
-          "term": "Syntaxin",
-          "explanation": "t-SNARE; תורם הליקס Qa."
-        },
-        {
-          "term": "SNAP-25",
-          "explanation": "t-SNARE; תורם Qb ו־Qc."
-        },
-        {
-          "term": "Coiled-coil",
-          "explanation": "מבנה שבו הליקסי α כרוכים זה בזה."
-        },
-        {
-          "term": "Zippering",
-          "explanation": "הרכבה הדרגתית של ארבעת ההליקסים שמקרבת ממברנות."
-        }
-      ],
-      "visualBlocks": [
-        {
-          "type": "comparison",
-          "title": "הרכב ארבעת ההליקסים",
-          "columns": [
-            "חלבון",
-            "מיקום",
-            "הליקסים"
-          ],
-          "rows": [
-            [
-              "Synaptobrevin 2 / VAMP2",
-              "שלפוחית",
-              "R"
-            ],
-            [
-              "Syntaxin",
-              "ממברנת מטרה",
-              "Qa"
-            ],
-            [
-              "SNAP-25",
-              "ממברנת מטרה",
-              "Qb + Qc"
-            ]
-          ]
-        },
-        {
-          "type": "process",
-          "title": "מודל הרוכסן",
-          "steps": [
-            {
-              "title": "SNAREs חופשיים",
-              "description": "Qa, Qb, Qc, R עדיין לא מאוגדים",
-              "visual": {
-                "type": "molecular-animation",
-                "scene": "l3-zipper",
-                "phase": 0,
-                "caption": "המחשה סכמטית של התהליך — מודל הרוכסן"
-              }
-            },
-            {
-              "title": "trans-SNARE רופף",
-              "description": "נוצר מגע ראשוני בין הממברנות",
-              "visual": {
-                "type": "molecular-animation",
-                "scene": "l3-zipper",
-                "phase": 1,
-                "caption": "המחשה סכמטית של התהליך — מודל הרוכסן"
-              }
-            },
-            {
-              "title": "הרכבה חלקית",
-              "description": "נוצר מצב שממתין להפעלה",
-              "visual": {
-                "type": "molecular-animation",
-                "scene": "l3-zipper",
-                "phase": 2,
-                "caption": "המחשה סכמטית של התהליך — מודל הרוכסן"
-              }
-            },
-            {
-              "title": "סידן וחיישן סידן",
-              "description": "מתאפשרת השלמת ה־zippering ואיחוי",
-              "visual": {
-                "type": "molecular-animation",
-                "scene": "l3-zipper",
-                "phase": 3,
-                "caption": "המחשה סכמטית של התהליך — מודל הרוכסן"
-              }
-            }
-          ]
-        }
-      ],
-      "learningQuestion": "כמה הליקסים תורם SNAP-25 לקומפלקס הנוירונלי?",
-      "learningFlow": [
-        {
-          "type": "paragraph",
-          "text": "מנגנון SNARE נשען על ארבעה הליקסי α היוצרים יחד מבנה coiled-coil. בהרצאה מוצגים גם שמות החלבונים הנוירונליים וגם המודל המבני המסביר איך היצמדות הדרגתית יכולה לספק אנרגיה לאיחוי.",
-          "slidePages": [
-            9,
-            10
-          ]
-        },
-        {
-          "type": "explanation",
-          "title": "מי תורם את ארבעת ההליקסים?",
-          "text": "Synaptobrevin 2, הנקרא גם VAMP2, הוא ה־v-SNARE ותורם הליקס מסוג R. Syntaxin היא t-SNARE ותורמת Qa. SNAP-25 היא t-SNARE המספקת שני הליקסים — Qb ו־Qc. לכן יש שלושה חלבונים מרכזיים אבל ארבעה הליקסים בקומפלקס.",
-          "slidePages": [
-            9,
-            10,
-            11,
-            12,
-            13
-          ]
-        },
-        {
-          "type": "image",
-          "src": "/images/molecular-neurobiology-lecture03/slide-11.jpg",
-          "alt": "ארבעת הסלילים במבנה SNARE",
-          "caption": "ארבעת הסלילים במבנה SNARE · מתוך שקופית 11 במצגת ההרצאה",
-          "slide": 11
-        },
-        {
-          "type": "explanation",
-          "title": "מבנה שכבות הקישור",
-          "text": "ארבעת ההליקסים כרוכים זה בזה. חומצות אמינו במיקומים תואמים יוצרות שכבות אינטראקציה לאורך המבנה. השקופית מדגישה ששכבת 0 היא יונית, בעוד שכבות אחרות אינן יוניות. ההיצמדות המדויקת היא הבסיס ליציבות הגבוהה של הקומפלקס.",
-          "slidePages": [
-            9,
-            10,
-            11,
-            12,
-            13
-          ]
-        },
-        {
-          "type": "explanation",
-          "title": "מה פירוש zippering?",
-          "text": "הקומפלקס נבנה בהדרגה בדומה לסגירת רוכסן. בתחילה נוצר trans-SNARE רופף יחסית, ובהמשך ההליקסים נצמדים לאורך יותר משטחם. הרכבה חלקית מאפשרת מצב primed שבו הממברנות קרובות אך טרם התאחו. לפי המודל המוצג, Complexin מגביל השלמה מוקדמת, ואות הסידן דרך Synaptotagmin מאפשר השלמת zippering.",
-          "slidePages": [
-            9,
-            10,
-            11,
-            12,
-            13
-          ]
-        },
-        {
-          "type": "explanation",
-          "title": "למה איחוי דורש חלבוני עזר נוספים?",
-          "text": "אף שה־SNAREs מספקים כוח מכני, בסינפסה יש צורך לתזמן את האיחוי בתוך פרק זמן קצר לאחר כניסת סידן. לכן חלבוני docking, priming, clamp וחיישן סידן מנהלים את מיקום השלפוחית ואת מועד ההפעלה. מודל הרוכסן הוא מרכיב במנגנון רחב יותר, ולא תיאור של כל הרגולציה לבדו.",
-          "slidePages": [
-            9,
-            10,
-            11,
-            12,
-            13
-          ]
-        },
-        {
-          "type": "image",
-          "src": "/images/molecular-neurobiology-lecture03/slide-13.jpg",
-          "alt": "מודל הרוכסן של חלבוני SNARE",
-          "caption": "מודל הרוכסן של חלבוני SNARE · מתוך שקופית 13 במצגת ההרצאה",
-          "slide": 13
-        },
-        {
-          "type": "visual",
-          "index": 0
-        },
-        {
-          "type": "visual",
-          "index": 1
-        },
-        {
-          "type": "takeaway",
-          "title": "מה חשוב להבין?",
-          "text": "SNAP-25 מספק Qb ו־Qc. יחד עם Qa של Syntaxin ו־R של Synaptobrevin מתקבלים ארבעה הליקסים משלושה חלבונים.",
-          "slidePages": [
-            9,
-            10,
-            11,
-            12,
-            13
-          ]
-        }
-      ],
-      "check": {
-        "question": "כמה הליקסים תורם SNAP-25 לקומפלקס הנוירונלי?",
-        "options": [
-          "אחד",
-          "שניים",
-          "ארבעה"
-        ],
-        "correctAnswer": 1,
-        "explanation": "SNAP-25 מספק Qb ו־Qc. יחד עם Qa של Syntaxin ו־R של Synaptobrevin מתקבלים ארבעה הליקסים משלושה חלבונים."
-      },
-      "image": {
-        "src": "/images/molecular-neurobiology-lecture03/slide-11.jpg",
-        "alt": "ארבעת הסלילים במבנה SNARE",
-        "slide": 11
+        "explanation": "ההידרוליזה הייתה מסיימת את התהליך מיד."
       }
     },
     {
       "id": "mn-l3-s4",
-      "title": "Syntaxin, Munc18 ו־Munc13: מניעת הרכבה שגויה והכנת שלפוחית",
+      "title": "איך מונעים הרכבה במקום הלא נכון?",
+      "shortTitle": "Syntaxin סגורה ו־Munc18",
       "slidePages": [
+        12,
+        13,
         14,
-        15,
-        16
+        15
       ],
-      "summary": "קומפלקס SNARE אינו אמור להיבנות בכל רגע באופן בלתי מבוקר. המצגת מציגה את הקונפורמציה הסגורה של Syntaxin ואת שני החלבונים Munc18 ו־Munc13 כמנגנוני ויסות המאפשרים מעבר מדיכוי הרכבה למצבי docking ו־priming.",
-      "details": [
+      "bottomLine": "**Syntaxin נסגרת על עצמה** בעזרת הדומיין Habc, ו־Munc18 מייצב אותה כך. אותו Munc18 גם מסייע מאוחר יותר להרכבה הנכונה.",
+      "figures": [
+        {
+          "src": "/images/molneuro-l3/zipper.jpg",
+          "slide": 13,
+          "alt": "מודל הרוכסן",
+          "caption": "ההרכבה מתחילה ברחוק מהממברנה ונמשכת כלפיה. ככל שהרוכסן נסגר, הממברנות מתקרבות."
+        }
+      ],
+      "flow": [
+        {
+          "kind": "subhead",
+          "title": "הבעיה",
+          "text": "אחרי הפירוק כל החלבונים נמצאים על **אותה ממברנה**. הם יכולים לפגוש זה את זה בדיפוזיה דו־ממדית ולהתחבר שוב, במקום הלא נכון ובלי שלפוחית."
+        },
+        {
+          "kind": "figures",
+          "items": [
+            {
+              "src": "/images/molneuro-l3/habc.jpg",
+              "slide": 14,
+              "alt": "שלושת מצבי ה־Syntaxin",
+              "caption": "a: סגורה, ה־Habc מקפל את עצמו על ההליקס. b: פתוחה. c: בתוך קומפלקס מורכב."
+            }
+          ]
+        },
+        {
+          "kind": "figures",
+          "items": [
+            {
+              "src": "/images/molneuro-l3/munc18.jpg",
+              "slide": 15,
+              "alt": "התפקיד הכפול של Munc18",
+              "caption": "i–ii: Munc18 מחזיק Syntaxin סגורה. iii–v: אותו חלבון מלווה את הרכבת הקומפלקס עם VAMP2 ו־SNAP-25."
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "table": {
+            "title": "התפקיד הכפול של Munc18",
+            "columns": [
+              "מתי?",
+              "מה הוא עושה?"
+            ],
+            "rows": [
+              [
+                "במנוחה",
+                "מייצב את Syntaxin הסגורה, ומונע הרכבה מיותרת"
+              ],
+              [
+                "ב־priming",
+                "מסייע לפתיחה ולהרכבה בסדר הנכון"
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "figures",
+          "items": [
+            {
+              "src": "/images/molneuro-l3/cycle.jpg",
+              "slide": 12,
+              "alt": "מחזור ה־SNARE כולו",
+              "caption": "מהרכבה, דרך הרוכסן והאיחוי, ועד הפירוק."
+            }
+          ]
+        },
+        {
+          "kind": "visual",
+          "block": {
+            "type": "lab",
+            "widget": "molSnarecycle",
+            "title": "עברי על המחזור שלב אחרי שלב",
+            "lead": "התחילי ב״הכול תקין״. אחר כך בחרי תקלה וראי איפה המחזור נעצר."
+          }
+        }
+      ],
+      "terms": [
         {
           "term": "Habc",
-          "explanation": "דומיין ב־Syntaxin המעורב בקונפורמציה הסגורה."
+          "definition": "דומיין של Syntaxin שמתקפל עליה וסוגר אותה."
         },
         {
           "term": "Munc18",
-          "explanation": "חלבון המבקר את מצב Syntaxin ומסייע להרכבת SNARE."
-        },
-        {
-          "term": "Munc13",
-          "explanation": "חלבון המסייע בקירוב שלפוחית ובהכנת קומפלקס SNARE."
-        },
-        {
-          "term": "Priming",
-          "explanation": "הכנת שלפוחית למצב כשיר לשחרור מהיר."
-        }
-      ],
-      "visualBlocks": [
-        {
-          "type": "process",
-          "title": "מ־Syntaxin סגורה לקומפלקס פעיל",
-          "steps": [
-            {
-              "title": "Syntaxin סגורה",
-              "description": "Habc מגביל גישה לאזור ה־SNARE",
-              "visual": {
-                "type": "molecular-animation",
-                "scene": "l3-munc-priming",
-                "phase": 0,
-                "caption": "המחשה סכמטית של התהליך — מ־Syntaxin סגורה לקומפלקס פעיל"
-              }
-            },
-            {
-              "title": "Munc18 קושר",
-              "description": "מייצב ומבקר מצב התחלתי",
-              "visual": {
-                "type": "molecular-animation",
-                "scene": "l3-munc-priming",
-                "phase": 1,
-                "caption": "המחשה סכמטית של התהליך — מ־Syntaxin סגורה לקומפלקס פעיל"
-              }
-            },
-            {
-              "title": "Munc13 מקרב שלפוחית",
-              "description": "מסייע לפתיחת Syntaxin",
-              "visual": {
-                "type": "molecular-animation",
-                "scene": "l3-munc-priming",
-                "phase": 2,
-                "caption": "המחשה סכמטית של התהליך — מ־Syntaxin סגורה לקומפלקס פעיל"
-              }
-            },
-            {
-              "title": "הרכבה מבוקרת",
-              "description": "SNAP-25 ו־Synaptobrevin מצטרפים",
-              "visual": {
-                "type": "molecular-animation",
-                "scene": "l3-munc-priming",
-                "phase": 3,
-                "caption": "המחשה סכמטית של התהליך — מ־Syntaxin סגורה לקומפלקס פעיל"
-              }
-            }
-          ]
-        }
-      ],
-      "learningQuestion": "מה נכון לגבי תפקיד Munc18 לפי המצגת?",
-      "learningFlow": [
-        {
-          "type": "paragraph",
-          "text": "קומפלקס SNARE אינו אמור להיבנות בכל רגע באופן בלתי מבוקר. המצגת מציגה את הקונפורמציה הסגורה של Syntaxin ואת שני החלבונים Munc18 ו־Munc13 כמנגנוני ויסות המאפשרים מעבר מדיכוי הרכבה למצבי docking ו־priming.",
-          "slidePages": [
-            14,
-            15
-          ]
-        },
-        {
-          "type": "explanation",
-          "title": "הדומיין Habc: Syntaxin סגורה",
-          "text": "Syntaxin יכולה ליצור אינטראקציה תוך־מולקולרית בין הדומיין Habc לאזור ה־SNARE שלה, כך שהיא עוברת לקונפורמציה סגורה. בתנוחה זו האזור הנחוץ להרכבת קומפלקס SNARE פחות זמין. הדבר רלוונטי במיוחד לאחר פירוק cis-SNARE, כאשר החלבונים עדיין מצויים קרוב זה לזה על אותה ממברנה.",
-          "slidePages": [
-            14,
-            15,
-            16
-          ]
-        },
-        {
-          "type": "image",
-          "src": "/images/molecular-neurobiology-lecture03/slide-14.jpg",
-          "alt": "הקונפורמציה הסגורה של Syntaxin",
-          "caption": "הקונפורמציה הסגורה של Syntaxin · מתוך שקופית 14 במצגת ההרצאה",
-          "slide": 14
-        },
-        {
-          "type": "explanation",
-          "title": "Munc18 אינו רק מעכב",
-          "text": "לפי המצגת Munc18 מייצב תחילה את הקונפורמציה הסגורה של Syntaxin, אך בהמשך גם מסייע בפתיחה ובהרכבה מבוקרת. אין להסיק מכך ש־Munc18 הוא רק חלבון clamp; תפקידו משתנה לאורך מסלול ההכנה.",
-          "slidePages": [
-            14,
-            15,
-            16
-          ]
-        },
-        {
-          "type": "explanation",
-          "title": "המודל המשולב של Munc13 ו־Munc18",
-          "text": "Munc13 מקרב את השלפוחית לממברנת המטרה ומסייע לשחרר את דומיין Habc של Syntaxin. לאחר מכן SNAP-25 ו־Synaptobrevin מצטרפים בסדר המתואר במודל שבשקופית 16, בסיוע Munc18. התוצאה היא קומפלקס trans-SNARE מוכן להשלמה עם כניסת סידן.",
-          "slidePages": [
-            14,
-            15,
-            16
-          ]
-        },
-        {
-          "type": "image",
-          "src": "/images/molecular-neurobiology-lecture03/slide-16.jpg",
-          "alt": "הפעולה המשותפת של Munc13 ו־Munc18",
-          "caption": "הפעולה המשותפת של Munc13 ו־Munc18 · מתוך שקופית 16 במצגת ההרצאה",
-          "slide": 16
-        },
-        {
-          "type": "explanation",
-          "title": "Docking לעומת Priming",
-          "text": "Docking מתאר מצב פיזי שבו השלפוחית קרובה/צמודה לאזור הפעיל; priming מתאר מצב תפקודי שבו היא כשירה להגיב במהירות לאות. השלבים קשורים זה לזה, אך מדד של שלפוחיות עגונות אינו תמיד זהה לגודל המאגר שמוכן לשחרור.",
-          "slidePages": [
-            14,
-            15,
-            16
-          ]
-        },
-        {
-          "type": "visual",
-          "index": 0
-        },
-        {
-          "type": "takeaway",
-          "title": "מה חשוב להבין?",
-          "text": "Munc18 משתתף ביותר משלב אחד: גם בוויסות מצב סגור וגם בסיוע לפתיחת Syntaxin ולהרכבת הקומפלקס לפני שחרור.",
-          "slidePages": [
-            14,
-            15,
-            16
-          ]
+          "definition": "חלבון בעל תפקיד כפול: מייצב Syntaxin סגורה, ומסייע להרכבת הקומפלקס."
         }
       ],
       "check": {
-        "question": "מה נכון לגבי תפקיד Munc18 לפי המצגת?",
+        "question": "למה Syntaxin נסגרת על עצמה?",
         "options": [
-          "הוא רק מונע פתיחה של Syntaxin",
-          "הוא מייצב Syntaxin סגורה אך גם מסייע בהכנת קומפלקס SNARE",
-          "הוא תעלת הסידן העיקרית"
+          "כדי למנוע הרכבת SNARE במקום ובזמן הלא נכונים",
+          "כדי לקשור סידן",
+          "כדי להיכנס לשלפוחית"
         ],
-        "correctAnswer": 1,
-        "explanation": "Munc18 משתתף ביותר משלב אחד: גם בוויסות מצב סגור וגם בסיוע לפתיחת Syntaxin ולהרכבת הקומפלקס לפני שחרור."
-      },
-      "image": {
-        "src": "/images/molecular-neurobiology-lecture03/slide-14.jpg",
-        "alt": "הקונפורמציה הסגורה של Syntaxin",
-        "slide": 14
+        "correctAnswer": 0,
+        "explanation": "אחרי הפירוק כל החלבונים על אותה ממברנה, ועלולים להתחבר מיד."
       }
     },
     {
       "id": "mn-l3-s5",
-      "title": "Docking ו־priming: מה לומדים ממחיקות RIM ו־Munc13?",
+      "title": "מה מביא את השלפוחית לממברנה?",
+      "shortTitle": "Munc13 ו־RIM",
       "slidePages": [
+        16,
         17,
         18,
         19
       ],
-      "summary": "ההרצאה אינה מסתפקת בשמות חלבונים; היא מציגה ניסויי מחיקה גנטית ודומיינים שמלמדים אילו מרכיבים דרושים להצבת שלפוחיות באזור הפעיל ולהכנתן לשחרור. חשוב להבחין בין תוצאה מבנית במיקרוסקופיה לבין תוצאה תפקודית בשחרור.",
-      "details": [
+      "bottomLine": "**Munc13** מגשר בין השלפוחית לממברנה, מזיז את ה־Habc ומאפשר את ההרכבה. **RIM** מארגן סביבו, וקושר את תעלות הסידן.",
+      "figures": [
         {
-          "term": "RIM1/2",
-          "explanation": "חלבוני active zone המעורבים בארגון שלפוחיות וקישור למנגנון הסידן."
-        },
-        {
-          "term": "RBP",
-          "explanation": "RIM-binding protein: חלבון קישור המסייע בארגון תעלות VGCC."
-        },
-        {
-          "term": "RRP",
-          "explanation": "מאגר השלפוחיות הכשירות לשחרור מהיר."
-        },
-        {
-          "term": "Hypertonic sucrose",
-          "explanation": "גירוי המשמש בהקשר המוצג להערכת RRP."
-        },
-        {
-          "term": "C2C domain",
-          "explanation": "דומיין ב־Munc13-1 הקושר ממברנת שלפוחית."
+          "src": "/images/molneuro-l3/munc13.jpg",
+          "slide": 16,
+          "alt": "ארבעה שלבים בפעולת Munc13",
+          "caption": "i: Munc13 נקשר לממברנה. ii–iv: הוא מקרב את השלפוחית, פותח את Syntaxin ומאפשר ל־SNAP-25 ולסינפטוברווין להצטרף."
         }
       ],
-      "visualBlocks": [
+      "flow": [
         {
-          "type": "comparison",
-          "title": "השפעות מחיקת חלבוני active zone",
-          "columns": [
-            "מניפולציה",
-            "עגונות (Docked)",
-            "קרובות (Proximal)",
-            "רחוקות (Distal)"
-          ],
-          "rows": [
-            [
-              "מחיקת RIM1/2",
-              "ירידה",
-              "ירידה",
-              "ללא שינוי מתואר"
+          "kind": "subhead",
+          "title": "הניסוי: מה קורה כשמוחקים?",
+          "text": "סופרים שלפוחיות לפי מרחקן מהאזור הפעיל: **עוגנות** (0 ננומטר), **קרובות** (1–20) ו**רחוקות** (מעל 20)."
+        },
+        {
+          "kind": "figures",
+          "items": [
+            {
+              "src": "/images/molneuro-l3/dist.jpg",
+              "slide": 17,
+              "alt": "שלוש קבוצות מרחק",
+              "caption": "עוגנת, קרובה ורחוקה."
+            },
+            {
+              "src": "/images/molneuro-l3/koem.jpg",
+              "slide": 17,
+              "alt": "תמונות אלקטרונים משני הניסויים",
+              "caption": "משמאל: מחיקת RIM1/2. מימין: מחיקת Munc13-1."
+            }
+          ]
+        },
+        {
+          "kind": "figures",
+          "items": [
+            {
+              "src": "/images/molneuro-l3/kobars.jpg",
+              "slide": 17,
+              "alt": "הספירות",
+              "caption": "F–I: מחיקת RIM1/2. J–M: מחיקת Munc13-1. רק חלק מהקבוצות משתנה."
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "table": {
+            "title": "מה ירד בכל מחיקה?",
+            "columns": [
+              "",
+              "עוגנות",
+              "קרובות",
+              "רחוקות"
             ],
-            [
-              "מחיקת Munc13-1",
-              "ירידה חזקה יותר",
-              "ללא שינוי מתואר",
-              "ללא שינוי מתואר"
+            "rows": [
+              [
+                "מחיקת RIM1/2",
+                {
+                  "text": "ירידה",
+                  "tone": "warn"
+                },
+                {
+                  "text": "ירידה",
+                  "tone": "warn"
+                },
+                {
+                  "text": "ללא שינוי",
+                  "tone": "good"
+                }
+              ],
+              [
+                "מחיקת Munc13-1",
+                {
+                  "text": "ירידה גדולה עוד יותר",
+                  "tone": "warn"
+                },
+                {
+                  "text": "ללא שינוי",
+                  "tone": "good"
+                },
+                {
+                  "text": "ללא שינוי",
+                  "tone": "good"
+                }
+              ]
             ]
+          }
+        },
+        {
+          "kind": "note",
+          "title": "מה לומדים מההבדל?",
+          "text": "Munc13 פועל **בשלב האחרון** בלבד, ממש בעגינה. RIM משפיע גם על השלב שלפניו, ולכן גם השלפוחיות הקרובות נפגעות."
+        },
+        {
+          "kind": "subhead",
+          "title": "מה מחבר את Munc13 לשלפוחית?",
+          "text": "הדומיין **C2C**. מחקו רק אותו, והתגובה הסינפטית נעלמה. גם סוכרוז היפרטוני לא שחרר דבר, כלומר **ה־RRP נעלם**."
+        },
+        {
+          "kind": "figures",
+          "items": [
+            {
+              "src": "/images/molneuro-l3/c2c.jpg",
+              "slide": 18,
+              "alt": "מחיקת C2C בלבד",
+              "caption": "C: ה־EPSC נעלם. E: גם תגובת הסוכרוז נעלמת."
+            },
+            {
+              "src": "/images/molneuro-l3/bridge.jpg",
+              "slide": 18,
+              "alt": "Munc13 כגשר",
+              "caption": "C1 ו־C2B נקשרים לממברנה, ו־C2C לשלפוחית."
+            }
           ]
         },
         {
-          "type": "takeaway",
-          "title": "כיצד מפרשים ניסויי loss-of-function?",
-          "text": "ירידה בשלפוחיות עגונות היא ממצא מבני. היעלמות RRP לאחר מחיקת C2C היא ממצא תפקודי. שני סוגי המדידה משלימים זה את זה, אך אינם זהים."
-        }
-      ],
-      "learningQuestion": "איזו תוצאה מתוארת אחרי מחיקת הדומיין C2C של Munc13-1?",
-      "learningFlow": [
-        {
-          "type": "paragraph",
-          "text": "ההרצאה אינה מסתפקת בשמות חלבונים; היא מציגה ניסויי מחיקה גנטית ודומיינים שמלמדים אילו מרכיבים דרושים להצבת שלפוחיות באזור הפעיל ולהכנתן לשחרור. חשוב להבחין בין תוצאה מבנית במיקרוסקופיה לבין תוצאה תפקודית בשחרור.",
-          "slidePages": [
-            17,
-            18
-          ]
-        },
-        {
-          "type": "explanation",
-          "title": "מה קורה כשמוחקים RIM1/2?",
-          "text": "בשקופית 17 מוצג שבמחיקת RIM1/2 באמצעות Cre/lox מספר השלפוחיות העגונות קטן, וגם מספר השלפוחיות הקרובות לממברנה (proximal) קטן. מספר השלפוחיות הרחוקות יותר (distal) אינו משתנה משמעותית. זו עדות לתפקיד RIM בארגון שלפוחיות סמוך לאזור השחרור.",
-          "slidePages": [
-            17,
-            18,
-            19
-          ]
-        },
-        {
-          "type": "image",
-          "src": "/images/molecular-neurobiology-lecture03/slide-17.jpg",
-          "alt": "השפעת מחיקות RIM ו־Munc13 על עגינת שלפוחיות",
-          "caption": "השפעת מחיקות RIM ו־Munc13 על עגינת שלפוחיות · מתוך שקופית 17 במצגת ההרצאה",
-          "slide": 17
-        },
-        {
-          "type": "explanation",
-          "title": "מה קורה במחיקת Munc13-1?",
-          "text": "באותה השוואה, מחיקת Munc13-1 מקטינה ביתר שאת את מספר השלפוחיות העגונות, בעוד אוכלוסיות proximal ו־distal אינן משתנות באופן המתואר. כלומר Munc13-1 חשוב במיוחד לשלב הקרוב ביותר לממברנה — docking — ואין לפרש זאת כאובדן כל השלפוחיות מהטרמינל.",
-          "slidePages": [
-            17,
-            18,
-            19
-          ]
-        },
-        {
-          "type": "explanation",
-          "title": "מה לומדים ממחיקת דומיין C2C?",
-          "text": "בשקופית 18 מתואר ניסוי שבו מוסר דומיין קישור לממברנת השלפוחית (C2C) של Munc13-1. המחיקה משבשת הולכה סינפטית ומבטלת את המאגר הכשיר לשחרור מהיר (readily releasable pool, RRP) כפי שנמדד בגירוי סוכרוז היפרטוני. זה מחזק את הקשר בין הגישור המולקולרי של Munc13 ובין הכנה תפקודית של השלפוחיות.",
-          "slidePages": [
-            17,
-            18,
-            19
-          ]
-        },
-        {
-          "type": "image",
-          "src": "/images/molecular-neurobiology-lecture03/slide-18.jpg",
-          "alt": "הקישור של Munc13 לשלפוחית ולממברנה",
-          "caption": "הקישור של Munc13 לשלפוחית ולממברנה · מתוך שקופית 18 במצגת ההרצאה",
-          "slide": 18
-        },
-        {
-          "type": "explanation",
-          "title": "RIM ו־RBP מקשרים גם לתעלות סידן",
-          "text": "לפי שקופית 19, RIM ו־RIM-binding protein‏ (RBP) תורמים לקישור תעלות סידן תלויות מתח (VGCCs) למנגנון השחרור. לכן סידור החלבונים באזור הפעיל משפיע לא רק על מיקום השלפוחית אלא גם על קרבתה למקור אות הסידן.",
-          "slidePages": [
-            17,
-            18,
-            19
-          ]
-        },
-        {
-          "type": "image",
-          "src": "/images/molecular-neurobiology-lecture03/slide-19.jpg",
-          "alt": "קישור תעלות סידן דרך RIM ו־RBP",
-          "caption": "קישור תעלות סידן דרך RIM ו־RBP · מתוך שקופית 19 במצגת ההרצאה",
-          "slide": 19
-        },
-        {
-          "type": "visual",
-          "index": 0
-        },
-        {
-          "type": "visual",
-          "index": 1
-        },
-        {
-          "type": "takeaway",
-          "title": "מה חשוב להבין?",
-          "text": "מחיקת C2C פוגעת בקישור של Munc13-1 לממברנת השלפוחית; בניסוי המוצג נעלם המאגר הכשיר לשחרור מהיר ונפגעת ההולכה הסינפטית.",
-          "slidePages": [
-            17,
-            18,
-            19
+          "kind": "figures",
+          "items": [
+            {
+              "src": "/images/molneuro-l3/bridge.jpg",
+              "slide": 18,
+              "alt": "RIM ו־RIM-BP מקרבים תעלת סידן לשלפוחית",
+              "caption": "דרך הקשרים האלה מקור הסידן נמצא בדיוק ליד החיישן."
+            }
           ]
         }
       ],
-      "check": {
-        "question": "איזו תוצאה מתוארת אחרי מחיקת הדומיין C2C של Munc13-1?",
-        "options": [
-          "עלייה ב־RRP",
-          "הפרעה בשחרור והיעלמות ה־RRP במדידת סוכרוז",
-          "עלייה בשלפוחיות distal"
-        ],
-        "correctAnswer": 1,
-        "explanation": "מחיקת C2C פוגעת בקישור של Munc13-1 לממברנת השלפוחית; בניסוי המוצג נעלם המאגר הכשיר לשחרור מהיר ונפגעת ההולכה הסינפטית."
-      },
-      "image": {
-        "src": "/images/molecular-neurobiology-lecture03/slide-17.jpg",
-        "alt": "השפעת מחיקות RIM ו־Munc13 על עגינת שלפוחיות",
-        "slide": 17
-      }
-    },
-    {
-      "id": "mn-l3-active-zone-interaction-map",
-      "title": "מפת האינטראקציות ב־Active Zone — תפקיד כל חלבון",
-      "slidePages": [
-        17,
-        18,
-        19,
-        21,
-        22,
-        23,
-        26
-      ],
-      "summary": "תרשים אינטראקציות משולב של הפיגום הפרה־סינפטי, שלפוחיות, תעלות Ca²⁺ ומכונת האיחוי. ההסבר מחלק את החלבונים לפי תפקיד ומבדיל בין חלבונים לבין דומיינים.",
-      "details": [
+      "terms": [
         {
-          "term": "ELKS / ERC",
-          "explanation": "חלבוני פיגום של ה־active zone. יוצרים קשרים עם RIM, Liprin-α וחלבוני ארגון נוספים ועוזרים למקם את מנגנון השחרור."
+          "term": "Docking",
+          "definition": "השלפוחית צמודה לממברנה."
         },
         {
-          "term": "Liprin-α (PPFIA)",
-          "explanation": "חלבוני פיגום ואדפטור באזור הפרה־סינפטי; נקשרים ל־ELKS, CASK ולשותפים נוספים ומסייעים בארגון הרשת הסינפטית."
-        },
-        {
-          "term": "Liprin-β",
-          "explanation": "שותפים של חלבוני Liprin ממשפחת β; בתרשים מוצגים בהקשרים של אינטראקציות בין חלבוני הפיגום."
-        },
-        {
-          "term": "RIM1/2/3/4",
-          "explanation": "חלבוני active zone הקושרים רכיבים כגון Rab3, Munc13, RIM-BP ותעלות Ca²⁺. עוזרים לקשר שלפוחית מוכנה לשחרור אל מקור הסידן."
-        },
-        {
-          "term": "RIM-BP1/2/3",
-          "explanation": "RIM-binding proteins — חלבוני קישור שמחברים את רשת ה־active zone לתעלות סידן תלויות מתח וכך תורמים למיקום המדויק שלהן."
+          "term": "Priming",
+          "definition": "השלפוחית הוכנה לשחרור: ה־SNAREs מורכבים חלקית."
         },
         {
           "term": "Munc13",
-          "explanation": "חלבון priming מרכזי: מסייע בהכנת שלפוחיות ובפתיחת Syntaxin לצורך הרכבת trans-SNARE; דומיין C2C שלו משתתף בקישור לממברנת השלפוחית."
+          "definition": "מגשר בין השלפוחית לממברנה, ופותח את Syntaxin."
         },
         {
-          "term": "Munc18",
-          "explanation": "חלבון ממשפחת SM הקושר Syntaxin ומסייע בהרכבה מבוקרת של קומפלקס SNARE; אינו רק מעכב."
-        },
-        {
-          "term": "Rab3 / Rab27",
-          "explanation": "חלבוני GTPase קטנים הקשורים לממברנת השלפוחית. במצב הקשור ל־GTP מקשרים בין שלפוחיות לשותפי ארגון כגון RIM או Munc13, לפי ההקשר."
-        },
-        {
-          "term": "Piccolo / Bassoon",
-          "explanation": "חלבוני פיגום גדולים של ה־active zone, המסייעים בארגון ובהחזקה של רכיבי מסוף העצב."
-        },
-        {
-          "term": "CASK",
-          "explanation": "חלבון פיגום מסוג MAGUK; יוצר קשרים עם Liprin-α, Neurexins וחלבונים נוספים ותורם לארגון קומפלקסים פרה־סינפטיים."
-        },
-        {
-          "term": "Mint1 (APBA1) / Veli",
-          "explanation": "חלבוני אדפטור המרכיבים עם CASK קומפלקסים המקשרים חלבוני ממברנה כגון Neurexins למרכיבי הארגון התוך־תאיים."
-        },
-        {
-          "term": "Neurexins",
-          "explanation": "חלבוני היצמדות פרה־סינפטיים טרנס־ממברנליים שמשתתפים בקישור לשותפים בתא הפוסט־סינפטי ובארגון הסינפסה."
-        },
-        {
-          "term": "PTPRF / PTPRD / PTPRS",
-          "explanation": "חלבוני LAR-RPTP: קולטנים טרנס־ממברנליים בעלי פעילות פוספטאז, המעורבים בהיצמדות ובארגון סינפסות; בתרשים מקושרים ל־Liprins."
-        },
-        {
-          "term": "ELKS partners: Syntenin / mDia / GIT1 / Rab6",
-          "explanation": "שותפי קישור המוצגים במפה: Syntenin הוא חלבון אדפטור; mDia הוא רגולטור של אקטין; GIT1 הוא חלבון פיגום/בקרה של GTPases; Rab6 הוא GTPase הקשור למסלולי תעבורה תוך־תאית. עצם הופעתם אינה אומרת שכולם מבצעים ישירות איחוי."
-        },
-        {
-          "term": "Synaptobrevin / VAMP2",
-          "explanation": "v-SNARE בממברנת השלפוחית; מספק את הליקס R לקומפלקס SNARE."
-        },
-        {
-          "term": "Syntaxin",
-          "explanation": "t-SNARE בממברנת היעד; תורמת את הליקס Qa ועוברת בין קונפורמציות סגורות ופתוחות."
-        },
-        {
-          "term": "SNAP-25",
-          "explanation": "t-SNARE המעוגן לממברנה ותורם שני הליקסים (Qb, Qc) לקומפלקס ארבעת ההליקסים."
-        },
-        {
-          "term": "Complexin",
-          "explanation": "חלבון הקושר SNARE מורכב חלקית, מסייע לייצב מצב מוכן ומרסן איחוי לא מתוזמן בהיעדר גירוי מתאים."
-        },
-        {
-          "term": "Synaptotagmin",
-          "explanation": "חיישן Ca²⁺ של שחרור מהיר; לאחר קשירת סידן משתנות האינטראקציות שלו עם ממברנות וחלבונים, והוא מסייע להפעיל את האיחוי."
-        },
-        {
-          "term": "CaV / VGCC",
-          "explanation": "תעלת סידן תלוית מתח: נפתחת בעקבות דה־פולריזציה ומאפשרת כניסת Ca²⁺ מקומית באזור הפעיל."
-        },
-        {
-          "term": "Ca²⁺",
-          "explanation": "יון הסידן: האות המקומי שחיישן הסידן מזהה; מרחק תעלת CaV מהשלפוחית משפיע על הסתברות השחרור ותזמונו."
-        },
-        {
-          "term": "PDZ / SH3 / FN3 / SAM / LH",
-          "explanation": "דומיינים מבניים לקישור ולאינטראקציות בחלבונים — אינם חלבונים נפרדים. PDZ ו־SH3 נפוצים בזיהוי שותפים, FN3 הוא מודול דמוי fibronectin, SAM קשור לאינטראקציות חלבון, ו־LH מציין אזור ב־Liprin."
-        },
-        {
-          "term": "C2A / C2B / C2C / MUN / coiled-coil",
-          "explanation": "דומיינים או מוטיבים: C2 עשוי לתווך אינטראקציות עם ממברנות/סידן (לפי החלבון); MUN הוא דומיין תפקודי ב־Munc13; coiled-coil הוא מבנה הליקלי המתווך אינטראקציות."
-        },
-        {
-          "term": "CaM / DAG / PIP₂",
-          "explanation": "CaM (Calmodulin) הוא חלבון קושר Ca²⁺; DAG הוא ליפיד מסר שניוני; PIP₂ הוא פוספוליפיד ממברנה. הם מווסתים קישור, מיקום או פעילות של חלבוני האזור הפעיל."
-        }
-      ],
-      "visualBlocks": [
-        {
-          "type": "comparison",
-          "title": "מפת תפקידים — מה עושה כל מערכת?",
-          "columns": [
-            "קבוצה",
-            "חלבונים עיקריים",
-            "תפקיד"
-          ],
-          "rows": [
-            [
-              "פיגום האזור הפעיל",
-              "ELKS, Liprin-α/β, RIM, RIM-BP",
-              "מארגנים מיקום שלפוחיות ותעלות סידן"
-            ],
-            [
-              "ארגון והיצמדות",
-              "Piccolo, Bassoon, CASK, Mint1, Veli, Neurexins, LAR-RPTPs",
-              "קישור בין רשתות פיגום, ממברנה ותאי הסינפסה"
-            ],
-            [
-              "עגינה והכנה",
-              "Rab3/27, Munc13, Munc18",
-              "ארגון שלפוחית והרכבה מבוקרת של SNARE"
-            ],
-            [
-              "איחוי ותזמון",
-              "VAMP2, Syntaxin, SNAP-25, Complexin",
-              "קירוב ממברנות וריסון האיחוי המוקדם"
-            ],
-            [
-              "טריגר סידן",
-              "CaV, Ca²⁺, Synaptotagmin",
-              "כניסת סידן והפעלה מהירה של שחרור"
-            ]
-          ]
-        }
-      ],
-      "learningQuestion": "מה מבדיל חלבון פיגום כמו RIM מחיישן סידן כמו Synaptotagmin?",
-      "learningFlow": [
-        {
-          "type": "paragraph",
-          "text": "מפת האינטראקציות מציגה כיצד רשת חלבונים באזור הפעיל (Active Zone) מחברת בין שלפוחית סינפטית, תעלות סידן, מערכות עגינה והכנה (docking/priming) ומכונת האיחוי. חשוב: הקווים בתרשים מייצגים קשרים מולקולריים או קשרים מדווחים בין שותפים; הם אינם בהכרח רצף של שלבים, וכל חץ אינו מוכיח הפעלה או עיכוב."
-        },
-        {
-          "type": "image",
-          "src": "/images/molecular-neurobiology-lecture03/active-zone-interaction-map.png",
-          "alt": "Interaction map של אזור השחרור הפרה־סינפטי: ELKS, Liprin, RIM, RIM-BP, Munc13, SNARE, תעלות סידן ושותפי קישור",
-          "caption": "מפת אינטראקציות באזור הפעיל של הסינפסה — האיור שהוספת. משמאל: מיקום חלבונים ליד שלפוחית ותעלת סידן; מימין: דומיינים וקשרי קישור בין חלבוני פיגום."
-        },
-        {
-          "type": "explanation",
-          "title": "1. חלבוני הפיגום: ELKS, Liprin-α, RIM ו־RIM-BP",
-          "text": "ELKS (ERC) ו־Liprin-α מארגנים את שלד האינטראקציות של ה־Active Zone. RIM מקשר בין Rab3 שעל שלפוחית, Munc13 שמכין אותה לשחרור, ורכיבים המקורבים לתעלת הסידן. RIM-BP מחבר רכיבי RIM לתעלות CaV. לכן תפקידם המרכזי הוא ארגון מרחבי: להציב שלפוחיות מוכנות קרוב למקור Ca²⁺. Liprin-β משתתף ברשת קשרי Liprin המופיעה בצד הימני של התמונה."
-        },
-        {
-          "type": "explanation",
-          "title": "2. ארגון ותעבורה: Piccolo, Bassoon, CASK, Mint1, Veli, Neurexins ו־PTPRs",
-          "text": "Piccolo ו־Bassoon הם חלבוני פיגום גדולים התורמים לארגון הטרמינל. CASK, Mint1 ו־Veli פועלים כאדפטורים המקשרים בין חלבוני ממברנה לרשת הפנימית. Neurexins הם חלבוני היצמדות פרה־סינפטיים; PTPRF, PTPRD ו־PTPRS (משפחת LAR-RPTP) משתתפים בהיצמדות ובארגון סינפסות ומקושרים ל־Liprins. הקשרים האלה מסייעים לייצב את מיקום אזור השחרור, אך לא כולם חלק ישיר מקומפלקס האיחוי."
-        },
-        {
-          "type": "explanation",
-          "title": "3. הכנת השלפוחית: Rab3/Rab27, Munc13 ו־Munc18",
-          "text": "Rab3 ו־Rab27 הם GTPases קטנים הקשורים לשלפוחיות ומשתתפים בגיוס או בארגון שותפי קישור. Munc13 חיוני לשלב ה־priming ועוזר ל־Syntaxin לעבור למצב שמאפשר הרכבת SNARE מבוקרת. Munc18 נקשר ל־Syntaxin ומסייע גם בוויסות מצבה וגם בהרכבה. בעזרת החלבונים האלה השלפוחית מתמקמת ונעשית כשירה להגיב במהירות לכניסת סידן."
-        },
-        {
-          "type": "explanation",
-          "title": "4. מכונת האיחוי: Synaptobrevin, Syntaxin, SNAP-25 ו־Complexin",
-          "text": "Synaptobrevin/VAMP2 הוא v-SNARE של השלפוחית; Syntaxin ו־SNAP-25 הם t-SNAREs של ממברנת היעד. יחד הם בונים קומפלקס בן ארבעה הליקסים שמקרב את שתי הממברנות (zippering). Complexin נקשר לקומפלקס המורכב חלקית, מייצב מצב מוכן ומסייע למנוע איחוי מוקדם. המטרה היא להחזיק שלפוחית מוכנה אך לא לשחרר אותה לפני האות המתאים."
-        },
-        {
-          "type": "explanation",
-          "title": "5. הפעלה בעקבות גירוי: CaV, Ca²⁺ ו־Synaptotagmin",
-          "text": "פוטנציאל פעולה גורם לפתיחת תעלות סידן תלויות מתח (CaV/VGCC) באזור הפעיל. Ca²⁺ נכנס סמוך לשלפוּחית; Synaptotagmin משמש חיישן סידן ותורם להפעלת האיחוי ולשחרור הנוירוטרנסמיטר. הקרבה הפיזית בין תעלת הסידן לחיישן קובעת במידה רבה את מהירות והסתברות השחרור. בתמונה Synaptotagmin נראה על השלפוחית ואילו תעלות Ca²⁺ נמצאות בממברנה הפרה־סינפטית."
-        },
-        {
-          "type": "explanation",
-          "title": "6. שותפים מווסתים נוספים: Syntenin, mDia, GIT1, Rab6, CaM, DAG ו־PIP₂",
-          "text": "Syntenin הוא חלבון אדפטור; mDia מסייע לוויסות פולימריזציית אקטין; GIT1 מעורב בארגון ובאיתות הקשורים לשלד התא; Rab6 קשור לתעבורה בתוך התא. CaM (קלמודולין) קושר Ca²⁺ ומשתתף בבקרה, ואילו DAG ו־PIP₂ הם ליפידים בעלי תפקיד בוויסות חלבונים וממברנות. בתרשים הימני הם מופיעים כשותפי קישור או כמפעילים אפשריים של דומיינים מסוימים, ולא כולם פועלים ישירות בשלב איחוי השלפוחית."
-        },
-        {
-          "type": "explanation",
-          "title": "7. איך קוראים את הצד הימני? דומיינים אינם חלבונים",
-          "text": "הציור מימין מציג חלבונים בצורה ליניארית עם אתרי קישור: coiled-coil, PDZ, SH3, FN3, SAM, LH, C2A/C2B/C2C ו־MUN. אלה דומיינים או מוטיבים בתוך חלבונים, לא שמות של חלבונים חדשים. החצים מסמנים אינטראקציות בין אזורים מסוימים; כוכביות מציינות הערות של האיור המקורי, ואין לפרש אותן כשלעצמן כהוכחה לעוצמת הקשר או לתפקודו."
-        },
-        {
-          "type": "takeaway",
-          "title": "מה חשוב לזכור?",
-          "text": "חלבוני פיגום (ELKS/Liprin/RIM/RIM-BP) ממקמים את מנגנון השחרור; Munc13/Munc18 מכינים את השלפוחית; SNAREs מספקים את כוח האיחוי; Complexin תומך בבקרה על תזמון; ו־CaV + Synaptotagmin מקשרים בין הגירוי החשמלי לשחרור מהיר."
-        },
-        {
-          "type": "visual",
-          "index": 0
+          "term": "C2C domain",
+          "definition": "הדומיין של Munc13 שנקשר לממברנת השלפוחית."
         }
       ],
       "check": {
-        "question": "מהו התפקיד המרכזי של RIM-BP במפת האינטראקציות?",
+        "question": "מה אפשר להסיק ממחיקת Munc13-1?",
         "options": [
-          "לפרק את cis-SNARE תוך הידרוליזת ATP",
-          "לסייע בקישור בין רשת ה־Active Zone לתעלות סידן תלויות מתח",
-          "לשמש חיישן הסידן הראשי על השלפוחית"
+          "הוא מחזיק את מאגר הרזרבה",
+          "הוא תעלת סידן",
+          "הוא פועל רק בשלב העגינה האחרון"
         ],
-        "correctAnswer": 1,
-        "explanation": "RIM-BP הוא חלבון קישור התורם למיקום תעלות הסידן קרוב למכונת השחרור."
-      },
-      "image": {
-        "src": "/images/molecular-neurobiology-lecture03/active-zone-interaction-map.png",
-        "alt": "מפת אינטראקציות של חלבוני Active Zone ושלפוחית סינפטית"
+        "correctAnswer": 2,
+        "explanation": "השלפוחיות הקרובות והרחוקות לא השתנו בכלל."
       }
     },
     {
       "id": "mn-l3-s6",
-      "title": "Synaptotagmin: כיצד כניסת סידן מפעילה איחוי?",
+      "title": "איך הסידן הופך לאיחוי?",
+      "shortTitle": "Synaptotagmin",
       "slidePages": [
         21,
         22
       ],
-      "summary": "לא די בהכנת SNARE חלקית: בסינפסה כימית מהירה נדרש אות שמקשר בין כניסת Ca²⁺ לבין השלמת האיחוי. המצגת מזהה את Synaptotagmin כחיישן סידן שמתווך את המעבר ממצב מוכן למצב משחרר.",
-      "details": [
+      "bottomLine": "**Synaptotagmin** הוא חיישן הסידן. אזורים חיוביים שבו נקשרים לקומפלקס ה־SNARE השלילי ולממברנה, והסידן משנה את צורתו ומכופף את הממברנה.",
+      "figures": [
         {
-          "term": "Synaptotagmin / Syt",
-          "explanation": "חלבון חיישן Ca²⁺ המעורב בהפעלת איחוי שלפוחית."
+          "src": "/images/molneuro-l3/syt.jpg",
+          "slide": 21,
+          "alt": "Synaptotagmin ליד קומפלקס ה־SNARE",
+          "caption": "שני הדומיינים C2A ו־C2B יושבים על קומפלקס ה־SNARE, ליד הממברנה."
+        }
+      ],
+      "flow": [
+        {
+          "kind": "figures",
+          "items": [
+            {
+              "src": "/images/molneuro-l3/c2ca.jpg",
+              "slide": 21,
+              "alt": "אתרי קשירת הסידן",
+              "caption": "לכל דומיין C2 יש לולאות עם חומצות אמינו שליליות, שקושרות את יוני הסידן (כדורים אדומים)."
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "table": {
+            "title": "מי נקשר למי?",
+            "columns": [
+              "באיזה אזור?",
+              "למה הוא נקשר?"
+            ],
+            "rows": [
+              [
+                "K326, K327 ו־R398, R399, חיוביים",
+                "ל־D51, E52, E55 בקומפלקס ה־SNARE, שליליים"
+              ],
+              [
+                "אותם אזורים חיוביים",
+                "ל־PI(4,5)P₂ בממברנה, שלילי"
+              ],
+              [
+                "לולאות ה־C2",
+                "ליוני סידן"
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "figures",
+          "items": [
+            {
+              "src": "/images/molneuro-l3/charges.jpg",
+              "slide": 22,
+              "alt": "המטענים על החלבונים",
+              "caption": "כחול: חיובי. אדום: שלילי. המסגרות מראות את האזורים החיוביים ב־C2A וב־C2B, ואת האזור השלילי בקומפלקס."
+            }
+          ]
+        },
+        {
+          "kind": "figures",
+          "items": [
+            {
+              "src": "/images/molneuro-l3/bend.jpg",
+              "slide": 22,
+              "alt": "העברת הכוח לממברנה",
+              "caption": "A: לפני. B: הסידן נכנס, ו־Synaptotagmin משנה צורה. C: הכוח מכופף את הממברנה, והשחרור מתרחש."
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "title": "למה זה הגיוני?",
+          "text": "הקומפלקס כבר מתוח ומוכן. ה־Synaptotagmin פשוט **מתרגם את כניסת הסידן לכוח מכני** על הממברנה."
+        }
+      ],
+      "terms": [
+        {
+          "term": "Synaptotagmin",
+          "definition": "חיישן הסידן בשחרור המהיר. בעל שני דומייני C2."
         },
         {
           "term": "PI(4,5)P₂",
-          "explanation": "פוספוליפיד ממברנלי בעל ראש טעון שלילית, המשתתף באינטראקציות עם חלבונים."
-        },
-        {
-          "term": "K / R",
-          "explanation": "שיירי ליזין וארגינין בעלי מטען חיובי."
-        },
-        {
-          "term": "D / E",
-          "explanation": "שיירי אספרטט וגלוטמט בעלי מטען שלילי."
-        }
-      ],
-      "visualBlocks": [
-        {
-          "type": "process",
-          "title": "איך אות סידן מוביל לשחרור?",
-          "steps": [
-            {
-              "title": "פוטנציאל פעולה",
-              "description": "נפתחות תעלות VGCC",
-              "visual": {
-                "type": "molecular-animation",
-                "scene": "l3-calcium-release",
-                "phase": 0,
-                "caption": "המחשה סכמטית של התהליך — איך אות סידן מוביל לשחרור?"
-              }
-            },
-            {
-              "title": "עלייה מקומית ב־Ca²⁺",
-              "description": "הסידן מגיע לקרבת שלפוחית מוכנה",
-              "visual": {
-                "type": "molecular-animation",
-                "scene": "l3-calcium-release",
-                "phase": 1,
-                "caption": "המחשה סכמטית של התהליך — איך אות סידן מוביל לשחרור?"
-              }
-            },
-            {
-              "title": "Synaptotagmin מגיב",
-              "description": "שינוי קונפורמציה ואינטראקציות ממברנה",
-              "visual": {
-                "type": "molecular-animation",
-                "scene": "l3-calcium-release",
-                "phase": 2,
-                "caption": "המחשה סכמטית של התהליך — איך אות סידן מוביל לשחרור?"
-              }
-            },
-            {
-              "title": "השלמת איחוי",
-              "description": "כוח SNARE מאפשר fusion ושחרור",
-              "visual": {
-                "type": "molecular-animation",
-                "scene": "l3-calcium-release",
-                "phase": 3,
-                "caption": "המחשה סכמטית של התהליך — איך אות סידן מוביל לשחרור?"
-              }
-            }
-          ]
-        }
-      ],
-      "learningQuestion": "מהו התפקיד המרכזי של Synaptotagmin בשחרור סינפטי?",
-      "learningFlow": [
-        {
-          "type": "paragraph",
-          "text": "לא די בהכנת SNARE חלקית: בסינפסה כימית מהירה נדרש אות שמקשר בין כניסת Ca²⁺ לבין השלמת האיחוי. המצגת מזהה את Synaptotagmin כחיישן סידן שמתווך את המעבר ממצב מוכן למצב משחרר.",
-          "slidePages": [
-            21,
-            22
-          ]
-        },
-        {
-          "type": "explanation",
-          "title": "למה צריך חיישן סידן?",
-          "text": "הגעת פוטנציאל פעולה פותחת תעלות סידן תלויות מתח, והריכוז המקומי של Ca²⁺ בטרמינל עולה במהירות. מכיוון שקומפלקס SNARE יכול להיות מורכב חלקית עוד לפני האירוע, נדרש מנגנון שמזהה את אות הסידן ומאפשר איחוי מתוזמן.",
-          "slidePages": [
-            21,
-            22
-          ]
-        },
-        {
-          "type": "image",
-          "src": "/images/molecular-neurobiology-lecture03/slide-21.jpg",
-          "alt": "Synaptotagmin כחיישן סידן",
-          "caption": "Synaptotagmin כחיישן סידן · מתוך שקופית 21 במצגת ההרצאה",
-          "slide": 21
-        },
-        {
-          "type": "explanation",
-          "title": "מודל Syt1 במצגת",
-          "text": "שקופית 22 מתארת אינטראקציות בין שיירים חיוביים ב־Synaptotagmin I (ליזין K וארגינין R) לבין אזורים טעונים שלילית בקומפלקס SNARE (אספרטט D וגלוטמט E) וראשי פוספוליפידים שליליים בממברנה, ובהם PI(4,5)P₂. כניסת Ca²⁺ משרה שינוי קונפורמציה שמשפיע על אופן העברת הכוח ממודל הרוכסן לכיפוף הממברנה.",
-          "slidePages": [
-            21,
-            22
-          ]
-        },
-        {
-          "type": "explanation",
-          "title": "הקישור בין אנרגיה להפעלה",
-          "text": "SNARE מספק כוח באמצעות ההיצמדות המבנית; Synaptotagmin מסייע להפוך את המצב הזה לאיחוי שמתרחש בתגובה לסידן. לכן אין זה נכון לתאר את Synaptotagmin כ־SNARE נוסף או כמשאבת סידן.",
-          "slidePages": [
-            21,
-            22
-          ]
-        },
-        {
-          "type": "image",
-          "src": "/images/molecular-neurobiology-lecture03/slide-22.jpg",
-          "alt": "מודל פעולת Synaptotagmin באיחוי",
-          "caption": "מודל פעולת Synaptotagmin באיחוי · מתוך שקופית 22 במצגת ההרצאה",
-          "slide": 22
-        },
-        {
-          "type": "explanation",
-          "title": "מה אפשר להסיק ומה מוגדר כמודל?",
-          "text": "המצגת מציגה מודל מכני מסוים שבו שינוי ב־Synaptotagmin מעביר כוח לכיפוף הממברנה. יש להבחין בין התפקיד המרכזי של Synaptotagmin כחיישן Ca²⁺ לבין הפרטים המולקולריים של מודל כוח מסוים, שאותם ממשיכים לחקור.",
-          "slidePages": [
-            21,
-            22
-          ]
-        },
-        {
-          "type": "visual",
-          "index": 0
-        },
-        {
-          "type": "takeaway",
-          "title": "מה חשוב להבין?",
-          "text": "Synaptotagmin מקשר בין עליית Ca²⁺ לבין השלמת האיחוי של שלפוחיות שכבר עברו שלבי הכנה.",
-          "slidePages": [
-            21,
-            22
-          ]
+          "definition": "שומן שלילי בממברנה הפנימית. אתר קישור ל־Synaptotagmin."
         }
       ],
       "check": {
-        "question": "מהו התפקיד המרכזי של Synaptotagmin בשחרור סינפטי?",
+        "question": "מה מושך את Synaptotagmin לקומפלקס ה־SNARE?",
         "options": [
-          "לפרק cis-SNARE בעזרת ATP",
-          "לשמש חיישן סידן המסייע להפעיל איחוי",
-          "לייצר ATP בטרמינל"
+          "קשר קוולנטי",
+          "משיכה בין מטענים חיוביים לשליליים",
+          "הידרוליזת ATP"
         ],
         "correctAnswer": 1,
-        "explanation": "Synaptotagmin מקשר בין עליית Ca²⁺ לבין השלמת האיחוי של שלפוחיות שכבר עברו שלבי הכנה."
-      },
-      "image": {
-        "src": "/images/molecular-neurobiology-lecture03/slide-21.jpg",
-        "alt": "Synaptotagmin כחיישן סידן",
-        "slide": 21
+        "explanation": "אזורים חיוביים בו מול אזורים שליליים בקומפלקס ובממברנה."
       }
     },
     {
       "id": "mn-l3-s7",
-      "title": "Complexin וסוגי Synaptotagmin: עיכוב שחרור ספונטני ותזמון",
+      "title": "מה מונע שחרור לפני שהגיע האות?",
+      "shortTitle": "Complexin",
       "slidePages": [
         23,
-        24,
-        25
+        24
       ],
-      "summary": "שחרור סינפטי צריך להיות גם מהיר בעקבות אות סידן וגם מרוסן בהיעדרו. Complexin מאפשר לייצב קומפלקס SNARE שהורכב חלקית תוך הגבלת השלמתו, ואיזופורמים שונים של Synaptotagmin קשורים בדפוסי שחרור שונים.",
-      "details": [
+      "bottomLine": "**Complexin** מייצב את הקומפלקס, אבל **עוצר אותו לפני הסוף**. זה מחסום (clamp) שמונע שחרור מוקדם, ובלעדיו השחרור מאבד את התזמון שלו.",
+      "figures": [
+        {
+          "src": "/images/molneuro-l3/complexin.jpg",
+          "slide": 23,
+          "alt": "שלושה שלבים: priming, superpriming ופתיחת הנקב",
+          "caption": "Complexin נכנס לקומפלקס ומייצב אותו. רק אחרי שחמישה יוני סידן נקשרים, המחסום מוסר והנקב נפתח."
+        }
+      ],
+      "flow": [
+        {
+          "kind": "subhead",
+          "title": "הניסוי",
+          "text": "הורידו את ה־Complexin ב־**shRNA**, ובדקו שני דברים: שחרור ספונטני (mEPSC) ושחרור בתגובה לגירוי (EPSC)."
+        },
+        {
+          "kind": "figures",
+          "items": [
+            {
+              "src": "/images/molneuro-l3/cpxspont.jpg",
+              "slide": 24,
+              "alt": "שחרור ספונטני עולה",
+              "caption": "עם ה־shRNA תדירות ה־mEPSC עולה פי כמה. הגודל של כל אירוע לא משתנה."
+            },
+            {
+              "src": "/images/molneuro-l3/cpxepsc.jpg",
+              "slide": 24,
+              "alt": "התגובה המושרית יורדת",
+              "caption": "ה־EPSC קטן בהרבה, וגם מתפזר על פני זמן ארוך יותר."
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "table": {
+            "title": "שתי התוצאות יחד",
+            "columns": [
+              "מה נמדד?",
+              "בלי Complexin",
+              "מה זה אומר?"
+            ],
+            "rows": [
+              [
+                "תדירות mEPSC",
+                {
+                  "text": "עולה",
+                  "tone": "warn"
+                },
+                "המחסום נעלם, ושלפוחיות בורחות"
+              ],
+              [
+                "גודל mEPSC",
+                "ללא שינוי",
+                "הצד הבתר־סינפטי תקין"
+              ],
+              [
+                "EPSC",
+                {
+                  "text": "קטן ולא מסונכרן",
+                  "tone": "warn"
+                },
+                "פחות שלפוחיות נשארו דרוכות לרגע הנכון"
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "subhead",
+          "title": "איזה חלק בחלבון עושה מה?",
+          "text": "פירקו את ה־Complexin לאזורים, והחזירו כל פעם גרסה אחרת."
+        },
+        {
+          "kind": "figures",
+          "items": [
+            {
+              "src": "/images/molneuro-l3/cpxdom.jpg",
+              "slide": 24,
+              "alt": "ארבעת האזורים",
+              "caption": "N-term (1–27): מפעיל. ההליקס המסייע (27–48): המחסום. ההליקס המרכזי (48–70): נקשר ל־SNARE. C-term (70–134): תפקיד לא ידוע."
+            },
+            {
+              "src": "/images/molneuro-l3/cpxrescue.jpg",
+              "slide": 24,
+              "alt": "ניסוי ההצלה",
+              "caption": "D: תדירות ה־mEPSC. E: גודל ה־EPSC. לכל גרסה תוצאה אחרת."
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "table": {
+            "title": "מה מציל מה?",
+            "columns": [
+              "הגרסה שהוחזרה",
+              "המחסום (mEPSC)",
+              "התגובה (EPSC)"
+            ],
+            "rows": [
+              [
+                "1–134, מלאה",
+                {
+                  "text": "מוצל",
+                  "tone": "good"
+                },
+                {
+                  "text": "מוצל",
+                  "tone": "good"
+                }
+              ],
+              [
+                "4M, לא נקשרת ל־SNARE",
+                {
+                  "text": "לא",
+                  "tone": "warn"
+                },
+                {
+                  "text": "לא",
+                  "tone": "warn"
+                }
+              ],
+              [
+                "41–134, בלי חלק מההליקס המסייע",
+                {
+                  "text": "לא",
+                  "tone": "warn"
+                },
+                {
+                  "text": "לא",
+                  "tone": "warn"
+                }
+              ],
+              [
+                "27–134, בלי ה־N-term",
+                {
+                  "text": "מוצל",
+                  "tone": "good"
+                },
+                {
+                  "text": "לא",
+                  "tone": "warn"
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "note",
+          "title": "המסקנה",
+          "text": "האזור 27–48 אחראי למחסום, וה־N-term דרוש להפעלת השחרור המהיר. **שני תפקידים נפרדים באותו חלבון.** והקישור ל־SNARE הכרחי לשניהם."
+        }
+      ],
+      "pitfall": "״Complexin מעכב שחרור״ נכון רק חלקית. הוא גם **נחוץ** לשחרור מסונכרן חזק.",
+      "terms": [
         {
           "term": "Complexin",
-          "explanation": "חלבון נקשר ל־trans-SNARE שמייצב ומגביל השלמת fusion."
+          "definition": "חלבון קטן שנקשר לקומפלקס ה־trans. מייצב אותו ועוצר אותו לפני הסוף."
+        },
+        {
+          "term": "Clamp",
+          "definition": "מחסום שמונע את השלמת האיחוי עד שמגיע הסידן."
         },
         {
           "term": "shRNA",
-          "explanation": "כלי להפחתת ביטוי חלבון במחקר."
+          "definition": "כלי להורדת הביטוי של גן מסוים בתא."
         },
         {
-          "term": "EPSC",
-          "explanation": "זרם פוסט־סינפטי מעורר הנמדד בהקלטה."
-        },
-        {
-          "term": "Syt1 / Syt2",
-          "explanation": "בהרצאה מקושרים לשחרור סינכרוני."
-        },
-        {
-          "term": "Syt7",
-          "explanation": "בהרצאה מקושר לשחרור אסינכרוני."
-        }
-      ],
-      "visualBlocks": [
-        {
-          "type": "comparison",
-          "title": "תוצאות הפחתת Complexin (שקופית 24)",
-          "columns": [
-            "תוצאה",
-            "כיוון השינוי",
-            "משמעות"
-          ],
-          "rows": [
-            [
-              "שחרור ספונטני",
-              "עולה",
-              "ירידה בעיכוב איחוי לא מתוזמן"
-            ],
-            [
-              "EPSC מושרה",
-              "אמפליטודה יורדת",
-              "פגיעה בהעברה המעוררת"
-            ],
-            [
-              "תזמון שחרור",
-              "פחות מסונכרן",
-              "פגיעה בדיוק הזמני"
-            ]
-          ]
-        }
-      ],
-      "learningQuestion": "מדוע הפחתת Complexin יכולה להגביר שחרור ספונטני ובכל זאת להפחית EPSC?",
-      "learningFlow": [
-        {
-          "type": "paragraph",
-          "text": "שחרור סינפטי צריך להיות גם מהיר בעקבות אות סידן וגם מרוסן בהיעדרו. Complexin מאפשר לייצב קומפלקס SNARE שהורכב חלקית תוך הגבלת השלמתו, ואיזופורמים שונים של Synaptotagmin קשורים בדפוסי שחרור שונים.",
-          "slidePages": [
-            23,
-            24
-          ]
-        },
-        {
-          "type": "explanation",
-          "title": "מה עושה Complexin?",
-          "text": "לפי שקופית 23, Complexin נקשר ל־trans-SNARE, מייצב את ההרכבה החלקית אך חוסם השלמה מלאה והעברת הכוח אל הממברנות. כך הוא משמש רכיב בקרה (clamp) המאזן בין מוכנות לשחרור לבין מניעת איחוי מוקדם.",
-          "slidePages": [
-            23,
-            24,
-            25
-          ]
-        },
-        {
-          "type": "image",
-          "src": "/images/molecular-neurobiology-lecture03/slide-23.jpg",
-          "alt": "Complexin מייצב ומעכב את קומפלקס SNARE",
-          "caption": "Complexin מייצב ומעכב את קומפלקס SNARE · מתוך שקופית 23 במצגת ההרצאה",
-          "slide": 23
-        },
-        {
-          "type": "explanation",
-          "title": "מה קורה כאשר מפחיתים Complexin באמצעות shRNA?",
-          "text": "שקופית 24 מציגה שתי תוצאות שלכאורה נראות סותרות: עלייה בשחרור ספונטני וירידה באמפליטודת EPSC המושרה בגירוי, יחד עם ירידה בסנכרון השחרור. יחד הן מדגימות ש־Complexin גם מרסן שחרור לא מתוזמן וגם תומך בשחרור מהיר ומסונכרן בעקבות אות.",
-          "slidePages": [
-            23,
-            24,
-            25
-          ]
-        },
-        {
-          "type": "explanation",
-          "title": "שחרור סינכרוני לעומת אסינכרוני",
-          "text": "שחרור סינכרוני מתרחש בחלון קצר לאחר עליית Ca²⁺, בעוד שחרור אסינכרוני מפוזר יותר בזמן. המצגת מציינת ש־Syt1 ו־Syt2 עשויים להשתתף בעיקר בשחרור סינכרוני, ואילו Syt7 עשוי להיות קשור לשחרור אסינכרוני. זהו שיוך תפקודי במערכות שנחקרו, ולא בהכרח כלל מוחלט לכל סינפסה.",
-          "slidePages": [
-            23,
-            24,
-            25
-          ]
-        },
-        {
-          "type": "image",
-          "src": "/images/molecular-neurobiology-lecture03/slide-24.jpg",
-          "alt": "השפעת הפחתת Complexin על שחרור סינפטי",
-          "caption": "השפעת הפחתת Complexin על שחרור סינפטי · מתוך שקופית 24 במצגת ההרצאה",
-          "slide": 24
-        },
-        {
-          "type": "explanation",
-          "title": "למה מבחינים בין Spontaneous ל־Evoked?",
-          "text": "שחרור ספונטני מתרחש בלי הגירוי הניסויי המיידי, ושחרור מושרה נמדד בעקבות גירוי פרה־סינפטי. שינוי בכמות השחרור הספונטני אינו מעיד לבדו על שיפור בהעברה הסינפטית: התזמון והאמפליטודה של EPSC עשויים דווקא להיפגע.",
-          "slidePages": [
-            23,
-            24,
-            25
-          ]
-        },
-        {
-          "type": "visual",
-          "index": 0
-        },
-        {
-          "type": "image",
-          "src": "/images/molecular-neurobiology-lecture03/slide-25.jpg",
-          "alt": "משפחת Synaptotagmin ושחרור סינכרוני ואסינכרוני",
-          "caption": "משפחת Synaptotagmin ושחרור סינכרוני ואסינכרוני · מתוך שקופית 25 במצגת ההרצאה",
-          "slide": 25
-        },
-        {
-          "type": "takeaway",
-          "title": "מה חשוב להבין?",
-          "text": "זהו תפקיד כפול: clamp נגד שחרור מוקדם ותמיכה בקומפלקס המוכן לתגובה מהירה לאות סידן.",
-          "slidePages": [
-            23,
-            24,
-            25
-          ]
+          "term": "Superpriming",
+          "definition": "מצב הכנה מתקדם: הקומפלקס שזור חלקית ומיוצב, ומוכן לתגובה מהירה."
         }
       ],
       "check": {
-        "question": "מדוע הפחתת Complexin יכולה להגביר שחרור ספונטני ובכל זאת להפחית EPSC?",
+        "question": "איזו גרסה מצילה את המחסום אך לא את התגובה המושרית?",
         "options": [
-          "כי כל שחרור ספונטני הוא בהכרח שחרור מסונכרן",
-          "כי Complexin גם מרסן איחוי מוקדם וגם תומך בשחרור מושרה מדויק",
-          "כי Complexin הוא משאבת ATP"
+          "27–134",
+          "4M",
+          "41–134"
         ],
-        "correctAnswer": 1,
-        "explanation": "זהו תפקיד כפול: clamp נגד שחרור מוקדם ותמיכה בקומפלקס המוכן לתגובה מהירה לאות סידן."
-      },
-      "image": {
-        "src": "/images/molecular-neurobiology-lecture03/slide-23.jpg",
-        "alt": "Complexin מייצב ומעכב את קומפלקס SNARE",
-        "slide": 23
-      }
-    },
-    {
-      "id": "mn-l3-synaptic-nanocolumn",
-      "title": "Synaptic Nanocolumn — התאמה בין אזורי שחרור לקולטנים",
-      "slidePages": [],
-      "summary": "ננו־עמודה סינפטית (Synaptic Nanocolumn) היא ארגון מרחבי מתואם של אתרי שחרור פרה־סינפטיים מול אשכולות קולטנים פוסט־סינפטיים. התאמה זו עשויה להשפיע על הריכוז המקומי של הנוירוטרנסמיטר שמגיע לקולטנים ועל יעילות התקשורת בסינפסה.",
-      "details": [
-        {
-          "term": "Synaptic nanocolumn",
-          "explanation": "התאמה ננומטרית בין אזורי שחרור שלפוחיות בצד הפרה־סינפטי לבין אשכולות קולטנים ופיגום פוסט־סינפטי. זהו תיאור של ארגון מרחבי ולא עמוד פיזי העשוי מחלבון יחיד."
-        },
-        {
-          "term": "Active Zone",
-          "explanation": "אזור ייעודי בממברנה הפרה־סינפטית שבו מתארגנים שלפוחיות, חלבוני פיגום ותעלות סידן סביב אתרי שחרור."
-        },
-        {
-          "term": "RIM",
-          "explanation": "חלבון פיגום פרה־סינפטי שמסייע לארגן שלפוחיות ותעלות Ca²⁺ בסמוך לאתרי שחרור; מוצג בתרשים בצד הפרה־סינפטי."
-        },
-        {
-          "term": "CaV / Calcium channel",
-          "explanation": "תעלת סידן תלוית מתח. פתיחתה לאחר דה־פולריזציה מאפשרת כניסת סידן, שמגבירה את ההסתברות לאיחוי שלפוחית מוכנה."
-        },
-        {
-          "term": "Synaptic vesicle",
-          "explanation": "שלפוחית האוגרת נוירוטרנסמיטר; לאחר איחוי הממברנות משתחרר תוכנה למרווח הסינפטי."
-        },
-        {
-          "term": "Synaptic cleft",
-          "explanation": "המרווח החוץ־תאי בין הממברנה הפרה־סינפטית והפוסט־סינפטית שבו מתפזר הנוירוטרנסמיטר."
-        },
-        {
-          "term": "Neurotransmitter receptor",
-          "explanation": "קולטן פוסט־סינפטי הנקשר לנוירוטרנסמיטר. ריכוזו ומיקומו ביחס לאתר השחרור משפיעים על התגובה הפוסט־סינפטית."
-        },
-        {
-          "term": "PSD-95",
-          "explanation": "חלבון פיגום מרכזי בצפיפות הפוסט־סינפטית (PSD), המסייע לארגן ולייצב אשכולות קולטנים וחלבוני איתות בצד הפוסט־סינפטי."
-        },
-        {
-          "term": "Diffusion distance",
-          "explanation": "המרחק שעל הנוירוטרנסמיטר לעבור במרווח הסינפטי עד לקולטן. ככל שהקולטן קרוב יותר לנקודת השחרור, הוא עשוי להיחשף לריכוז מקומי גבוה יותר בתחילת האירוע."
-        },
-        {
-          "term": "Synaptic strength",
-          "explanation": "עוצמת התגובה הפוסט־סינפטית לגירוי; מושפעת מכמות המשדר המשתחררת, מספר וסוג הקולטנים, הרכבם ומידת התאמתם לאתרי השחרור."
-        }
-      ],
-      "visualBlocks": [
-        {
-          "type": "image",
-          "src": "/images/molecular-neurobiology-lecture03/synaptic-nanocolumn.png",
-          "alt": "שקופית Concept – the synaptic nanocolumn: יישור אתרי השחרור מול אשכולות הקולטנים",
-          "caption": "התרשים שצירפת: הצד הפרה־סינפטי משמאל, המרווח הסינפטי במרכז והצד הפוסט־סינפטי מימין."
-        },
-        {
-          "type": "comparison",
-          "title": "מפת התפקידים בתרשים הננו־עמודה",
-          "columns": [
-            "רכיב",
-            "מיקום",
-            "תפקיד"
-          ],
-          "rows": [
-            [
-              "RIM",
-              "פרה־סינפטי",
-              "פיגום לארגון אתר השחרור"
-            ],
-            [
-              "תעלת Ca²⁺",
-              "ממברנה פרה־סינפטית",
-              "כניסת סידן להפעלת שחרור"
-            ],
-            [
-              "שלפוחית סינפטית",
-              "טרמינל פרה־סינפטי",
-              "אחסון ושחרור נוירוטרנסמיטר"
-            ],
-            [
-              "נוירוטרנסמיטר",
-              "מרווח סינפטי",
-              "דיפוזיה מאתר השחרור לעבר הקולטנים"
-            ],
-            [
-              "קולטן נוירוטרנסמיטר",
-              "ממברנה פוסט־סינפטית",
-              "קליטת אות כימי והפעלת תגובה"
-            ],
-            [
-              "PSD-95",
-              "צפיפות פוסט־סינפטית",
-              "ארגון אשכולות הקולטנים"
-            ]
-          ]
-        },
-        {
-          "type": "process",
-          "title": "כיצד יישור ננו־עמודה עשוי לחזק את התגובה?",
-          "steps": [
-            {
-              "title": "ארגון אתר השחרור",
-              "description": "RIM וחלבוני Active Zone נוספים מסייעים למקם את השלפוחית ואת תעלות הסידן."
-            },
-            {
-              "title": "איחוי ושחרור",
-              "description": "בעקבות כניסת Ca²⁺ משתחרר נוירוטרנסמיטר למרווח הסינפטי."
-            },
-            {
-              "title": "דיפוזיה לקולטנים",
-              "description": "המרחק בין נקודת השחרור לאשכול הקולטנים קובע את פרופיל הריכוז המקומי שאליו הם נחשפים."
-            },
-            {
-              "title": "תגובה פוסט־סינפטית",
-              "description": "כשאתרי השחרור והקולטנים מיושרים היטב, התגובה עשויה להיות יעילה יותר; היא תלויה גם במשתנים נוספים."
-            }
-          ]
-        }
-      ],
-      "learningQuestion": "מהו היתרון האפשרי של יישור אתרי השחרור מול אשכולות קולטנים בננו־עמודה?",
-      "learningFlow": [
-        {
-          "type": "paragraph",
-          "text": "בשקופית מופיע רעיון ה־Synaptic Nanocolumn: אתרי שחרור פרה־סינפטיים ואשכולות קולטנים פוסט־סינפטיים אינם ממוקמים באופן אקראי בלבד, אלא עשויים להיות מיושרים זה מול זה במרחקים ננומטריים."
-        },
-        {
-          "type": "image",
-          "src": "/images/molecular-neurobiology-lecture03/synaptic-nanocolumn.png",
-          "alt": "Synaptic nanocolumn: RIM, Calcium channel, vesicles, PSD-95 and neurotransmitter receptors",
-          "caption": "Concept — the synaptic nanocolumn. האיור ששלחת, עם שני אזורי שחרור וערכי התאמה מול קולטנים פוסט־סינפטיים."
-        },
-        {
-          "type": "explanation",
-          "title": "1. הצד הפרה־סינפטי — הכנת אתר השחרור",
-          "text": "השלפוחית הסינפטית אוגרת נוירוטרנסמיטר. RIM הוא חלבון פיגום המעורב בארגון ה־Active Zone וקשור למיקום שלפוחיות ותעלות סידן. תעלות Ca²⁺ נפתחות בעקבות דה־פולריזציה ומאפשרות כניסת סידן, המשמשת אות להפעלת איחוי השלפוחית."
-        },
-        {
-          "type": "explanation",
-          "title": "2. המרווח הסינפטי — דיפוזיה אינה אחידה",
-          "text": "לאחר איחוי משתחררות מולקולות הנוירוטרנסמיטר למרווח הסינפטי ומתפזרות בו. בקרבת נקודת השחרור עשוי להיווצר ריכוז מקומי גבוה יותר למשך זמן קצר. לכן גם המרחק האופקי בין אתר האיחוי לקולטנים רלוונטי — לא רק רוחב המרווח בין שתי הממברנות."
-        },
-        {
-          "type": "explanation",
-          "title": "3. הצד הפוסט־סינפטי — קולטנים ו־PSD-95",
-          "text": "הקולטנים הפוסט־סינפטיים קושרים את הנוירוטרנסמיטר ויוצרים תגובה בתא הקולט. PSD-95 משמש חלבון פיגום בצפיפות הפוסט־סינפטית, מארגן אשכולות קולטנים וחלבוני איתות ומסייע למקם אותם מול אתרי שחרור."
-        },
-        {
-          "type": "explanation",
-          "title": "4. מה היתרון של Nanocolumn?",
-          "text": "כאשר אשכול קולטנים נמצא בדיוק מול אתר השחרור, מולקולות רבות יותר עשויות להגיע אליו מוקדם ובריכוז גבוה יחסית לעומת אשכול מרוחק מהנקודה. סידור כזה עשוי להגדיל את יעילות ההפעלה הפוסט־סינפטית ולתרום לעוצמת הסינפסה. זו תלות הסתברותית ומרחבית: עוצמת הסינפסה מושפעת גם מהסתברות השחרור, כמות המשדר, מספר הקולטנים, סוגם ותכונותיהם."
-        },
-        {
-          "type": "explanation",
-          "title": "מה ההבדל בין Nanocolumn ל־Nanodomain?",
-          "text": "Nanocolumn מתייחסת להתאמה המרחבית שחוצה את המרווח הסינפטי — מאתרי שחרור פרה־סינפטיים לאשכולות קולטנים פוסט־סינפטיים. לעומת זאת, Calcium nanodomain מתאר את ענן הסידן המקומי סביב תעלת Ca²⁺ בצד הפרה־סינפטי. שני המושגים כוללים ארגון בננומטרים, אך עוסקים במרחקים ובתהליכים שונים."
-        },
-        {
-          "type": "visual",
-          "index": 1
-        },
-        {
-          "type": "visual",
-          "index": 2
-        },
-        {
-          "type": "takeaway",
-          "title": "דגש לבחינה",
-          "text": "היתרון המרכזי של ננו־עמודה: יישור מדויק של נקודת שחרור מול אשכול קולטנים מקצר את מסלול הדיפוזיה במרווח הסינפטי ועשוי להגדיל את ריכוז הנוירוטרנסמיטר שמגיע לקולטנים, ובכך להשפיע על עוצמת ההעברה הסינפטית."
-        }
-      ],
-      "check": {
-        "question": "מה היתרון האפשרי של ארגון Synaptic Nanocolumn?",
-        "options": [
-          "הנוירוטרנסמיטר אינו צריך להשתחרר כלל",
-          "יישור בין אתר השחרור לקולטנים יכול להגדיל את ריכוז הנוירוטרנסמיטר המגיע אליהם",
-          "PSD-95 משמש כתעלת סידן פרה־סינפטית"
-        ],
-        "correctAnswer": 1,
-        "explanation": "היישור המרחבי עשוי לקצר את המרחק שעל הנוירוטרנסמיטר להתפזר עד לקולטנים ולהגדיל את ריכוזו המקומי שם."
-      },
-      "image": {
-        "src": "/images/molecular-neurobiology-lecture03/synaptic-nanocolumn.png",
-        "alt": "Synaptic Nanocolumn — ארגון פרה־ופוסט־סינפטי"
+        "correctAnswer": 0,
+        "explanation": "חסר בה ה־N-term, שדרוש להפעלת השחרור."
       }
     },
     {
       "id": "mn-l3-s8",
-      "title": "ננו־דומיין ומיקרו־דומיין של סידן: מרחק קובע תזמון",
+      "title": "כמה קרוב צריך להיות הסידן?",
+      "shortTitle": "ננו ומיקרו־דומיין",
       "slidePages": [
-        26,
-        27
+        25
       ],
-      "summary": "כניסת סידן דרך תעלה יוצרת שינוי חד אך מקומי וקצר־חיים בריכוז Ca²⁺. לכן לא רק מספר התעלות חשוב: גם המרחק בין תעלת VGCC לבין חיישן הסידן שעל השלפוחית משפיע על הסתברות השחרור ועל מהירותו.",
-      "details": [
+      "bottomLine": "**ננו־דומיין**: לכל שלפוחית תעלה צמודה, והתחומים אינם חופפים. **מיקרו־דומיין**: התעלות רחוקות, והשחרור דורש חפיפה ביניהן.",
+      "figures": [
         {
-          "term": "VGCC",
-          "explanation": "Voltage-gated calcium channel, תעלת סידן תלוית מתח."
-        },
-        {
-          "term": "Nanodomain",
-          "explanation": "אזור סידן מקומי מאוד סמוך לתעלה ולחיישן."
-        },
-        {
-          "term": "Microdomain",
-          "explanation": "אזור שבו סידן ממספר תעלות עשוי להתלכד."
-        },
-        {
-          "term": "BAPTA",
-          "explanation": "בופר סידן מהיר."
-        },
-        {
-          "term": "EGTA",
-          "explanation": "בופר סידן איטי יחסית, בעל אפיניות דומה בקירוב."
-        },
-        {
-          "term": "Pr",
-          "explanation": "הסתברות לשחרור שלפוחית בעקבות גירוי."
+          "src": "/images/molneuro-l3/domain.jpg",
+          "slide": 25,
+          "alt": "שני סוגי צימוד והעקומות שלהם",
+          "caption": "A: תחום סידן סביב תעלה. B: בלי חפיפה, והקשר לינארי. C: עם חפיפה, והקשר תלול."
         }
       ],
-      "visualBlocks": [
+      "flow": [
         {
-          "type": "comparison",
-          "title": "Nano לעומת Micro coupling",
-          "columns": [
-            "מאפיין",
-            "Nanodomain",
-            "Microdomain"
-          ],
-          "rows": [
-            [
-              "מרחק תעלה–שלפוחית",
-              "קרוב במיוחד",
-              "גדול יותר"
-            ],
-            [
-              "מקור Ca²⁺",
-              "תעלה קרובה/מעט תעלות",
-              "חפיפה ממספר תעלות"
-            ],
-            [
-              "רגישות יחסית ל־EGTA",
-              "לעיתים נמוכה",
-              "עשויה להיות גבוהה יותר"
-            ]
-          ]
+          "kind": "visual",
+          "block": {
+            "type": "lab",
+            "widget": "molDomains",
+            "title": "פתחי תעלות אחת אחרי השנייה",
+            "lead": "בשני הציורים אותו מספר תעלות. מה ההבדל בתגובה?"
+          }
         },
         {
-          "type": "process",
-          "title": "ניסוי בופרים — היגיון ההסקה",
-          "steps": [
+          "kind": "table",
+          "table": {
+            "title": "איך מבדילים ביניהם?",
+            "columns": [
+              "",
+              "ננו־דומיין",
+              "מיקרו־דומיין"
+            ],
+            "rows": [
+              [
+                "המרחק",
+                "עשרות ננומטרים",
+                "מאות ננומטרים"
+              ],
+              [
+                "חפיפה בין תחומים",
+                "אין",
+                "יש, והיא נדרשת"
+              ],
+              [
+                "הקשר לכניסת סידן",
+                "לינארי",
+                "תלול"
+              ],
+              [
+                "השפעת EGTA",
+                "קטנה",
+                "גדולה"
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "subhead",
+          "title": "זה משתנה עם הגיל",
+          "text": "ב־Calyx of Held של גורים צעירים (P9–11) הצימוד רופף, מיקרו־דומייני. בבוגרים (P16–19) הוא הדוק, ננו־דומייני. לכן **השחרור נעשה מהיר ומדויק יותר**."
+        },
+        {
+          "kind": "figures",
+          "items": [
             {
-              "title": "מוסיפים בופר",
-              "description": "למשל BAPTA או EGTA",
-              "visual": {
-                "type": "molecular-animation",
-                "scene": "l3-buffers",
-                "phase": 0,
-                "caption": "המחשה סכמטית של התהליך — ניסוי בופרים — היגיון ההסקה"
-              }
-            },
-            {
-              "title": "משווים Pr",
-              "description": "בודקים השפעה על שחרור",
-              "visual": {
-                "type": "molecular-animation",
-                "scene": "l3-buffers",
-                "phase": 1,
-                "caption": "המחשה סכמטית של התהליך — ניסוי בופרים — היגיון ההסקה"
-              }
-            },
-            {
-              "title": "בודקים מהירות קישור",
-              "description": "BAPTA לוכד סידן מהר יותר",
-              "visual": {
-                "type": "molecular-animation",
-                "scene": "l3-buffers",
-                "phase": 2,
-                "caption": "המחשה סכמטית של התהליך — ניסוי בופרים — היגיון ההסקה"
-              }
-            },
-            {
-              "title": "מסיקים על צימוד",
-              "description": "הבדל רגישויות מעיד על קירבה יחסית",
-              "visual": {
-                "type": "molecular-animation",
-                "scene": "l3-buffers",
-                "phase": 3,
-                "caption": "המחשה סכמטית של התהליך — ניסוי בופרים — היגיון ההסקה"
-              }
+              "src": "/images/molneuro-l3/develop.jpg",
+              "slide": 25,
+              "alt": "הבשלה של הצימוד",
+              "caption": "A: צעיר. התגובה מתפשטת בזמן. B: בוגר. הסידן והשחרור צמודים לפוטנציאל הפעולה. C: הציור הסכמטי."
             }
           ]
         }
       ],
-      "learningQuestion": "איזו תוצאה מתאימה לצימוד ננו־דומייני הדוק?",
-      "learningFlow": [
+      "terms": [
         {
-          "type": "paragraph",
-          "text": "כניסת סידן דרך תעלה יוצרת שינוי חד אך מקומי וקצר־חיים בריכוז Ca²⁺. לכן לא רק מספר התעלות חשוב: גם המרחק בין תעלת VGCC לבין חיישן הסידן שעל השלפוחית משפיע על הסתברות השחרור ועל מהירותו.",
-          "slidePages": [
-            26,
-            27
-          ]
+          "term": "Nanodomain coupling",
+          "definition": "התעלה צמודה לחיישן. תעלה אחת מספיקה לשחרור."
         },
         {
-          "type": "explanation",
-          "title": "Nanodomain coupling",
-          "text": "כאשר תעלת הסידן סמוכה מאוד לחיישן שעל השלפוחית, הסידן שמגיע מתעלה בודדת או ממספר מצומצם של תעלות יכול להפעיל שחרור לפני שהתפזר. תחומי הסידן של תעלות נפרדות אינם חייבים לחפוף כדי להגיע לחיישן.",
-          "slidePages": [
-            26,
-            27
-          ]
-        },
-        {
-          "type": "image",
-          "src": "/images/molecular-neurobiology-lecture03/slide-26.jpg",
-          "alt": "ננו־דומיין לעומת מיקרו־דומיין של סידן",
-          "caption": "ננו־דומיין לעומת מיקרו־דומיין של סידן · מתוך שקופית 26 במצגת ההרצאה",
-          "slide": 26
-        },
-        {
-          "type": "explanation",
-          "title": "Microdomain coupling",
-          "text": "כאשר התעלות מרוחקות יחסית מהשלפוחית, ריכוז הסידן באזור החיישן יכול להסתמך על חפיפה בין ענני Ca²⁺ ממספר תעלות. זהו מנגנון שבו הארגון המרחבי של כמה תעלות משפיע במיוחד על הסתברות השחרור.",
-          "slidePages": [
-            26,
-            27
-          ]
-        },
-        {
-          "type": "explanation",
-          "title": "מה מעצב את אות הסידן?",
-          "text": "שקופית 27 מפרטת שלושה גורמים: דיפוזיה של Ca²⁺ מן התעלה, buffering על ידי חלבוני/מולקולות קישור סידן, ו־extrusion של סידן מן הציטוזול אל מחוץ לתא או לאברונים. לכן [Ca²⁺] אינה אחידה בטרמינל.",
-          "slidePages": [
-            26,
-            27
-          ]
-        },
-        {
-          "type": "explanation",
-          "title": "BAPTA מול EGTA — מה מלמד ההבדל?",
-          "text": "ל־BAPTA ול־EGTA יש אפיניות דומה בקירוב לסידן, אך BAPTA קושר אותו מהר יותר. לכן BAPTA מצליח ליירט סידן גם סמוך למקורו, בעוד EGTA האיטי משפיע במיוחד כאשר Ca²⁺ צריך לעבור מרחק רב יותר. אם BAPTA מפחית שחרור ו־EGTA כמעט אינו משפיע, זו עדות עקיפה לצימוד מרחבי הדוק; שתי התרכובות אינן מד־מרחק ישיר.",
-          "slidePages": [
-            26,
-            27
-          ]
-        },
-        {
-          "type": "image",
-          "src": "/images/molecular-neurobiology-lecture03/slide-27.jpg",
-          "alt": "השוואת BAPTA ל־EGTA ומרחק הצימוד",
-          "caption": "השוואת BAPTA ל־EGTA ומרחק הצימוד · מתוך שקופית 27 במצגת ההרצאה",
-          "slide": 27
-        },
-        {
-          "type": "explanation",
-          "title": "Kd לעומת קינטיקה",
-          "text": "Kd מתאר את שיווי המשקל של קישור סידן לבופר (אפיניות), אך אינו קובע לבדו כמה מהר הבופר קולט יוני Ca²⁺. בשאלות על ננו־דומיין חשובה במיוחד קינטיקת הקישור, ולא רק ערך Kd.",
-          "slidePages": [
-            26,
-            27
-          ]
-        },
-        {
-          "type": "visual",
-          "index": 0
-        },
-        {
-          "type": "visual",
-          "index": 1
-        },
-        {
-          "type": "takeaway",
-          "title": "מה חשוב להבין?",
-          "text": "BAPTA המהיר יכול להתחרות עם חיישן קרוב; EGTA האיטי מתקשה ליירט Ca²⁺ לפני שזה מגיע לחיישן במרחק קצר.",
-          "slidePages": [
-            26,
-            27
-          ]
+          "term": "Microdomain coupling",
+          "definition": "התעלות רחוקות, ונדרשת חפיפה בין תחומי סידן."
         }
       ],
       "check": {
-        "question": "איזו תוצאה מתאימה לצימוד ננו־דומייני הדוק?",
+        "question": "בצימוד ננו־דומייני, מה הקשר בין מספר התעלות הפתוחות לשחרור?",
         "options": [
-          "השפעה חזקה של EGTA אך לא של BAPTA",
-          "השפעה של BAPTA עם השפעה קטנה יחסית של EGTA",
-          "אין משמעות למהירות קשירת סידן"
+          "תלול מאוד",
+          "אין קשר",
+          "לינארי"
+        ],
+        "correctAnswer": 2,
+        "explanation": "כל תעלה משחררת את השלפוחית שלה, ולכן התוספת קבועה."
+      }
+    },
+    {
+      "id": "mn-l3-s8b",
+      "title": "איך מודדים מרחק של ננומטרים?",
+      "shortTitle": "BAPTA ו־EGTA",
+      "slidePages": [
+        26
+      ],
+      "bottomLine": "משתמשים בשני חוצצים עם **אותה זיקה אך מהירות שונה**. BAPTA המהיר חוסם גם במרחק קצר, ו־EGTA האיטי רק במרחק גדול.",
+      "figures": [
+        {
+          "src": "/images/molneuro-l3/buffers.jpg",
+          "slide": 26,
+          "alt": "חוצצים בצימוד הדוק ורופף",
+          "caption": "A: הסידן נע מהתעלה לשלפוחית. חוצץ מהיר תופס אותו בדרך. B: שמאל, צימוד הדוק. ימין, צימוד רופף."
+        }
+      ],
+      "flow": [
+        {
+          "kind": "table",
+          "table": {
+            "title": "שני החוצצים",
+            "columns": [
+              "",
+              "BAPTA",
+              "EGTA"
+            ],
+            "rows": [
+              [
+                "זיקה (Kd)",
+                "דומה",
+                "דומה"
+              ],
+              [
+                "מהירות הקישור",
+                {
+                  "text": "מהירה",
+                  "tone": "good"
+                },
+                {
+                  "text": "איטית",
+                  "tone": "warn"
+                }
+              ],
+              [
+                "חוסם בצימוד הדוק?",
+                "כן",
+                "כמעט לא"
+              ],
+              [
+                "חוסם בצימוד רופף?",
+                "כן",
+                "כן"
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "visual",
+          "block": {
+            "type": "lab",
+            "widget": "molCoupling",
+            "title": "קרבי והרחיקי את השלפוחית",
+            "lead": "התחילי בלי חוצץ, ואז הוסיפי BAPTA ו־EGTA."
+          }
+        },
+        {
+          "kind": "figures",
+          "items": [
+            {
+              "src": "/images/molneuro-l3/coupling.jpg",
+              "slide": 26,
+              "alt": "הסידן וההסתברות לפי המרחק",
+              "caption": "A: ריכוז הסידן ליד החיישן לפי המרחק. B: ההסתברות לשחרור. C: עקומות החסימה של שני החוצצים."
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "table": {
+            "title": "מהגרף: הערכים במרחקים שונים",
+            "columns": [
+              "מרחק",
+              "שיא הסידן",
+              "הסתברות לשחרור"
+            ],
+            "rows": [
+              [
+                "5 ננומטר",
+                "כ־113 µM",
+                "כמעט 1"
+              ],
+              [
+                "10 ננומטר",
+                "כ־53 µM",
+                "כ־0.55"
+              ],
+              [
+                "20 ננומטר",
+                "—",
+                "כ־0.12"
+              ],
+              [
+                "50 ננומטר",
+                "כ־10 µM",
+                "כמעט 0"
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "solve",
+          "title": "איך מסיקים מרחק מניסוי?",
+          "own": true,
+          "text": "בסינפסה אחת EGTA כמעט לא משפיע, ו־BAPTA מוריד את התגובה מאוד. בשנייה שני החוצצים מורידים אותה. מה המסקנה?",
+          "answer": "הראשונה בצימוד ננו־דומייני הדוק, והשנייה רופפת.",
+          "steps": [
+            {
+              "title": "EGTA איטי",
+              "text": "הוא מספיק לתפוס סידן רק אם הדרך ארוכה."
+            },
+            {
+              "title": "סינפסה א׳",
+              "text": "EGTA לא הספיק, ולכן המרחק קצר."
+            },
+            {
+              "title": "סינפסה ב׳",
+              "text": "גם EGTA תפס, ולכן המרחק גדול יותר."
+            }
+          ]
+        }
+      ],
+      "examTip": "השאלה ״האם EGTA השפיע?״ היא השאלה שמבדילה בין צימוד הדוק לרופף.",
+      "terms": [
+        {
+          "term": "BAPTA",
+          "definition": "חוצץ סידן מהיר. חוסם שחרור גם בצימוד הדוק."
+        },
+        {
+          "term": "EGTA",
+          "definition": "חוצץ סידן איטי, בעל זיקה דומה ל־BAPTA. חוסם רק בצימוד רופף."
+        },
+        {
+          "term": "Coupling distance",
+          "definition": "המרחק בין תעלת הסידן לחיישן שעל השלפוחית."
+        }
+      ],
+      "check": {
+        "question": "שני החוצצים נבדלים בעיקר ב:",
+        "options": [
+          "זיקה לסידן",
+          "מהירות קשירת הסידן",
+          "המטען שלהם"
         ],
         "correctAnswer": 1,
-        "explanation": "BAPTA המהיר יכול להתחרות עם חיישן קרוב; EGTA האיטי מתקשה ליירט Ca²⁺ לפני שזה מגיע לחיישן במרחק קצר."
-      },
-      "image": {
-        "src": "/images/molecular-neurobiology-lecture03/slide-26.jpg",
-        "alt": "ננו־דומיין לעומת מיקרו־דומיין של סידן",
-        "slide": 26
+        "explanation": "הזיקה דומה, ולכן ההבדל בתוצאה נובע מהקינטיקה."
       }
     },
     {
       "id": "mn-l3-s9",
-      "title": "סוגי CaV וארגון תעלות באזור הפעיל",
+      "title": "אילו תעלות סידן יש, ואיפה?",
+      "shortTitle": "משפחות CaV",
       "slidePages": [
-        28,
-        29
+        27
       ],
-      "summary": "תעלות סידן תלויות מתח אינן מפוזרות באופן אחיד בכל תא עצב. למצגת שני מסרים: יש משפחות CaV בעלות מיקומים אופייניים, ובאזור הפעיל התעלות מסודרות באשכולות ביחס לחלבוני ארגון ולמרכיבים פוסט־סינפטיים.",
-      "details": [
+      "bottomLine": "**CaV2.x** הן התעלות הקדם־סינפטיות. CaV1.x ו־CaV3.x נמצאות בעיקר בדנדריטים ובגוף התא.",
+      "figures": [
         {
-          "term": "CaV2.x",
-          "explanation": "משפחת תעלות סידן המזוהה בשקופית עם אזורים פרה־סינפטיים."
-        },
-        {
-          "term": "CaV1.x / CaV3.x",
-          "explanation": "משפחות המוצגות בהקשר דנדריטי."
-        },
-        {
-          "term": "CaV2.1",
-          "explanation": "תעלת סידן שנמדדה בהתפלגות מרחבית ב־active zone."
-        },
-        {
-          "term": "Immuno-SEM",
-          "explanation": "שימוש בסימון אימונולוגי ובמיקרוסקופ אלקטרונים סורק למיפוי חלבונים."
-        },
-        {
-          "term": "Nanocolumn",
-          "explanation": "יישור ננומטרי יחסי של מרכיבים פרה־ ופוסט־סינפטיים."
+          "src": "/images/molneuro-l3/cav2.jpg",
+          "slide": 27,
+          "alt": "האיזופורמים הקדם־סינפטיים ומבנה התעלה",
+          "caption": "A: CaV2.1 (P/Q), 2.2 (N) ו־2.3 (R). B: המבנה, עם אתרי הקישור ל־RIM, ל־SNAREs ול־Synaptotagmin."
         }
       ],
-      "visualBlocks": [
+      "flow": [
         {
-          "type": "comparison",
-          "title": "דגשים בשקופיות על CaV",
-          "columns": [
-            "רכיב",
-            "מה מתואר במצגת"
-          ],
-          "rows": [
-            [
-              "CaV2.x",
-              "מיקום אופייני פרה־סינפטי"
+          "kind": "table",
+          "table": {
+            "title": "המשפחות",
+            "columns": [
+              "משפחה",
+              "סוג",
+              "סף הפתיחה",
+              "איפה?"
             ],
-            [
-              "CaV1.x / CaV3.x",
-              "מיקום המודגש בהקשר דנדריטי"
-            ],
-            [
-              "CaV2.1",
-              "אשכולות לא־אקראיים באזור הפעיל"
+            "rows": [
+              [
+                "CaV2.1",
+                "P/Q",
+                "גבוה (HVA)",
+                "קדם־סינפטי"
+              ],
+              [
+                "CaV2.2",
+                "N",
+                "גבוה (HVA)",
+                "קדם־סינפטי"
+              ],
+              [
+                "CaV2.3",
+                "R",
+                "גבוה (HVA)",
+                "קדם־סינפטי"
+              ],
+              [
+                "CaV1.x",
+                "L",
+                "גבוה (HVA)",
+                "דנדריט וגוף התא"
+              ],
+              [
+                "CaV3.x",
+                "T",
+                "נמוך (LVA)",
+                "דנדריט וגוף התא"
+              ]
             ]
+          }
+        },
+        {
+          "kind": "figures",
+          "items": [
+            {
+              "src": "/images/molneuro-l3/tree.jpg",
+              "slide": 27,
+              "alt": "עץ המשפחות",
+              "caption": "מהגן, דרך החלבון, ועד סוג התעלה."
+            },
+            {
+              "src": "/images/molneuro-l3/where.jpg",
+              "slide": 27,
+              "alt": "איפה כל תעלה",
+              "caption": "סוגי התעלות לאורך הנוירון: אקסון, סינפסה ודנדריטים."
+            }
           ]
+        },
+        {
+          "kind": "note",
+          "title": "למה זה חשוב?",
+          "text": "התעלה הקדם־סינפטית נקשרת ישירות ל־RIM ול־RIM-BP. **כך המיקום שלה נקבע**, והיא נשארת ליד השלפוחיות המוכנות."
         }
       ],
-      "learningQuestion": "מה הראו נתוני CaV2.1 במיקרוסקופיה בשקופית 29?",
-      "learningFlow": [
+      "terms": [
         {
-          "type": "paragraph",
-          "text": "תעלות סידן תלויות מתח אינן מפוזרות באופן אחיד בכל תא עצב. למצגת שני מסרים: יש משפחות CaV בעלות מיקומים אופייניים, ובאזור הפעיל התעלות מסודרות באשכולות ביחס לחלבוני ארגון ולמרכיבים פוסט־סינפטיים.",
-          "slidePages": [
-            28,
-            29
-          ]
+          "term": "HVA / LVA",
+          "definition": "תעלות שנפתחות במתח גבוה או נמוך."
         },
         {
-          "type": "explanation",
-          "title": "משפחות CaV ומיקומן",
-          "text": "בשקופית 28 מוצגת הבחנה כללית: תעלות CaV2.x קשורות במיוחד לשחרור פרה־סינפטי, בעוד CaV1.x ו־CaV3.x מוזכרות בהקשר של אזורים דנדריטיים. זו חלוקה אופיינית לפי השקופית, ולא הצהרה שאף תעלה אחרת לעולם אינה מופיעה באותו מדור.",
-          "slidePages": [
-            28,
-            29
-          ]
-        },
-        {
-          "type": "image",
-          "src": "/images/molecular-neurobiology-lecture03/slide-28.jpg",
-          "alt": "משפחות תעלות CaV ומיקומן",
-          "caption": "משפחות תעלות CaV ומיקומן · מתוך שקופית 28 במצגת ההרצאה",
-          "slide": 28
-        },
-        {
-          "type": "explanation",
-          "title": "מה הודגם לגבי CaV2.1?",
-          "text": "בשקופית 29 מוצג ניסוי immuno-scanning electron microscopy: הסימונים הקטנים מייצגים CaV2.1 והגדולים מייצגים RIM1/2 (בחלק מן התמונות) או AMPAR (באחרות). ההתפלגות של CaV2.1 אינה אקראית אלא מקובצת באשכולות באזור הפעיל.",
-          "slidePages": [
-            28,
-            29
-          ]
-        },
-        {
-          "type": "explanation",
-          "title": "מה המשמעות לארגון סינפטי?",
-          "text": "אשכולות של תעלות סמוכים לחלבוני active zone עשויים להעמיד את מקור Ca²⁺ קרוב לאתרי איחוי ולהשפיע על coupling distance. ההתאמה המרחבית לצד הפוסט־סינפטי מתוארת בהרצאה בהקשר של synaptic nanocolumns.",
-          "slidePages": [
-            28,
-            29
-          ]
-        },
-        {
-          "type": "image",
-          "src": "/images/molecular-neurobiology-lecture03/slide-29.jpg",
-          "alt": "צברים של CaV2.1 באזור הפעיל",
-          "caption": "צברים של CaV2.1 באזור הפעיל · מתוך שקופית 29 במצגת ההרצאה",
-          "slide": 29
-        },
-        {
-          "type": "explanation",
-          "title": "מה לא מוכיח צילום לבדו?",
-          "text": "מיקרוסקופיה מזהה מיקום והתפלגות, אך אינה מודדת ישירות את אות הסידן או את הסתברות השחרור של כל שלפוחית. כדי להוכיח קשר תפקודי נדרשים ניסויים נוספים המשלבים מבנה ופיזיולוגיה.",
-          "slidePages": [
-            28,
-            29
-          ]
-        },
-        {
-          "type": "visual",
-          "index": 0
-        },
-        {
-          "type": "takeaway",
-          "title": "מה חשוב להבין?",
-          "text": "האשכולות תומכים ברעיון שארגון תעלות הסידן באזור הפעיל הוא מרכיב בהצמדה המרחבית של שחרור סינפטי.",
-          "slidePages": [
-            28,
-            29
-          ]
+          "term": "CaV2.1 (P/Q)",
+          "definition": "התעלה הקדם־סינפטית העיקרית בסינפסות מרכזיות רבות."
         }
       ],
       "check": {
-        "question": "מה הראו נתוני CaV2.1 במיקרוסקופיה בשקופית 29?",
+        "question": "איזו משפחה היא הקדם־סינפטית?",
         "options": [
-          "פיזור אקראי בכל האזור הפעיל",
-          "הצטברות באשכולות ולא פיזור אקראי",
-          "היעדר CaV2.1 באזורים פרה־סינפטיים"
+          "CaV1.x",
+          "CaV3.x",
+          "CaV2.x"
         ],
-        "correctAnswer": 1,
-        "explanation": "האשכולות תומכים ברעיון שארגון תעלות הסידן באזור הפעיל הוא מרכיב בהצמדה המרחבית של שחרור סינפטי."
-      },
-      "image": {
-        "src": "/images/molecular-neurobiology-lecture03/slide-28.jpg",
-        "alt": "משפחות תעלות CaV ומיקומן",
-        "slide": 28
+        "correctAnswer": 2,
+        "explanation": "CaV1 ו־CaV3 נמצאות בעיקר בדנדריטים ובגוף התא."
       }
     },
     {
-      "id": "mn-l3-s10",
-      "title": "דוגמה אינטגרטיבית: סינפסות מאותו תא פירמידלי לשני אינטרנוירונים",
+      "id": "mn-l3-s10b",
+      "title": "האם התעלות מפוזרות באקראי באזור הפעיל?",
+      "shortTitle": "אשכולות CaV2.1",
       "slidePages": [
-        30
+        28
       ],
-      "summary": "שקופית הסיום מציגה דוגמה שממחישה מדוע אין די ברשימת חלבונים: גם סינפסות שמקורן באותו נוירון יכולות להציג תכונות שחרור שונות בהתאם לזהות תא המטרה. זו נקודת המוצא למאמר שניתן לקריאה לקראת השיעור הבא.",
-      "details": [
+      "bottomLine": "לא. CaV2.1 מסודרת ב**אשכולות**, ולא באקראי. זה מתאים בדיוק לרעיון הננו־עמודה מהרצאה 2.",
+      "figures": [
         {
-          "term": "CA1 PC",
-          "explanation": "תא פירמידלי באזור CA1 של ההיפוקמפוס."
-        },
-        {
-          "term": "FS-IN",
-          "explanation": "אינטרנוירון בעל דפוס ירי מהיר."
-        },
-        {
-          "term": "O-LM IN",
-          "explanation": "אינטרנוירון מסוג Oriens–Lacunosum Moleculare."
-        },
-        {
-          "term": "Paired recording",
-          "explanation": "הקלטה סימולטנית מזוג תאים מחוברים."
-        },
-        {
-          "term": "Short-term plasticity",
-          "explanation": "שינוי קצר־טווח בעוצמת התגובה לאורך סדרת גירויים."
+          "src": "/images/molneuro-l3/sem.jpg",
+          "slide": 28,
+          "alt": "סימון בזהב במיקרוסקופ אלקטרונים סורק",
+          "caption": "נקודות גדולות: RIM1/2 או AMPAR. נקודות קטנות: CaV2.1. Holderith et al. (2012)."
         }
       ],
-      "visualBlocks": [
+      "flow": [
         {
-          "type": "takeaway",
-          "title": "מגבלת השקופית",
-          "text": "השקופית מדווחת על הבדלים באמפליטודה התחלתית ובפלסטיות קצרת־טווח, אך לא מציגה בטקסט שלה את ערכי המדדים או הסבר סיבתי; המאמר נועד לקריאה להמשך."
+          "kind": "figures",
+          "items": [
+            {
+              "src": "/images/molneuro-l3/cluster.jpg",
+              "slide": 28,
+              "alt": "ניתוח הפיזור",
+              "caption": "ההתפלגות האמיתית (שחור) שונה מהתפלגות אקראית (R). הנקודות מרוכזות יותר."
+            }
+          ]
+        },
+        {
+          "kind": "subhead",
+          "title": "איך יודעים ש״לא אקראי״?",
+          "text": "לוקחים את אותו מספר נקודות ו**מפזרים אותן אקראית** באותו שטח, כמה פעמים. אם המדידה האמיתית נמצאת מחוץ לטווח, הסידור אינו מקרי."
+        },
+        {
+          "kind": "figures",
+          "items": [
+            {
+              "src": "/images/molneuro-l2/nanocolumn.jpg",
+              "alt": "ננו־עמודה",
+              "caption": "התעלות ואתרי השחרור בצד אחד, והקולטנים ממש מולם."
+            }
+          ]
+        },
+        {
+          "kind": "visual",
+          "block": {
+            "type": "process",
+            "static": true,
+            "title": "איך הכול מתחבר",
+            "steps": [
+              {
+                "title": "RIM ו־RIM-BP מקבצים תעלות סידן."
+              },
+              {
+                "title": "Munc13 מעגין שלפוחית ממש שם."
+              },
+              {
+                "title": "הסידן מגיע לחיישן בריכוז גבוה, ולכן $p$ גבוה."
+              },
+              {
+                "title": "ומול אתר השחרור יושבים הקולטנים, בננו־עמודה."
+              }
+            ]
+          }
         }
       ],
-      "learningQuestion": "איזו מסקנה נתמכת בשקופית 30?",
-      "learningFlow": [
+      "examTip": "שאלות על ״פיזור אקראי״ בודקות אם את מזהה שהביקורת היא **סימולציה** של אקראיות, ולא קבוצת תאים אחרת.",
+      "terms": [
         {
-          "type": "paragraph",
-          "text": "שקופית הסיום מציגה דוגמה שממחישה מדוע אין די ברשימת חלבונים: גם סינפסות שמקורן באותו נוירון יכולות להציג תכונות שחרור שונות בהתאם לזהות תא המטרה. זו נקודת המוצא למאמר שניתן לקריאה לקראת השיעור הבא.",
-          "slidePages": [
-            30
-          ]
+          "term": "Immuno-SEM",
+          "definition": "סימון חלבונים בחלקיקי זהב וצילום במיקרוסקופ אלקטרונים סורק."
         },
         {
-          "type": "explanation",
-          "title": "מה הושווה?",
-          "text": "המחקר המוזכר (Aldahabi ואחרים, 2022) בחן סינפסות מתא פירמידלי באזור CA1 של ההיפוקמפוס אל שני סוגי אינטרנוירונים פוסט־סינפטיים: FS-IN (fast-spiking interneuron) ו־O-LM IN (oriens–lacunosum moleculare interneuron).",
-          "slidePages": [
-            30
-          ]
-        },
-        {
-          "type": "image",
-          "src": "/images/molecular-neurobiology-lecture03/slide-30.jpg",
-          "alt": "דפוסי שחרור מסינפסות של אותו תא פירמידלי",
-          "caption": "דפוסי שחרור מסינפסות של אותו תא פירמידלי · מתוך שקופית 30 במצגת ההרצאה",
-          "slide": 30
-        },
-        {
-          "type": "explanation",
-          "title": "מה מדדו?",
-          "text": "בשקופית מתוארות הקלטות זוגיות (paired recordings) המאפשרות לגרות נוירון פרה־סינפטי ולמדוד תגובות בתא המטרה. נמדדו הבדלים באמפליטודות התגובה ההתחלתיות ובפלסטיות סינפטית לטווח קצר בין שני סוגי הקשרים.",
-          "slidePages": [
-            30
-          ]
-        },
-        {
-          "type": "explanation",
-          "title": "מה זו short-term plasticity?",
-          "text": "שינוי זמני בעוצמת ההעברה הסינפטית במהלך גירויים עוקבים, כגון facilitation או depression. האופן שבו חוזק התגובה משתנה עשוי לשקף מאפיינים של מנגנון השחרור, אך שקופית הסיום אינה מפרטת כאן תוצאות כמותיות או את מנגנון ההבדל.",
-          "slidePages": [
-            30
-          ]
-        },
-        {
-          "type": "explanation",
-          "title": "מה אפשר ללמוד — ומה לא?",
-          "text": "לפי השקופית, יש הבדלים תפקודיים בין שתי קבוצות הסינפסות. אין להסיק על סמך הטקסט בשקופית בלבד איזה חלבון מסוים גרם להבדלים או מה היה כיוון השינוי המדויק בכל מדד. המאמר המלא מוגדר כחומר קריאה לשיעור הבא.",
-          "slidePages": [
-            30
-          ]
-        },
-        {
-          "type": "visual",
-          "index": 0
-        },
-        {
-          "type": "takeaway",
-          "title": "מה חשוב להבין?",
-          "text": "השקופית מציגה הבדלים בין תגובות סינפסות מתא CA1 PC ל־FS-IN ול־O-LM IN; היא אינה מפרטת כאן מנגנון מולקולרי סיבתי.",
-          "slidePages": [
-            30
-          ]
+          "term": "אשכול (cluster)",
+          "definition": "ריכוז מקומי של מולקולות, שגבוה מהצפוי בפיזור אקראי."
         }
       ],
       "check": {
-        "question": "איזו מסקנה נתמכת בשקופית 30?",
+        "question": "מה מראה ההשוואה לפיזור אקראי?",
         "options": [
-          "כל הסינפסות של אותו נוירון פועלות באופן זהה",
-          "סוג תא המטרה עשוי להיות קשור להבדלים בתגובה ובפלסטיות קצרה",
-          "הוכח ש־Munc13 אינו קיים בסינפסות אלו"
+          "שהתעלות מקובצות באשכולות",
+          "שהסימון אינו ספציפי",
+          "שאין תעלות באזור הפעיל"
         ],
-        "correctAnswer": 1,
-        "explanation": "השקופית מציגה הבדלים בין תגובות סינפסות מתא CA1 PC ל־FS-IN ול־O-LM IN; היא אינה מפרטת כאן מנגנון מולקולרי סיבתי."
-      },
-      "image": {
-        "src": "/images/molecular-neurobiology-lecture03/slide-30.jpg",
-        "alt": "דפוסי שחרור מסינפסות של אותו תא פירמידלי",
-        "slide": 30
+        "correctAnswer": 0,
+        "explanation": "ההתפלגות האמיתית צפופה יותר מהאקראית."
       }
     }
   ],
@@ -2165,14 +1449,6 @@
       "definition": "חלבון מסייע הקושר את קומפלקס SNARE ומגייס אליו NSF."
     },
     {
-      "term": "ATPγS",
-      "definition": "אנלוג ATP המשמש ללכידת מכלולים כאשר הידרוליזה אינה מתקדמת כרגיל."
-    },
-    {
-      "term": "20S complex",
-      "definition": "מכלול NSF–α-SNAP–SNARE המתואר במצגת."
-    },
-    {
       "term": "Synaptobrevin 2 / VAMP2",
       "definition": "v-SNARE; תורם הליקס R."
     },
@@ -2195,14 +1471,6 @@
     {
       "term": "Habc",
       "definition": "דומיין ב־Syntaxin המעורב בקונפורמציה הסגורה."
-    },
-    {
-      "term": "Munc18",
-      "definition": "חלבון המבקר את מצב Syntaxin ומסייע להרכבת SNARE."
-    },
-    {
-      "term": "Munc13",
-      "definition": "חלבון המסייע בקירוב שלפוחית ובהכנת קומפלקס SNARE."
     },
     {
       "term": "Priming",
@@ -2245,10 +1513,6 @@
       "definition": "שיירי אספרטט וגלוטמט בעלי מטען שלילי."
     },
     {
-      "term": "Complexin",
-      "definition": "חלבון נקשר ל־trans-SNARE שמייצב ומגביל השלמת fusion."
-    },
-    {
       "term": "shRNA",
       "definition": "כלי להפחתת ביטוי חלבון במחקר."
     },
@@ -2277,14 +1541,6 @@
       "definition": "אזור שבו סידן ממספר תעלות עשוי להתלכד."
     },
     {
-      "term": "BAPTA",
-      "definition": "בופר סידן מהיר."
-    },
-    {
-      "term": "EGTA",
-      "definition": "בופר סידן איטי יחסית, בעל אפיניות דומה בקירוב."
-    },
-    {
       "term": "Pr",
       "definition": "הסתברות לשחרור שלפוחית בעקבות גירוי."
     },
@@ -2309,22 +1565,6 @@
       "definition": "יישור ננומטרי יחסי של מרכיבים פרה־ ופוסט־סינפטיים."
     },
     {
-      "term": "CA1 PC",
-      "definition": "תא פירמידלי באזור CA1 של ההיפוקמפוס."
-    },
-    {
-      "term": "FS-IN",
-      "definition": "אינטרנוירון בעל דפוס ירי מהיר."
-    },
-    {
-      "term": "O-LM IN",
-      "definition": "אינטרנוירון מסוג Oriens–Lacunosum Moleculare."
-    },
-    {
-      "term": "Paired recording",
-      "definition": "הקלטה סימולטנית מזוג תאים מחוברים."
-    },
-    {
       "term": "Short-term plasticity",
       "definition": "שינוי קצר־טווח בעוצמת התגובה לאורך סדרת גירויים."
     },
@@ -2335,10 +1575,100 @@
     {
       "term": "PSD-95",
       "definition": "חלבון פיגום פוסט־סינפטי המארגן אשכולות קולטנים וחלבוני איתות."
+    },
+    {
+      "term": "Hemifusion",
+      "definition": "שלב ביניים: השכבות החיצוניות של שתי הממברנות התמזגו, והפנימיות עדיין לא."
+    },
+    {
+      "term": "נקב איחוי (fusion pore)",
+      "definition": "הפתח הראשון שנוצר בין פנים השלפוחית למרווח הסינפטי."
+    },
+    {
+      "term": "v-SNARE / t-SNARE",
+      "definition": "SNARE שעל השלפוחית (vesicle), לעומת SNARE שבממברנת המטרה (target)."
+    },
+    {
+      "term": "Qa, Qb, Qc, R",
+      "definition": "סיווג ההליקסים לפי חומצת האמינו בשכבת ה־0: גלוטמין או ארגינין."
+    },
+    {
+      "term": "trans-SNARE complex",
+      "definition": "קומפלקס שחלבוניו נמצאים על שתי ממברנות. מחזיק את האנרגיה לאיחוי."
+    },
+    {
+      "term": "cis-SNARE complex",
+      "definition": "קומפלקס שכל חלבוניו על אותה ממברנה, אחרי האיחוי. יציב מאוד."
+    },
+    {
+      "term": "ATPγS",
+      "definition": "אנלוג של ATP שנקשר אך אינו מתפרק. נועד ללכידת שלבי ביניים."
+    },
+    {
+      "term": "קומפלקס 20S",
+      "definition": "SNARE יחד עם α-SNAP ו־NSF."
+    },
+    {
+      "term": "Munc18",
+      "definition": "חלבון בעל תפקיד כפול: מייצב Syntaxin סגורה, ומסייע להרכבת הקומפלקס."
+    },
+    {
+      "term": "Docking",
+      "definition": "השלפוחית צמודה לממברנה."
+    },
+    {
+      "term": "Munc13",
+      "definition": "מגשר בין השלפוחית לממברנה, ופותח את Syntaxin."
+    },
+    {
+      "term": "Synaptotagmin",
+      "definition": "חיישן הסידן בשחרור המהיר. בעל שני דומייני C2."
+    },
+    {
+      "term": "Complexin",
+      "definition": "חלבון קטן שנקשר לקומפלקס ה־trans. מייצב אותו ועוצר אותו לפני הסוף."
+    },
+    {
+      "term": "Clamp",
+      "definition": "מחסום שמונע את השלמת האיחוי עד שמגיע הסידן."
+    },
+    {
+      "term": "Superpriming",
+      "definition": "מצב הכנה מתקדם: הקומפלקס שזור חלקית ומיוצב, ומוכן לתגובה מהירה."
+    },
+    {
+      "term": "Nanodomain coupling",
+      "definition": "התעלה צמודה לחיישן. תעלה אחת מספיקה לשחרור."
+    },
+    {
+      "term": "Microdomain coupling",
+      "definition": "התעלות רחוקות, ונדרשת חפיפה בין תחומי סידן."
+    },
+    {
+      "term": "BAPTA",
+      "definition": "חוצץ סידן מהיר. חוסם שחרור גם בצימוד הדוק."
+    },
+    {
+      "term": "EGTA",
+      "definition": "חוצץ סידן איטי, בעל זיקה דומה ל־BAPTA. חוסם רק בצימוד רופף."
+    },
+    {
+      "term": "Coupling distance",
+      "definition": "המרחק בין תעלת הסידן לחיישן שעל השלפוחית."
+    },
+    {
+      "term": "HVA / LVA",
+      "definition": "תעלות שנפתחות במתח גבוה או נמוך."
+    },
+    {
+      "term": "CaV2.1 (P/Q)",
+      "definition": "התעלה הקדם־סינפטית העיקרית בסינפסות מרכזיות רבות."
+    },
+    {
+      "term": "אשכול (cluster)",
+      "definition": "ריכוז מקומי של מולקולות, שגבוה מהצפוי בפיזור אקראי."
     }
   ],
-  "readings": [],
-  "quizAnswerNote": "הניסוחים, ההסברים ושאלות החזרה נוצרו לצורכי למידה על בסיס השקופיות. הרחבות הסבריות מסומנות במסגרת פרשנות מדעית; לא כל פירוט נכתב מילולית במצגת. בשקופית 30 אין נתונים כמותיים מלאים או הסבר סיבתי.",
   "quiz": [
     {
       "id": "mn-l3-q1",
@@ -2346,29 +1676,29 @@
       "question": "מה מאפיין את קומפלקס ה־SNARE מיד לאחר האיחוי?",
       "options": [
         "הוא נמצא על שתי ממברנות נפרדות",
-        "זהו קומפלקס cis יציב שכל מרכיביו באותה ממברנה",
-        "הוא מתפרק מאליו מיד"
+        "הוא מתפרק מאליו מיד",
+        "זהו קומפלקס cis יציב שכל מרכיביו באותה ממברנה"
       ],
       "correctAnswers": [
-        1
+        2
       ],
       "explanation": "ההבדל אינו בזהות החלבונים אלא במיקום שלהם ביחס לממברנות: trans לפני האיחוי, cis לאחריו. יציבות cis מחייבת מנגנון פירוק ייעודי.",
-      "source": "שיעור 3, שקופיות 2–5"
+      "source": "הרצאה 3, שקופיות 2–5"
     },
     {
       "id": "mn-l3-q2",
       "type": "single",
       "question": "מדוע ATPγS מאפשר ללכוד קומפלקס 20S?",
       "options": [
-        "משום שהוא מספק יותר אנרגיה מ־ATP",
         "משום שקישור אפשרי אך פירוק התלוי בהידרוליזה מעוכב",
+        "משום שהוא מספק יותר אנרגיה מ־ATP",
         "משום שהוא מפרק SNARE ללא NSF"
       ],
       "correctAnswers": [
-        1
+        0
       ],
       "explanation": "בשקופית ATPγS משמש כמלכודת ביוכימית: הוא מאפשר קישור אך אינו מקדם את שלב הידרוליזת הנוקלאוטיד הדרוש לפירוק קומפלקס SNARE.",
-      "source": "שיעור 3, שקופיות 6–20"
+      "source": "הרצאה 3, שקופיות 6–7"
     },
     {
       "id": "mn-l3-q3",
@@ -2383,22 +1713,22 @@
         1
       ],
       "explanation": "SNAP-25 מספק Qb ו־Qc. יחד עם Qa של Syntaxin ו־R של Synaptobrevin מתקבלים ארבעה הליקסים משלושה חלבונים.",
-      "source": "שיעור 3, שקופיות 9–13"
+      "source": "הרצאה 3, שקופיות 9–13"
     },
     {
       "id": "mn-l3-q4",
       "type": "single",
       "question": "מה נכון לגבי תפקיד Munc18 לפי המצגת?",
       "options": [
-        "הוא רק מונע פתיחה של Syntaxin",
         "הוא מייצב Syntaxin סגורה אך גם מסייע בהכנת קומפלקס SNARE",
+        "הוא רק מונע פתיחה של Syntaxin",
         "הוא תעלת הסידן העיקרית"
       ],
       "correctAnswers": [
-        1
+        0
       ],
       "explanation": "Munc18 משתתף ביותר משלב אחד: גם בוויסות מצב סגור וגם בסיוע לפתיחת Syntaxin ולהרכבת הקומפלקס לפני שחרור.",
-      "source": "שיעור 3, שקופיות 14–16"
+      "source": "הרצאה 3, שקופיות 14–16"
     },
     {
       "id": "mn-l3-q5",
@@ -2413,22 +1743,22 @@
         1
       ],
       "explanation": "מחיקת C2C פוגעת בקישור של Munc13-1 לממברנת השלפוחית; בניסוי המוצג נעלם המאגר הכשיר לשחרור מהיר ונפגעת ההולכה הסינפטית.",
-      "source": "שיעור 3, שקופיות 17–19"
+      "source": "הרצאה 3, שקופיות 17–19"
     },
     {
       "id": "mn-l3-q6",
       "type": "single",
       "question": "מהו התפקיד המרכזי של Synaptotagmin בשחרור סינפטי?",
       "options": [
-        "לפרק cis-SNARE בעזרת ATP",
         "לשמש חיישן סידן המסייע להפעיל איחוי",
+        "לפרק cis-SNARE בעזרת ATP",
         "לייצר ATP בטרמינל"
       ],
       "correctAnswers": [
-        1
+        0
       ],
       "explanation": "Synaptotagmin מקשר בין עליית Ca²⁺ לבין השלמת האיחוי של שלפוחיות שכבר עברו שלבי הכנה.",
-      "source": "שיעור 3, שקופיות 21–22"
+      "source": "הרצאה 3, שקופיות 21–22"
     },
     {
       "id": "mn-l3-q7",
@@ -2436,14 +1766,14 @@
       "question": "מדוע הפחתת Complexin יכולה להגביר שחרור ספונטני ובכל זאת להפחית EPSC?",
       "options": [
         "כי כל שחרור ספונטני הוא בהכרח שחרור מסונכרן",
-        "כי Complexin גם מרסן איחוי מוקדם וגם תומך בשחרור מושרה מדויק",
-        "כי Complexin הוא משאבת ATP"
+        "כי Complexin הוא משאבת ATP",
+        "כי Complexin גם מרסן איחוי מוקדם וגם תומך בשחרור מושרה מדויק"
       ],
       "correctAnswers": [
-        1
+        2
       ],
       "explanation": "זהו תפקיד כפול: clamp נגד שחרור מוקדם ותמיכה בקומפלקס המוכן לתגובה מהירה לאות סידן.",
-      "source": "שיעור 3, שקופיות 23–25"
+      "source": "הרצאה 3, שקופיות 23–24"
     },
     {
       "id": "mn-l3-q8",
@@ -2451,104 +1781,89 @@
       "question": "איזו תוצאה מתאימה לצימוד ננו־דומייני הדוק?",
       "options": [
         "השפעה חזקה של EGTA אך לא של BAPTA",
-        "השפעה של BAPTA עם השפעה קטנה יחסית של EGTA",
-        "אין משמעות למהירות קשירת סידן"
+        "אין משמעות למהירות קשירת סידן",
+        "השפעה של BAPTA עם השפעה קטנה יחסית של EGTA"
       ],
       "correctAnswers": [
-        1
+        2
       ],
       "explanation": "BAPTA המהיר יכול להתחרות עם חיישן קרוב; EGTA האיטי מתקשה ליירט Ca²⁺ לפני שזה מגיע לחיישן במרחק קצר.",
-      "source": "שיעור 3, שקופיות 26–27"
+      "source": "הרצאה 3, שקופיות 26–27"
     },
     {
       "id": "mn-l3-q9",
       "type": "single",
-      "question": "מה הראו נתוני CaV2.1 במיקרוסקופיה בשקופית 29?",
+      "question": "מה הראו נתוני CaV2.1 במיקרוסקופיה בשקופית 28?",
       "options": [
-        "פיזור אקראי בכל האזור הפעיל",
         "הצטברות באשכולות ולא פיזור אקראי",
+        "פיזור אקראי בכל האזור הפעיל",
         "היעדר CaV2.1 באזורים פרה־סינפטיים"
       ],
       "correctAnswers": [
-        1
+        0
       ],
       "explanation": "האשכולות תומכים ברעיון שארגון תעלות הסידן באזור הפעיל הוא מרכיב בהצמדה המרחבית של שחרור סינפטי.",
-      "source": "שיעור 3, שקופיות 28–29"
-    },
-    {
-      "id": "mn-l3-q10",
-      "type": "single",
-      "question": "איזו מסקנה נתמכת בשקופית 30?",
-      "options": [
-        "כל הסינפסות של אותו נוירון פועלות באופן זהה",
-        "סוג תא המטרה עשוי להיות קשור להבדלים בתגובה ובפלסטיות קצרה",
-        "הוכח ש־Munc13 אינו קיים בסינפסות אלו"
-      ],
-      "correctAnswers": [
-        1
-      ],
-      "explanation": "השקופית מציגה הבדלים בין תגובות סינפסות מתא CA1 PC ל־FS-IN ול־O-LM IN; היא אינה מפרטת כאן מנגנון מולקולרי סיבתי.",
-      "source": "שיעור 3, שקופיות 30–30"
+      "source": "הרצאה 3, שקופית 28"
     },
     {
       "id": "mn-l3-q11",
       "type": "single",
       "question": "איזו רשימה כוללת את ארבעת הליקסי קומפלקס SNARE?",
       "options": [
-        "Qa, Qb, Qc, R",
         "Qa, Qb, R, ATP",
+        "Qa, Qb, Qc, R",
         "Synaptotagmin, NSF, α-SNAP, EGTA"
       ],
       "correctAnswers": [
-        0
+        1
       ],
       "explanation": "Syntaxin תורמת Qa; SNAP-25 תורם Qb ו־Qc; Synaptobrevin תורם R.",
-      "source": "שקופיות 10–11"
+      "source": "הרצאה 3, שקופיות 10–11"
     },
     {
       "id": "mn-l3-q12",
       "type": "single",
       "question": "בניסוי עם BAPTA ו־EGTA, מה שונה ביניהם במיוחד?",
       "options": [
-        "מספר האללים",
         "קצב קשירת Ca²⁺",
+        "מספר האללים",
         "סוג הנוירוטרנסמיטר"
       ],
       "correctAnswers": [
-        1
+        0
       ],
       "explanation": "לשניהם אפיניות דומה בקירוב אך ל־BAPTA קינטיקת קישור מהירה יותר.",
-      "source": "שקופית 27"
+      "source": "הרצאה 3, שקופית 26"
     },
     {
       "id": "mn-l3-q13",
       "type": "single",
       "question": "איזה חלבון מפרק קומפלקס cis-SNARE באמצעות הידרוליזת ATP?",
       "options": [
-        "NSF",
         "Complexin",
+        "NSF",
         "Syt7"
       ],
       "correctAnswers": [
-        0
+        1
       ],
       "explanation": "NSF הוא ATPase; α-SNAP מסייע לגייס אותו לקומפלקס SNARE.",
-      "source": "שקופיות 6–8, 20"
+      "source": "הרצאה 3, שקופיות 6–8, 20"
     },
     {
       "id": "mn-l3-q14",
       "type": "single",
       "question": "מה מתאר RRP?",
       "options": [
-        "ריכוז הסידן באברונים",
         "מאגר השלפוחיות המוכנות לשחרור מהיר",
+        "ריכוז הסידן באברונים",
         "מכלול כל תעלות הסידן בדנדריט"
       ],
       "correctAnswers": [
-        1
+        0
       ],
       "explanation": "Readily releasable pool הוא המאגר הכשיר לשחרור מהיר, שנבחן בהרצאה באמצעות סוכרוז היפרטוני.",
-      "source": "שקופית 18"
+      "source": "הרצאה 3, שקופית 18"
     },
     {
       "id": "mn-l3-q15",
@@ -2556,14 +1871,14 @@
       "question": "איזו קביעה לגבי Complexin מתאימה לניסוי shRNA?",
       "options": [
         "הפחתתו מדכאת כל שחרור ספונטני",
-        "הפחתתו מעלה שחרור ספונטני אבל מפחיתה EPSC ומפזרת את תזמון השחרור",
-        "הפחתתו מביאה להיעלמות CaV2.1"
+        "הפחתתו מביאה להיעלמות CaV2.1",
+        "הפחתתו מעלה שחרור ספונטני אבל מפחיתה EPSC ומפזרת את תזמון השחרור"
       ],
       "correctAnswers": [
-        1
+        2
       ],
       "explanation": "הניסוי ממחיש את התפקיד הכפול של Complexin בבקרה ובתזמון של שחרור.",
-      "source": "שקופית 24"
+      "source": "הרצאה 3, שקופית 24"
     },
     {
       "id": "mn-l3-interaction-map-q1",
@@ -2571,31 +1886,111 @@
       "question": "מה התפקיד המרכזי של RIM-BP במפת האינטראקציות של ה־Active Zone?",
       "options": [
         "פירוק קומפלקס cis-SNARE באמצעות ATP",
-        "קישור וארגון תעלות סידן בסביבת מנגנון השחרור",
         "שימוש ביוני סידן כחיישן על השלפוחית",
+        "קישור וארגון תעלות סידן בסביבת מנגנון השחרור",
         "אספקת שני הליקסים לקומפלקס SNARE"
       ],
       "correctAnswers": [
-        1
+        2
       ],
       "explanation": "RIM-BP מחבר מרכיבי פיגום כגון RIM לתעלות סידן תלויות מתח, ובכך תורם למיקום מקור הסידן ליד שלפוחיות מוכנות.",
-      "source": "מפת האינטראקציות שצורפה לשיעור 3"
+      "source": "הרצאה 3, שקופית 19"
     },
     {
       "id": "mn-l3-nanocolumn-q1",
       "type": "single",
       "question": "מה מאפיין ארגון של Synaptic Nanocolumn?",
       "options": [
-        "קירבה בין תעלות סידן למיטוכונדריה בלבד",
         "יישור בין אתרי שחרור פרה־סינפטיים לאשכולות קולטנים פוסט־סינפטיים",
+        "קירבה בין תעלות סידן למיטוכונדריה בלבד",
         "הימצאות כל חלבוני SNARE על שלפוחית אחת בלבד",
         "פירוק נוירוטרנסמיטר בידי PSD-95"
       ],
       "correctAnswers": [
-        1
+        0
       ],
       "explanation": "ננו־עמודה היא התאמה מרחבית ננומטרית בין אתרי השחרור למיקום הקולטנים, המעצבת את הדיפוזיה ואת עוצמת התגובה.",
-      "source": "שקופית Synaptic nanocolumn שצורפה לשיעור 3"
+      "source": "הרצאה 2, שקופיות 13–15"
+    },
+    {
+      "id": "mn-l3-q16",
+      "type": "single",
+      "question": "מה מצב קומפלקס ה־SNARE כש־Complexin קשור אליו?",
+      "options": [
+        "מפורק לחלוטין",
+        "שזור חלקית, ועצור לפני ההשלמה",
+        "שזור עד הסוף"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "explanation": "זה המחסום שמונע שחרור לפני הסידן.",
+      "source": "הרצאה 3, שקופית 23"
+    },
+    {
+      "id": "mn-l3-q17",
+      "type": "single",
+      "question": "מחקו את הדומיין C2C של Munc13-1. מה קרה לתגובת הסוכרוז?",
+      "options": [
+        "היא נעלמה, כלומר אין RRP",
+        "היא גדלה",
+        "היא לא השתנתה"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "explanation": "בלי הקישור לשלפוחית אין עגינה, ואין מאגר מוכן.",
+      "source": "הרצאה 3, שקופית 18"
+    },
+    {
+      "id": "mn-l3-q18",
+      "type": "single",
+      "question": "במחיקת RIM1/2, אילו שלפוחיות לא השתנו?",
+      "options": [
+        "העוגנות",
+        "הקרובות (1–20 ננומטר)",
+        "הרחוקות (מעל 20 ננומטר)"
+      ],
+      "correctAnswers": [
+        2
+      ],
+      "explanation": "RIM משפיע על העגינה ועל השלב שלפניה.",
+      "source": "הרצאה 3, שקופית 17"
+    },
+    {
+      "id": "mn-l3-q19",
+      "type": "single",
+      "question": "לאיזה שומן בממברנה נקשר Synaptotagmin?",
+      "options": [
+        "כולסטרול",
+        "PI(4,5)P₂",
+        "ספינגומיאלין"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "explanation": "הוא שלילי, ולכן מושך את האזורים החיוביים בחלבון.",
+      "source": "הרצאה 3, שקופית 22"
+    },
+    {
+      "id": "mn-l3-q20",
+      "type": "single",
+      "question": "מה המשמעות של ״עמיד ל־SDS״ לגבי קומפלקס cis?",
+      "options": [
+        "הוא יציב מאוד, ודרוש אנזים כדי לפרקו",
+        "הוא מתפרק מאליו",
+        "הוא אינו קיים בנוירונים"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "explanation": "לכן צריך את NSF ואת ה־ATP.",
+      "source": "הרצאה 3, שקופית 5"
     }
+  ],
+  "layout": "v2",
+  "shortTitle": "מנגנון האקסוציטוזה",
+  "sources": [
+    "מצגת 3: Organization of the exocytosis mechanism, פרופ׳ דניאל גיטלר"
   ]
 }

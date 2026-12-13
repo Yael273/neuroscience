@@ -1,5 +1,5 @@
 
-import React, { useEffect, useState } from "react";
+import React, { Fragment, useEffect, useState } from "react";
 import {
     ArrowRight,
     BookOpen,
@@ -61,8 +61,12 @@ export default function Sidebar({
                         {topics.map((section, i) => {
                             const isActive = section.id === activeTopicId;
                             const bookmarked = savedTopicIds.includes(section.id);
+                            const part = section.part && section.part !== topics[i - 1]?.part
+                                ? activeLesson.parts?.find(p => p.id === section.part) : null;
                             return (
-                                <div key={section.id} className={"sidebar-lesson-topic" + (isActive ? " is-active" : "")}>
+                                <Fragment key={section.id}>
+                                {part && <p className="sidebar-lesson-part">{part.short || part.title}</p>}
+                                <div className={"sidebar-lesson-topic" + (isActive ? " is-active" : "")}>
                                     <button
                                         type="button"
                                         className="sidebar-lesson-link"
@@ -84,6 +88,7 @@ export default function Sidebar({
                                         {bookmarked ? <BookmarkCheck size={15} /> : <Bookmark size={15} />}
                                     </button>
                                 </div>
+                                </Fragment>
                             );
                         })}
                     </nav>

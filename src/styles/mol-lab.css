@@ -1,0 +1,38 @@
+/* Interactive molecular neurobiology models. The shell comes from genetics-lab.css, imaging-lab.css and comp-lab.css. */
+.mlab .clab-key { margin: 0; }
+
+.mlab-dice { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 10px; padding: 10px 12px 12px; background: #fff; border: 1px solid #e3ebe6; border-radius: 12px; }
+.mlab-dice span { display: flex; flex-direction: column; align-items: center; gap: 4px; min-width: 24px; }
+.mlab-dice small { font-size: 12px; color: #4d6358; font-variant-numeric: tabular-nums; }
+.mlab-dice i { width: 24px; height: 24px; border-radius: 50%; background: #4472c4; }
+.mlab-dice i.is-out { background: #ed7d31; }
+
+.mlab-steps { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.mlab-steps button { min-height: 36px; padding: 6px 12px; border: 1px solid #cfdcd5; border-radius: 8px; background: #fff; color: #2a4338; font: inherit; font-size: 14px; cursor: pointer; }
+.mlab-steps button.is-on { background: #e3f6ea; border-color: #0b5f35; color: #0b5f35; font-weight: 700; }
+.mlab-steps button:disabled { opacity: .4; cursor: default; text-decoration: line-through; }
+.mlab-steps button:focus-visible { outline: 3px solid #9ed9b6; outline-offset: 2px; }
+
+.mlab-frap { display: grid; grid-template-columns: minmax(140px, 200px) minmax(0, 1fr); gap: 14px; align-items: center; }
+
+.mlab-race { display: grid; gap: 12px; padding: 12px 14px; background: #fff; border: 1px solid #e3ebe6; border-radius: 12px; }
+.mlab-race > div { display: grid; grid-template-columns: minmax(90px, 190px) minmax(0, 1fr) minmax(86px, auto); align-items: center; gap: 2px 12px; font-size: 14px; color: #2a4338; }
+.mlab-race b { grid-column: 1; text-align: right; }
+.mlab-race small { grid-column: 1; grid-row: 2; font-size: 12.5px; color: #4d6358; }
+.mlab-race i { grid-column: 2; grid-row: 1 / span 2; height: 16px; border-radius: 5px; background: #eef3f0; overflow: hidden; }
+.mlab-race i span { display: block; height: 100%; border-radius: 5px; transition: width .2s; }
+.mlab-race em { grid-column: 3; grid-row: 1 / span 2; font-style: normal; font-weight: 700; color: #163c2b; }
+
+.mlab-doubt { margin: 0; padding: 12px 14px; background: #fff; border: 1px dashed #9db3a7; border-radius: 12px; font-size: 16px; font-weight: 700; color: #163c2b; }
+.mlab-doubt span { display: block; margin-bottom: 2px; font-size: 12.5px; color: #4d6358; }
+.mlab-sig { margin: 0; padding: 12px 14px; background: #fff; border: 1px solid #e3ebe6; border-radius: 12px; font-size: 15px; color: #2a4338; }
+
+@media (max-width: 640px) {
+  .mlab-frap { grid-template-columns: minmax(0, 1fr); justify-items: center; }
+  .mlab-frap > .clab-wide { max-width: 190px; }
+  .mlab-frap > .glab-plot { width: 100%; box-sizing: border-box; }
+  .mlab-race > div { grid-template-columns: minmax(0, 1fr) auto; }
+  .mlab-race i { grid-column: 1 / -1; grid-row: 3; }
+  .mlab-race em { grid-column: 2; grid-row: 1; }
+}
+@media (prefers-reduced-motion: reduce) { .mlab-race i span { transition: none; } }

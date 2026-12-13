@@ -220,6 +220,7 @@ export default function LessonPage({
         {tab === "summary" && (
           <LessonSummaryV2
             sections={lesson.sections}
+            parts={lesson.parts}
             lessonId={lesson.id}
             topicRequest={request}
             savedTopicIds={savedTopicIds}
