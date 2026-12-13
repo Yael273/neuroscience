@@ -15,13 +15,14 @@ const overlap = (a, b) => names(a).some(x => names(b).some(y => x.includes(y) ||
 
 // A definition that contains the term itself would give the answer away.
 function hideTerm(definition, term) {
-  let text = definition;
+  const formulas = [];
+  let text = definition.replace(/\$[^$]+\$/g, m => `\u0001${formulas.push(m) - 1}\u0001`);
   const parts = [term, ...term.split(/[()]/)].map(s => s.trim()).filter(s => s.length > 1).sort((a, b) => b.length - a.length);
   for (const part of parts) {
     const safe = part.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
     text = text.replace(new RegExp(`(^|[^A-Za-zא-ת])${safe}(?![A-Za-zא-ת])`, "gi"), "$1____");
   }
-  return text;
+  return text.replace(/\u0001(\d+)\u0001/g, (_, i) => formulas[i]);
 }
 
 function buildRound(concepts, topicId, size) {

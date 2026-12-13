@@ -159,7 +159,7 @@
 /* ---------- Table ---------- */
 .v2-table { margin: 4px 0 0; display: flex; flex-direction: column; gap: 8px; }
 .v2-table-title { font-size: 16px; font-weight: 800; color: #163c2b; }
-.v2-table-scroll { overflow-x: auto; border: 1px solid #dce6e0; border-radius: 12px; background: #fff; }
+.v2-table-scroll { position: relative; overflow-x: auto; border: 1px solid #dce6e0; border-radius: 12px; background: #fff; }
 .v2-table table { width: 100%; border-collapse: collapse; font-size: 15px; }
 .v2-table th, .v2-table td {
   padding: 11px 14px;

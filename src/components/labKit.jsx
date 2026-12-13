@@ -1,12 +1,17 @@
-import React, { useEffect, useRef, useState } from "react";
+import React, { useEffect, useId, useRef, useState } from "react";
+import Tex from "./Tex";
 import { isolateLtr } from "../utils/bidi";
 
 /* Building blocks shared by the interactive lesson models (NeuroLab, ImagingLab). */
 
+// Text with **bold** and $formula$ spans.
+const withMath = (text) => text.split(/\$([^$]+)\$/g).map((part, i) =>
+  i % 2 ? <Tex key={i} tex={part} /> : <React.Fragment key={i}>{isolateLtr(part)}</React.Fragment>);
+
 export function Rich({ text }) {
   if (!text) return null;
   return String(text).split(/\*\*(.+?)\*\*/g).map((part, i) =>
-    i % 2 ? <strong key={i}>{isolateLtr(part)}</strong> : <React.Fragment key={i}>{isolateLtr(part)}</React.Fragment>);
+    i % 2 ? <strong key={i}>{withMath(part)}</strong> : <React.Fragment key={i}>{withMath(part)}</React.Fragment>);
 }
 
 export function Seg({ label, options, value, onChange }) {
@@ -68,11 +73,22 @@ const fmt = (v) => Math.abs(v) >= 100 ? v.toFixed(0) : Math.abs(v) >= 10 ? v.toF
  */
 export function Plot({ series, x, y, xLabel, yLabel, xTicks, yTicks, marks = [], bands = [], height = 220, desc, unit = "", xUnit = "", hideY, legend = true }) {
   const [hover, setHover] = useState(null);
-  const W = 640, H = height, L = hideY ? 18 : 50, R = 14, T = 16, B = 40;
+  // The drawing is as wide as its place on the page, so the labels keep their size in narrow columns.
+  const box = useRef(null);
+  const [W, setW] = useState(640);
+  useEffect(() => {
+    if (!box.current || typeof ResizeObserver === "undefined") return;
+    const seen = new ResizeObserver(([e]) => setW(Math.round(Math.max(260, Math.min(640, e.contentRect.width)))));
+    seen.observe(box.current);
+    return () => seen.disconnect();
+  }, []);
+  const H = height, L = hideY ? 18 : 50, R = 14, T = 16, B = 40;
   const X = v => L + ((v - x[0]) / (x[1] - x[0])) * (W - L - R);
   const Y = v => H - B - ((v - y[0]) / (y[1] - y[0])) * (H - T - B);
   const clampY = v => Math.max(T - 4, Math.min(H - B + 4, Y(v)));
-  const path = pts => pts.map(([a, b], i) => `${i ? "L" : "M"}${X(a).toFixed(1)},${clampY(b).toFixed(1)}`).join("");
+  // Lines that leave the plot are clipped, not bent, so a straight line keeps its slope.
+  const clip = `plot-${useId().replace(/[^\w-]/g, "")}`;
+  const path = pts => pts.map(([a, b], i) => `${i ? "L" : "M"}${X(a).toFixed(1)},${Math.max(-40 * H, Math.min(40 * H, Y(b))).toFixed(1)}`).join("");
   const at = (pts, v) => {
     let best = null;
     for (const p of pts) if (!best || Math.abs(p[0] - v) < Math.abs(best[0] - v)) best = p;
@@ -86,13 +102,14 @@ export function Plot({ series, x, y, xLabel, yLabel, xTicks, yTicks, marks = [],
   };
   const named = series.filter(s => s.name && s.pts.length);
   return (
-    <figure className="glab-plot" dir="ltr">
+    <figure className="glab-plot" dir="ltr" ref={box}>
       {legend && named.length > 1 && (
         <ul className="glab-keys" dir="rtl">
           {named.map(s => <li key={s.name}><i style={s.dots ? { background: s.color, height: 8, width: 8, borderRadius: 4 } : { borderTop: `3px ${s.dash ? "dashed" : "solid"} ${s.color}` }} /><Rich text={s.name} /></li>)}
         </ul>
       )}
       <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={desc} onPointerMove={move} onPointerDown={move} onPointerLeave={() => setHover(null)}>
+        <clipPath id={clip}><rect x={L - 2} y={T - 4} width={W - L - R + 4} height={H - T - B + 8} /></clipPath>
         {bands.map((b, i) => (
           <g key={i}>
             <rect x={X(Math.max(x[0], b.x0))} y={T} width={Math.max(0, X(Math.min(x[1], b.x1)) - X(Math.max(x[0], b.x0)))} height={H - T - B} fill={b.color || "#e9eef2"} />
@@ -105,12 +122,12 @@ export function Plot({ series, x, y, xLabel, yLabel, xTicks, yTicks, marks = [],
             {!hideY && <text x={L - 7} y={Y(v) + 4} textAnchor="end" className="glab-tick">{v}</text>}
           </g>
         ))}
-        {(xTicks || []).map(v => <text key={v} x={X(v)} y={H - B + 17} textAnchor="middle" className="glab-tick">{v}</text>)}
+        {(xTicks || []).map(v => <text key={v} x={X(v)} y={H - B + 17} textAnchor={String(v).length > 4 && X(v) > W - R - 8 ? "end" : "middle"} className="glab-tick">{v}</text>)}
         <line x1={L} x2={W - R} y1={H - B} y2={H - B} stroke="#aebbb4" />
         {y[0] < 0 && <line x1={L} x2={W - R} y1={Y(0)} y2={Y(0)} stroke="#aebbb4" />}
         {series.map((s, i) => s.dots
           ? <g key={i}>{s.pts.map(([a, b], j) => <circle key={j} cx={X(a)} cy={clampY(b)} r={s.r || 4} fill={s.color} stroke="#fff" strokeWidth="1.5" />)}</g>
-          : <path key={i} d={path(s.pts)} fill="none" stroke={s.color} strokeWidth={s.thin ? 1.2 : 2.2} strokeDasharray={s.dash ? "6 4" : undefined} strokeLinejoin="round" opacity={s.thin ? .65 : 1} />)}
+          : <path key={i} d={path(s.pts)} clipPath={`url(#${clip})`} fill="none" stroke={s.color} strokeWidth={s.thin ? 1.2 : 2.2} strokeDasharray={s.dash ? "6 4" : undefined} strokeLinejoin="round" opacity={s.thin ? .65 : 1} />)}
         {marks.map((m, i) => m.x != null ? (
           <g key={i}>
             <line x1={X(m.x)} x2={X(m.x)} y1={T} y2={H - B} stroke={m.color || "#163c2b"} strokeDasharray="3 3" />

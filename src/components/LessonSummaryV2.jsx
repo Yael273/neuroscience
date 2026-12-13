@@ -7,6 +7,9 @@ import GeneticsLab from "./GeneticsLab";
 import NeuroLab, { NEURO_WIDGETS } from "./NeuroLab";
 import ImagingLab, { IMAGING_WIDGETS } from "./ImagingLab";
 import AppliedLab, { APPLIED_WIDGETS } from "./AppliedLab";
+import CompLab, { COMP_WIDGETS } from "./CompLab";
+import WorkedExample, { Equations } from "./WorkedExample";
+import { Rich } from "./labKit";
 import LessonVisual from "./LessonVisual";
 import InteractiveImage from "./InteractiveImage";
 import MathLessonContent from "./MathLessonContent";
@@ -20,14 +23,6 @@ import "../styles/lesson-v2.css";
 // Sections written for v2: question title → bottom line → short body → table / visual
 // → pitfall and exam tip → check. Older sections are adapted by toV2Section into an
 // ordered "flow" of the same building blocks. Terms and source slides sit in a side rail.
-
-// Renders **bold** spans inside plain text.
-function Rich({ text }) {
-  if (!text) return null;
-  return String(text).split(/\*\*(.+?)\*\*/g).map((part, i) =>
-    i % 2 ? <strong key={i}>{isolateLtr(part)}</strong> : <React.Fragment key={i}>{isolateLtr(part)}</React.Fragment>
-  );
-}
 
 function Cell({ value, as: Tag = "td", ...rest }) {
   const text = typeof value === "object" && value ? value.text : value;
@@ -135,6 +130,7 @@ function Visual({ block }) {
     <div className="v2-visual">
       {block.type === "lab" ? (IMAGING_WIDGETS[block.widget] ? <ImagingLab block={block} />
         : APPLIED_WIDGETS[block.widget] ? <AppliedLab block={block} />
+        : COMP_WIDGETS[block.widget] ? <CompLab block={block} />
         : NEURO_WIDGETS[block.widget] ? <NeuroLab block={block} /> : <GeneticsLab block={block} />)
         : block.type === "process" ? <ProcessFlow block={block} /> : <LessonVisual block={block} />}
     </div>
@@ -151,7 +147,7 @@ function FlowItem({ item, onOpen }) {
     case "subhead":
       return (
         <section className="v2-subsection">
-          {item.title && <h3>{item.title}</h3>}
+          {item.title && <h3><Rich text={item.title} /></h3>}
           <p className="v2-para"><Rich text={item.text} /></p>
         </section>
       );
@@ -166,6 +162,10 @@ function FlowItem({ item, onOpen }) {
           <div><strong>{item.title || "חשוב לזכור"}</strong><p><Rich text={item.text} /></p></div>
         </aside>
       );
+    case "eq":
+      return <Equations {...item} />;
+    case "solve":
+      return <WorkedExample {...item} />;
     case "glossary":
       return (
         <dl className="v2-glossary" aria-label="מונחים בנושא">
@@ -329,7 +329,7 @@ export default function LessonSummaryV2({
                     <span className="v2-rail-title">מונחים בנושא</span>
                     <dl>
                       {section.terms.map(t => (
-                        <div key={t.term}><dt dir="auto">{t.term}</dt><dd>{isolateLtr(t.definition)}</dd></div>
+                        <div key={t.term}><dt dir="auto">{t.term}</dt><dd><Rich text={t.definition} /></dd></div>
                       ))}
                     </dl>
                   </div>

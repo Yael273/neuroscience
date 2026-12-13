@@ -1,0 +1,36 @@
+/* Interactive computation models. The shell comes from genetics-lab.css and imaging-lab.css. */
+.clab-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); gap: 16px; align-items: center; }
+.clab-plane { margin: 0 auto; width: 100%; max-width: 380px; }
+.clab-plane svg, .clab-net svg, .clab-wide svg { display: block; width: 100%; height: auto; touch-action: manipulation; }
+.clab-net, .clab-wide { margin: 0; width: 100%; }
+.clab-net { max-width: 380px; margin: 0 auto; }
+.clab-wide { display: flex; flex-direction: column; gap: 8px; }
+.clab-wide svg { border-radius: 12px; background: #fff; border: 1px solid #e3ebe6; }
+.clab-wide figcaption, .clab-key { margin: 0; font-size: 14px; line-height: 1.6; color: #4d6358; }
+.clab-table { direction: ltr; }
+.clab-table th, .clab-table td { text-align: center; unicode-bidi: plaintext; }
+.clab .glab-actions button.is-on { background: #0b5f35; color: #fff; }
+
+/* x -> z -> y */
+.clab-chain { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 12px; }
+.clab-chain span { display: flex; flex-direction: column; align-items: center; min-width: 82px; padding: 8px 14px; background: #fff; border: 1px solid #cfdcd5; border-radius: 12px; }
+.clab-chain small { font-size: 13px; color: #4d6358; }
+.clab-chain b { font-size: 20px; color: #163c2b; }
+.clab-chain i { font-style: normal; font-size: 14px; font-weight: 700; color: #4d6358; }
+.clab-chain i::after { content: " →"; }
+.clab-chain .is-out { background: #0b5f35; border-color: #0b5f35; }
+.clab-chain .is-out small, .clab-chain .is-out b { color: #fff; }
+
+.clab-legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px; margin: 0; font-size: 14px; color: #4d6358; }
+.clab-legend > span { display: inline-flex; align-items: center; gap: 7px; }
+.clab-legend > span > i { width: 11px; height: 11px; flex: none; }
+
+.clab-bars { display: grid; gap: 10px; }
+.clab-bars > div { display: grid; grid-template-columns: 70px 1fr 52px; align-items: center; gap: 10px; font-size: 15px; }
+.clab-bars i { height: 20px; border-radius: 6px; background: #eef3f0; overflow: hidden; }
+.clab-bars i b { display: block; height: 100%; border-radius: 6px; transition: width .2s; }
+.clab-bars em { font-style: normal; font-weight: 700; color: #163c2b; }
+
+.clab-matrix { margin: 0 auto; border-collapse: separate; border-spacing: 5px; border-inline: 2px solid #163c2b; border-radius: 10px; padding: 4px 8px; }
+.clab-matrix td { min-width: 66px; padding: 10px; text-align: center; font-size: 18px; font-weight: 700; color: #163c2b; background: #eef5fd; border-radius: 8px; }
+.clab-matrix .is-diag { background: #fdeee4; }

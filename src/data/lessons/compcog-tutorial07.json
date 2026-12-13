@@ -1,0 +1,891 @@
+{
+  "id": "compcog-tutorial-07",
+  "subjectId": "compcog",
+  "type": "tutorial",
+  "number": 7,
+  "lecturer": null,
+  "sections": [
+    {
+      "id": "cc-t7-deep",
+      "title": "כמה עמוקה צריכה להיות הרשת?",
+      "shortTitle": "עומק ואקטיבציה",
+      "slidePages": [
+        2,
+        3,
+        4
+      ],
+      "bottomLine": "רשת עמוקה יותר פותרת בעיות מורכבות יותר, אבל היא **יקרה יותר** לאימון ונוטה יותר ל־overfitting.",
+      "figures": [
+        {
+          "src": "/images/compcog-t7/regions.jpg",
+          "slide": 2,
+          "alt": "אזורי החלטה מורכבים ורשת עם שכבה חבויה רחבה",
+          "caption": "כל צלע של הצורות היא גבול של נוירון חבוי אחד."
+        }
+      ],
+      "flow": [
+        {
+          "kind": "solve",
+          "title": "אפשר ליצור 10 שכבות לינאריות?",
+          "source": "שקופית 3 (שאלה לכיתה)",
+          "own": true,
+          "answer": "אפשר, אבל זה חסר טעם: הן שקולות לשכבה אחת.",
+          "steps": [
+            {
+              "title": "מציבים שכבה בשכבה",
+              "tex": "\\mathbf y=\\mathbf x\\mathbf W^{(1)}\\mathbf W^{(2)}\\cdots\\mathbf W^{(10)}=\\mathbf x\\mathbf W^{(*)}"
+            },
+            {
+              "title": "המסקנה",
+              "text": "כדי שהעומק יועיל, צריך פונקציה לא לינארית בין השכבות."
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "table": {
+            "title": "האקטיבציות והנגזרות",
+            "columns": [
+              "הפונקציה",
+              "טווח",
+              "$g'(z)$"
+            ],
+            "rows": [
+              [
+                "סיגמואיד",
+                "0 עד 1",
+                "$g(z)(1-g(z))$"
+              ],
+              [
+                "tanh",
+                "1− עד 1",
+                "$1-\\tanh^2(z)$"
+              ],
+              [
+                "ReLU",
+                "0 עד אינסוף",
+                "1 כש־$z>0$, 0 כש־$z<0$, לא מוגדרת ב־0"
+              ]
+            ]
+          }
+        }
+      ],
+      "terms": [
+        {
+          "term": "הפשרה של העומק (trade-off)",
+          "definition": "יותר שכבות נותנות יותר יכולת, במחיר חישוב יקר יותר וסיכון גדול יותר להתאמת יתר."
+        }
+      ],
+      "check": {
+        "question": "הוספנו שכבות לרשת, ושגיאת ההכללה עלתה. מה ההסבר הסביר?",
+        "options": [
+          "יותר שכבות תמיד פוגעות",
+          "יותר פרמטרים, ולכן התאמת יתר",
+          "האקטיבציה לא לינארית"
+        ],
+        "correctAnswer": 1,
+        "explanation": "יותר פרמטרים מאפשרים לשנן את דוגמאות האימון."
+      }
+    },
+    {
+      "id": "cc-t7-two",
+      "title": "שני כיוונים באותה רשת",
+      "shortTitle": "קדימה ואחורה",
+      "slidePages": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "bottomLine": "**קדימה** מחשבים ערכים. **אחורה** מחשבים נגזרות. שתי התנועות עוברות על אותם חצים.",
+      "figures": [
+        {
+          "src": "/images/compcog-t7/net2.jpg",
+          "slide": 7,
+          "alt": "הרשת של תרגיל 1",
+          "caption": "שני קלטים, שני נוירונים חבויים, פלט אחד."
+        },
+        {
+          "src": "/images/compcog-l7/notation.jpg",
+          "alt": "פירוש האינדקסים של המשקל",
+          "caption": "תזכורת: קודם המקור, אחר כך היעד."
+        }
+      ],
+      "flow": [
+        {
+          "kind": "eq",
+          "title": "השגיאה, מוצגת עד המשקלים",
+          "rows": [
+            {
+              "tex": "\\mathcal E=\\tfrac12(y-y_0)^2=\\tfrac12\\Big(g\\big(\\mathbf h^{(1)}\\mathbf W^{(2)}\\big)-y_0\\Big)^2"
+            }
+          ],
+          "tone": "key"
+        },
+        {
+          "kind": "table",
+          "table": {
+            "title": "שני השלבים",
+            "columns": [
+              "",
+              "Feed forward",
+              "Backpropagation"
+            ],
+            "rows": [
+              [
+                "הכיוון",
+                "מהקלט לפלט",
+                "מהפלט לקלט"
+              ],
+              [
+                "מה מחשבים",
+                "$z$ ו־$h$",
+                "$\\delta$ והגרדיאנטים"
+              ],
+              [
+                "מה נשמר לשלב הבא",
+                "כל ה־$h$ וה־$z$",
+                "המשקלים החדשים"
+              ]
+            ]
+          }
+        }
+      ],
+      "terms": [
+        {
+          "term": "feed forward",
+          "definition": "חישוב הפלט מהקלט, שכבה אחרי שכבה."
+        }
+      ],
+      "check": {
+        "question": "למה צריך לשמור את ערכי z מהמעבר קדימה?",
+        "options": [
+          "כדי להציג את הפלט",
+          "כדי לבחור קצב למידה",
+          "כדי לחשב את $g'(z)$ בדרך חזרה"
+        ],
+        "correctAnswer": 2,
+        "explanation": "בכל אות שגיאה יש גורם $g'(z)$."
+      }
+    },
+    {
+      "id": "cc-t7-fwd",
+      "title": "תרגיל 1, סעיף א: הפלט והשגיאה",
+      "shortTitle": "תרגיל 1: קדימה",
+      "slidePages": [
+        9,
+        10
+      ],
+      "bottomLine": "הנוירון החבוי הראשון קיבל סכום שלילי, ולכן **כבוי**. כל הפלט מגיע מהשני.",
+      "flow": [
+        {
+          "kind": "solve",
+          "title": "Feed forward",
+          "source": "שקופיות 9–10",
+          "own": true,
+          "text": "$\\mathbf x=(5,-3)$, $y_0=2$, $\\mathbf W^{(1)}=\\begin{pmatrix}1&3\\\\2&4\\end{pmatrix}$, $\\mathbf W^{(2)}=\\begin{pmatrix}5\\\\1\\end{pmatrix}$. ReLU בכל השכבות, $\\eta=0.05$.",
+          "answer": "$y=3$, $\\mathcal E=0.5$.",
+          "steps": [
+            {
+              "title": "הסכומים בשכבה החבויה",
+              "text": "שורת הקלט כפול כל עמודה.",
+              "tex": "\\mathbf z^{(1)}=(5\\cdot1-3\\cdot2,\\;5\\cdot3-3\\cdot4)=(-1,\\,3)"
+            },
+            {
+              "title": "ReLU",
+              "text": "השלילי הופך לאפס.",
+              "tex": "\\mathbf h^{(1)}=(0,\\,3)"
+            },
+            {
+              "title": "הפלט",
+              "tex": "z^{(2)}=0\\cdot5+3\\cdot1=3,\\qquad y=3"
+            },
+            {
+              "title": "השגיאה",
+              "tex": "\\mathcal E=\\tfrac12(3-2)^2=0.5"
+            }
+          ]
+        },
+        {
+          "kind": "visual",
+          "block": {
+            "type": "lab",
+            "widget": "backprop",
+            "title": "התרגיל כולו, שלב אחר שלב",
+            "lead": "עצרי אחרי כל שלב, וחשבי את הבא על דף.",
+            "start": "two"
+          }
+        }
+      ],
+      "pitfall": "כפל שורה בעמודה: הנוירון החבוי הראשון משתמש ב**עמודה** הראשונה, כלומר במשקלים 1 ו־2, ולא ב־1 ו־3.",
+      "terms": [
+        {
+          "term": "נוירון כבוי",
+          "definition": "נוירון ReLU עם $z<0$: הפלט שלו 0, והנגזרת שלו 0."
+        }
+      ],
+      "check": {
+        "question": "אילו במקום ReLU הייתה אקטיבציית זהות, מה היה הפלט?",
+        "options": [
+          "$-2$",
+          "3",
+          "0"
+        ],
+        "correctAnswer": 0,
+        "explanation": "$-1\\cdot5+3\\cdot1=-2$."
+      }
+    },
+    {
+      "id": "cc-t7-delta",
+      "title": "סעיפים ב–ג: החלק המשותף",
+      "shortTitle": "תרגיל 1: אותות השגיאה",
+      "slidePages": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "bottomLine": "בשתי הנגזרות מופיע אותו חלק: $\\frac{\\partial\\mathcal E}{\\partial z^{(2)}_1}$. קוראים לו $\\delta^{(2)}$, ומחשבים אותו **פעם אחת**.",
+      "flow": [
+        {
+          "kind": "solve",
+          "title": "ב. שתי הנגזרות לפי כלל השרשרת",
+          "source": "שקופיות 11–14",
+          "answer": "שתיהן יוצאות 0 כאן, כי הנוירון הראשון כבוי.",
+          "steps": [
+            {
+              "title": "משקל בשכבת הפלט",
+              "tex": "\\frac{\\partial\\mathcal E}{\\partial W^{(2)}_{11}}=\\underbrace{\\frac{\\partial\\mathcal E}{\\partial h^{(2)}_1}\\frac{\\partial h^{(2)}_1}{\\partial z^{(2)}_1}}_{\\delta^{(2)}_1}\\cdot\\frac{\\partial z^{(2)}_1}{\\partial W^{(2)}_{11}}=(3-2)\\cdot1\\cdot0=0"
+            },
+            {
+              "title": "משקל בשכבה החבויה",
+              "text": "אותה התחלה, ועוד שלושה גורמים.",
+              "tex": "\\frac{\\partial\\mathcal E}{\\partial W^{(1)}_{11}}=\\delta^{(2)}_1\\cdot W^{(2)}_{11}\\cdot g'(z^{(1)}_1)\\cdot x_1=1\\cdot5\\cdot0\\cdot5=0"
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "table": {
+            "title": "נגזרות החלקים",
+            "columns": [
+              "הנגזרת",
+              "שווה ל"
+            ],
+            "rows": [
+              [
+                "$\\partial z^{(1)}_1/\\partial W^{(1)}_{11}$",
+                "הקלט $x_1$"
+              ],
+              [
+                "$\\partial z^{(2)}_1/\\partial W^{(2)}_{11}$",
+                "הקלט של השכבה, $h^{(1)}_1$"
+              ],
+              [
+                "$\\partial z^{(2)}_1/\\partial h^{(1)}_1$",
+                "המשקל $W^{(2)}_{11}$"
+              ],
+              [
+                "$\\partial h^{(1)}_1/\\partial z^{(1)}_1$",
+                "$g'(z^{(1)}_1)$"
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "solve",
+          "title": "ג. אותות השגיאה",
+          "source": "שקופיות 15–16",
+          "answer": "$\\delta^{(2)}=1$, $\\boldsymbol\\delta^{(1)}=(0,\\,1)$.",
+          "steps": [
+            {
+              "title": "בפלט",
+              "tex": "\\delta^{(2)}=(3-2)\\cdot g'(3)=1\\cdot1=1"
+            },
+            {
+              "title": "בשכבה החבויה",
+              "tex": "\\boldsymbol\\delta^{(1)}=\\delta^{(2)}[\\mathbf W^{(2)}]^T\\odot g'(\\mathbf z^{(1)})=1\\cdot(5,\\,1)\\odot(0,\\,1)=(0,\\,1)"
+            }
+          ]
+        }
+      ],
+      "examTip": "רשמי קודם את $g'(\\mathbf z)$ של כל שכבה. ב־ReLU זו פשוט רשימה של אפסים ואחדות.",
+      "terms": [
+        {
+          "term": "החלק המשותף",
+          "definition": "$\\delta$ של השכבה הבאה. כל המשקלים שלפניה משתמשים בו."
+        }
+      ],
+      "check": {
+        "question": "מה היה $\\delta^{(1)}_1$ אילו $z^{(1)}_1$ היה 2 במקום $-1$, ו־$\\delta^{(2)}$ היה נשאר 1?",
+        "options": [
+          "0",
+          "5",
+          "1"
+        ],
+        "correctAnswer": 1,
+        "explanation": "$1\\cdot5\\cdot g'(2)=5$."
+      }
+    },
+    {
+      "id": "cc-t7-update",
+      "title": "סעיפים ד–ה: הגרדיאנטים והעדכון",
+      "shortTitle": "תרגיל 1: העדכון",
+      "slidePages": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "bottomLine": "רק המשקלים שעוברים דרך הנוירון **הפעיל** השתנו.",
+      "flow": [
+        {
+          "kind": "solve",
+          "title": "ד. הגרדיאנטים",
+          "source": "שקופיות 17–18",
+          "answer": "גרדיאנט אחד לכל משקל, באותו גודל כמו המטריצה.",
+          "steps": [
+            {
+              "title": "שכבת הפלט",
+              "tex": "\\nabla_{\\mathbf W^{(2)}}\\mathcal E=[\\mathbf h^{(1)}]^T\\delta^{(2)}=\\begin{pmatrix}0\\\\3\\end{pmatrix}\\cdot1=\\begin{pmatrix}0\\\\3\\end{pmatrix}"
+            },
+            {
+              "title": "השכבה החבויה",
+              "tex": "\\nabla_{\\mathbf W^{(1)}}\\mathcal E=\\mathbf x^T\\boldsymbol\\delta^{(1)}=\\begin{pmatrix}5\\\\-3\\end{pmatrix}(0,\\,1)=\\begin{pmatrix}0&5\\\\0&-3\\end{pmatrix}"
+            }
+          ]
+        },
+        {
+          "kind": "solve",
+          "title": "ה. העדכון",
+          "source": "שקופית 19",
+          "own": true,
+          "answer": "הפלט החדש לאותו קלט: 1.105. השגיאה ירדה מ־0.5 ל־0.4.",
+          "steps": [
+            {
+              "title": "שכבת הפלט",
+              "tex": "\\begin{pmatrix}5\\\\1\\end{pmatrix}-0.05\\begin{pmatrix}0\\\\3\\end{pmatrix}=\\begin{pmatrix}5\\\\0.85\\end{pmatrix}"
+            },
+            {
+              "title": "השכבה החבויה",
+              "tex": "\\begin{pmatrix}1&3\\\\2&4\\end{pmatrix}-0.05\\begin{pmatrix}0&5\\\\0&-3\\end{pmatrix}=\\begin{pmatrix}1&2.75\\\\2&4.15\\end{pmatrix}"
+            },
+            {
+              "title": "בדיקה",
+              "text": "$z^{(1)}_2=13.75-12.45=1.3$.",
+              "tex": "y=1.3\\cdot0.85=1.105,\\qquad\\mathcal E=\\tfrac12(1.105-2)^2\\approx0.40"
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "title": "שימי לב",
+          "text": "הפלט עבר את המטרה: מ־3 הוא ירד אל 1.1, מתחת ל־2. גם שכבת הפלט וגם השכבה החבויה תיקנו באותו צעד."
+        },
+        {
+          "kind": "visual",
+          "block": {
+            "type": "process",
+            "static": true,
+            "title": "סיכום האלגוריתם",
+            "steps": [
+              {
+                "title": "מעבר קדימה."
+              },
+              {
+                "title": "$\\delta$ של השכבה האחרונה."
+              },
+              {
+                "title": "$\\delta$ של כל שכבה, מהסוף להתחלה."
+              },
+              {
+                "title": "גרדיאנטים, ועדכון של כל המשקלים יחד."
+              },
+              {
+                "title": "חוזרים עם הדוגמה הבאה."
+              }
+            ]
+          }
+        }
+      ],
+      "terms": [
+        {
+          "term": "מכפלה חיצונית",
+          "definition": "עמודה כפול שורה נותנת מטריצה. כך מתקבל הגרדיאנט: $[\\mathbf h^{(l-1)}]^T\\boldsymbol\\delta^{(l)}$."
+        }
+      ],
+      "check": {
+        "question": "$\\mathbf x=(2,1)$ ו־$\\boldsymbol\\delta^{(1)}=(3,0)$. מהי הנגזרת לפי $W^{(1)}_{21}$?",
+        "options": [
+          "3",
+          "6",
+          "0"
+        ],
+        "correctAnswer": 0,
+        "explanation": "$x_2\\cdot\\delta_1=1\\cdot3$."
+      }
+    },
+    {
+      "id": "cc-t7-exam",
+      "title": "שאלת מבחן: נוירון באזור V4",
+      "shortTitle": "תרגיל 2: מבחן 2023",
+      "slidePages": [
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "bottomLine": "הפלט הוא 6 הרץ, והרצוי 12. רק המשקלים של $h_1$ משתנים, כי $h_2$ **כבוי**.",
+      "figures": [
+        {
+          "src": "/images/compcog-t7/examnet.jpg",
+          "slide": 23,
+          "alt": "הרשת של שאלת המבחן עם המשקלים",
+          "caption": "שלושה צבעים נכנסים, שני נוירונים חבויים, קצב ירי אחד."
+        }
+      ],
+      "flow": [
+        {
+          "kind": "solve",
+          "title": "א. קצב הירי החזוי",
+          "source": "שקופית 23",
+          "own": true,
+          "text": "$\\mathbf x=(0.8,\\,0.5,\\,0.1)$, $\\mathbf W^{(1)}=\\begin{pmatrix}1&0\\\\-1&-1\\\\0&1\\end{pmatrix}$, $\\mathbf W^{(2)}=\\begin{pmatrix}20\\\\4\\end{pmatrix}$, ReLU.",
+          "answer": "6 הרץ",
+          "steps": [
+            {
+              "title": "השכבה החבויה",
+              "tex": "\\mathbf z^{(1)}=(0.8-0.5,\\;-0.5+0.1)=(0.3,\\,-0.4),\\qquad\\mathbf h^{(1)}=(0.3,\\,0)"
+            },
+            {
+              "title": "הפלט",
+              "tex": "y=0.3\\cdot20+0\\cdot4=6"
+            }
+          ]
+        },
+        {
+          "kind": "solve",
+          "title": "ב. צעד למידה אחד",
+          "source": "שקופית 24",
+          "own": true,
+          "text": "$y_0=12$, $\\eta=0.1$.",
+          "answer": "$\\mathbf W^{(1)}=\\begin{pmatrix}10.6&0\\\\5&-1\\\\1.2&1\\end{pmatrix}$, $\\mathbf W^{(2)}=\\begin{pmatrix}20.18\\\\4\\end{pmatrix}$.",
+          "steps": [
+            {
+              "title": "אות השגיאה בפלט",
+              "tex": "\\delta^{(2)}=(6-12)\\cdot1=-6"
+            },
+            {
+              "title": "אות השגיאה בשכבה החבויה",
+              "tex": "\\boldsymbol\\delta^{(1)}=-6\\cdot(20,\\,4)\\odot(1,\\,0)=(-120,\\,0)"
+            },
+            {
+              "title": "הגרדיאנטים",
+              "tex": [
+                "\\nabla_{\\mathbf W^{(2)}}\\mathcal E=\\begin{pmatrix}0.3\\\\0\\end{pmatrix}(-6)=\\begin{pmatrix}-1.8\\\\0\\end{pmatrix}",
+                "\\nabla_{\\mathbf W^{(1)}}\\mathcal E=\\begin{pmatrix}0.8\\\\0.5\\\\0.1\\end{pmatrix}(-120,\\,0)=\\begin{pmatrix}-96&0\\\\-60&0\\\\-12&0\\end{pmatrix}"
+              ]
+            },
+            {
+              "title": "העדכון",
+              "tex": [
+                "\\mathbf W^{(2)}=\\begin{pmatrix}20+0.18\\\\4\\end{pmatrix}",
+                "\\mathbf W^{(1)}=\\begin{pmatrix}1+9.6&0\\\\-1+6&-1\\\\0+1.2&1\\end{pmatrix}"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "note",
+          "title": "בדיקת שפיות",
+          "text": "עם המשקלים החדשים, אותו קלט נותן פלט של כ־224 הרץ. הכיוון נכון, אבל קצב הלמידה **גדול מדי** לרשת הזו. השאלה ביקשה רק את הצעד עצמו."
+        },
+        {
+          "kind": "solve",
+          "title": "ג. אותו קלט, עם tanh",
+          "source": "שקופית 25",
+          "own": true,
+          "text": "האקטיבציה tanh בשתי השכבות, והמשקלים המקוריים. $y_0=0.6$.",
+          "answer": "$\\mathcal E\\approx0.08$.",
+          "steps": [
+            {
+              "title": "השכבה החבויה",
+              "text": "כאן גם $h_2$ פעיל, עם ערך שלילי.",
+              "tex": "\\mathbf h^{(1)}=(\\tanh0.3,\\;\\tanh(-0.4))\\approx(0.291,\\,-0.380)"
+            },
+            {
+              "title": "הפלט",
+              "tex": "z\\approx20\\cdot0.291-4\\cdot0.380\\approx4.31,\\qquad y=\\tanh(4.31)\\approx0.9996"
+            },
+            {
+              "title": "השגיאה",
+              "tex": "\\tfrac12(0.9996-0.6)^2\\approx0.080"
+            }
+          ]
+        },
+        {
+          "kind": "visual",
+          "block": {
+            "type": "lab",
+            "widget": "backprop",
+            "title": "בדקי את עצמך",
+            "lead": "החליפי את האקטיבציה ל־tanh וראי איך גם הנוירון השני מתחיל ללמוד.",
+            "start": "exam"
+          }
+        }
+      ],
+      "pitfall": "ב־tanh הפלט תמיד בין $-1$ ל־1. רשת כזו לא יכולה לחזות 12 הרץ, ולכן בסעיף ג שינו את קצב הירי ל־0.6.",
+      "terms": [
+        {
+          "term": "צעד גדול מדי",
+          "definition": "גם כשהכיוון נכון, קצב למידה גדול מדי יכול להגדיל את השגיאה."
+        }
+      ],
+      "check": {
+        "question": "למה $\\mathbf W^{(2)}_{21}$ לא השתנה בסעיף ב?",
+        "options": [
+          "כי המשקל כבר אופטימלי",
+          "כי $\\delta^{(2)}=0$",
+          "כי $h_2=0$, והגרדיאנט הוא $h_2\\cdot\\delta$"
+        ],
+        "correctAnswer": 2,
+        "explanation": "המשקל לא תרם לפלט, ולכן לא קיבל אחריות."
+      }
+    },
+    {
+      "id": "cc-t7-cov",
+      "title": "מהי שונות משותפת?",
+      "shortTitle": "שונות משותפת",
+      "slidePages": [
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "bottomLine": "שונות משותפת מודדת אם שני משתנים **זזים יחד**. חיובית: עולים יחד. שלילית: אחד עולה והשני יורד. קרובה לאפס: אין קשר לינארי.",
+      "figures": [
+        {
+          "src": "/images/compcog-l8/cov.jpg",
+          "alt": "שלושה ענני נקודות",
+          "caption": "משמאל לימין: חיובית, קרובה לאפס, שלילית."
+        }
+      ],
+      "flow": [
+        {
+          "kind": "eq",
+          "title": "מהשונות לשונות המשותפת",
+          "rows": [
+            {
+              "tex": "Var(X)=\\mathbb E\\big[(X-\\mathbb E[X])(X-\\mathbb E[X])\\big]"
+            },
+            {
+              "tex": "Cov(X,Y)=\\mathbb E\\big[(X-\\mathbb E[X])(Y-\\mathbb E[Y])\\big]",
+              "note": "מחליפים גורם אחד"
+            }
+          ],
+          "tone": "key"
+        },
+        {
+          "kind": "eq",
+          "title": "אומדן ממדגם",
+          "rows": [
+            {
+              "tex": "Cov(X,Y)=\\frac1{N-1}\\sum_{\\mu=1}^N(x^\\mu-\\langle x\\rangle)(y^\\mu-\\langle y\\rangle)"
+            }
+          ],
+          "tone": "key"
+        },
+        {
+          "kind": "visual",
+          "block": {
+            "type": "lab",
+            "widget": "covariance",
+            "title": "עצבי את הענן",
+            "lead": "שני את המתאם, ועקבי אחרי שני המספרים שמחוץ לאלכסון."
+          }
+        }
+      ],
+      "terms": [
+        {
+          "term": "שונות משותפת (covariance)",
+          "definition": "$\\mathbb E[(X-\\mathbb E X)(Y-\\mathbb E Y)]$. השונות המשותפת של משתנה עם עצמו היא השונות שלו."
+        }
+      ],
+      "check": {
+        "question": "$Cov(X,Y)=0$. האם X ו־Y בהכרח בלתי תלויים?",
+        "options": [
+          "כן",
+          "לא, רק אין קשר לינארי",
+          "רק אם השונויות שוות"
+        ],
+        "correctAnswer": 1,
+        "explanation": "למשל $Y=X^2$ כש־X סימטרי סביב אפס."
+      }
+    },
+    {
+      "id": "cc-t7-matrix",
+      "title": "איך בונים את המטריצה?",
+      "shortTitle": "מטריצת שונות משותפת",
+      "slidePages": [
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "bottomLine": "ממרכזים כל עמודה, ואז $\\mathbf C=\\frac1{N-1}\\tilde{\\mathbf X}^T\\tilde{\\mathbf X}$. על האלכסון: השונויות.",
+      "flow": [
+        {
+          "kind": "visual",
+          "block": {
+            "type": "process",
+            "static": true,
+            "title": "שני צעדים",
+            "steps": [
+              {
+                "title": "מרכוז",
+                "description": "מחסירים מכל עמודה את הממוצע שלה."
+              },
+              {
+                "title": "כפל",
+                "description": "$\\tilde{\\mathbf X}^T\\tilde{\\mathbf X}$, וחלוקה ב־$N-1$."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "solve",
+          "title": "תרגיל",
+          "source": "שקופיות 34–35",
+          "own": true,
+          "text": "$\\mathbf X=\\begin{pmatrix}3&6\\\\9&1\\\\6&4\\\\2&5\\end{pmatrix}$. כמה דוגמאות? כמה משתנים? מהי מטריצת השונות המשותפת?",
+          "answer": "4 דוגמאות, 2 משתנים, $\\mathbf C\\approx\\begin{pmatrix}10&-6.33\\\\-6.33&4.67\\end{pmatrix}$.",
+          "steps": [
+            {
+              "title": "גודל",
+              "text": "כל שורה היא דוגמה, וכל עמודה היא משתנה."
+            },
+            {
+              "title": "הממוצעים",
+              "tex": "\\bar{\\mathbf x}=\\big(\\tfrac{20}4,\\,\\tfrac{16}4\\big)=(5,\\,4)"
+            },
+            {
+              "title": "מרכוז",
+              "text": "בדיקה: סכום כל עמודה הוא 0.",
+              "tex": "\\tilde{\\mathbf X}=\\begin{pmatrix}-2&2\\\\4&-3\\\\1&0\\\\-3&1\\end{pmatrix}"
+            },
+            {
+              "title": "האלכסון",
+              "tex": "\\tfrac{4+16+1+9}3=10,\\qquad\\tfrac{4+9+0+1}3=\\tfrac{14}3\\approx4.67"
+            },
+            {
+              "title": "מחוץ לאלכסון",
+              "tex": "\\tfrac{-4-12+0-3}3=-\\tfrac{19}3\\approx-6.33"
+            },
+            {
+              "title": "פירוש",
+              "text": "שלילי: כשהמשתנה הראשון גבוה, השני נוטה להיות נמוך."
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "table": {
+            "title": "הדוגמה מהשקופית: מי בשורה ומי בעמודה?",
+            "columns": [
+              "גיל",
+              "משקל",
+              "גובה"
+            ],
+            "rows": [
+              [
+                "18",
+                "70",
+                "168"
+              ],
+              [
+                "73",
+                "52",
+                "153"
+              ],
+              [
+                "56",
+                "100",
+                "185"
+              ],
+              [
+                "24",
+                "85",
+                "177"
+              ]
+            ],
+            "caption": "כל שורה היא נבדק. מטריצת השונות המשותפת תהיה בגודל 3 על 3."
+          }
+        }
+      ],
+      "pitfall": "$\\tilde{\\mathbf X}^T\\tilde{\\mathbf X}$ נותן מטריצה של **משתנים על משתנים**. הסדר ההפוך נותן דוגמאות על דוגמאות.",
+      "terms": [
+        {
+          "term": "מטריצת שונות־שונות משותפת",
+          "definition": "$C_{ij}=Cov(X_i,X_j)$. סימטרית, והשונויות על האלכסון."
+        },
+        {
+          "term": "מרכוז",
+          "definition": "החסרת הממוצע של כל עמודה, כך שהממוצע החדש הוא 0."
+        }
+      ],
+      "check": {
+        "question": "יש 200 נבדקים ו־6 משתנים. מה גודל המטריצה?",
+        "options": [
+          "$6\\times6$",
+          "$200\\times200$",
+          "$200\\times6$"
+        ],
+        "correctAnswer": 0,
+        "explanation": "שורה ועמודה לכל משתנה."
+      }
+    }
+  ],
+  "concepts": [
+    {
+      "term": "הפשרה של העומק (trade-off)",
+      "definition": "יותר שכבות נותנות יותר יכולת, במחיר חישוב יקר יותר וסיכון גדול יותר להתאמת יתר."
+    },
+    {
+      "term": "feed forward",
+      "definition": "חישוב הפלט מהקלט, שכבה אחרי שכבה."
+    },
+    {
+      "term": "נוירון כבוי",
+      "definition": "נוירון ReLU עם $z<0$: הפלט שלו 0, והנגזרת שלו 0."
+    },
+    {
+      "term": "החלק המשותף",
+      "definition": "$\\delta$ של השכבה הבאה. כל המשקלים שלפניה משתמשים בו."
+    },
+    {
+      "term": "מכפלה חיצונית",
+      "definition": "עמודה כפול שורה נותנת מטריצה. כך מתקבל הגרדיאנט: $[\\mathbf h^{(l-1)}]^T\\boldsymbol\\delta^{(l)}$."
+    },
+    {
+      "term": "צעד גדול מדי",
+      "definition": "גם כשהכיוון נכון, קצב למידה גדול מדי יכול להגדיל את השגיאה."
+    },
+    {
+      "term": "שונות משותפת (covariance)",
+      "definition": "$\\mathbb E[(X-\\mathbb E X)(Y-\\mathbb E Y)]$. השונות המשותפת של משתנה עם עצמו היא השונות שלו."
+    },
+    {
+      "term": "מטריצת שונות־שונות משותפת",
+      "definition": "$C_{ij}=Cov(X_i,X_j)$. סימטרית, והשונויות על האלכסון."
+    },
+    {
+      "term": "מרכוז",
+      "definition": "החסרת הממוצע של כל עמודה, כך שהממוצע החדש הוא 0."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "compcog-t07-q1",
+      "type": "single",
+      "question": "$\\mathbf h^{(1)}=(2,1)$, $\\delta^{(2)}=-1$, $\\eta=0.1$. בכמה משתנה $W^{(2)}_{11}$?",
+      "options": [
+        "$-0.2$",
+        "$-2$",
+        "$+0.2$"
+      ],
+      "correctAnswers": [
+        2
+      ],
+      "explanation": "הגרדיאנט $2\\cdot(-1)=-2$, והצעד נגדו.",
+      "source": "תרגול 7, שקופיות 17–19"
+    },
+    {
+      "id": "compcog-t07-q2",
+      "type": "single",
+      "question": "$\\delta^{(2)}=2$, $\\mathbf W^{(2)}=(1,-3)^T$, $\\mathbf z^{(1)}=(4,\\,0.5)$, ReLU. מהו $\\boldsymbol\\delta^{(1)}$?",
+      "options": [
+        "$(2,\\,0)$",
+        "$(2,\\,-6)$",
+        "$(8,\\,-3)$"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "explanation": "שני הנוירונים פעילים, ולכן שתי הנגזרות 1.",
+      "source": "תרגול 7, שקופיות 15–16"
+    },
+    {
+      "id": "compcog-t07-q3",
+      "type": "single",
+      "question": "אותה שאלה, אבל $\\mathbf z^{(1)}=(4,-0.5)$:",
+      "options": [
+        "$(2,\\,-6)$",
+        "$(0,\\,-6)$",
+        "$(2,\\,0)$"
+      ],
+      "correctAnswers": [
+        2
+      ],
+      "explanation": "הנוירון השני כבוי.",
+      "source": "תרגול 7, שקופיות 16"
+    },
+    {
+      "id": "compcog-t07-q4",
+      "type": "single",
+      "question": "מה הקשר בין שונות לשונות משותפת?",
+      "options": [
+        "השונות היא השונות המשותפת של משתנה עם עצמו",
+        "השונות היא השורש של השונות המשותפת",
+        "אין קשר"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "explanation": "$Cov(X,X)=Var(X)$.",
+      "source": "תרגול 7, שקופיות 29, 33"
+    },
+    {
+      "id": "compcog-t07-q5",
+      "type": "single",
+      "question": "המשתנים הממורכזים הם $(-1,0,1)$ ו־$(-2,0,2)$. מהי השונות המשותפת, עם $N-1$?",
+      "options": [
+        "4",
+        "2",
+        "1.33"
+      ],
+      "correctAnswers": [
+        1
+      ],
+      "explanation": "$\\frac{2+0+2}2=2$.",
+      "source": "תרגול 7, שקופיות 32–33"
+    },
+    {
+      "id": "compcog-t07-q6",
+      "type": "single",
+      "question": "מהי $g'(z)$ של tanh כשהפלט הוא 0?",
+      "options": [
+        "1",
+        "0",
+        "0.25"
+      ],
+      "correctAnswers": [
+        0
+      ],
+      "explanation": "$1-0^2=1$.",
+      "source": "תרגול 7, שקופיות 4"
+    }
+  ],
+  "layout": "v2",
+  "title": "תרגול 7 — היזון לאחור ושונות משותפת",
+  "shortTitle": "תרגילי היזון לאחור",
+  "duration": null,
+  "description": "צעד אימון מלא במספרים, שאלת מבחן פתורה על נוירון ב־V4, והכנה ל־PCA.",
+  "sources": [
+    "מצגת תרגול 7, מבוא לחישוביות וקוגניציה. הפתרונות שאינם במצגת חושבו ונבדקו לאתר."
+  ]
+}

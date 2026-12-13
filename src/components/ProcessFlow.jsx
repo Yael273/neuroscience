@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { ArrowLeft, BookOpen, Check, CircleHelp, FileText, Flag } from "lucide-react";
 import "../styles/process-flow.css";
-import { isolateLtr } from "../utils/bidi";
+import { Rich } from "./labKit";
 
 const icons = [BookOpen, FileText, CircleHelp, Flag];
 
@@ -22,13 +22,13 @@ export default function ProcessFlow({ block }) {
   if (block?.static) {
     return (
       <section className="process-flow process-flow--static" dir="rtl" aria-label={block?.title || "שלבי הפתרון"}>
-        <h4 className="process-flow-title">{isolateLtr(block?.title || "שלבי הפתרון")}</h4>
+        <h4 className="process-flow-title"><Rich text={block?.title || "שלבי הפתרון"} /></h4>
         <ol className="process-flow-list">
           {steps.map((step, index) => (
             <li key={index}>
-              <strong>{isolateLtr(step.title || `שלב ${index + 1}`)}</strong>
+              <strong><Rich text={step.title || `שלב ${index + 1}`} /></strong>
               {(step.description || step.text) && (step.description || step.text) !== step.title && (
-                <span>{isolateLtr(step.description || step.text)}</span>
+                <span><Rich text={step.description || step.text} /></span>
               )}
             </li>
           ))}

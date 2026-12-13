@@ -24,7 +24,7 @@ export function lessonTopics(lesson) {
   });
 }
 
-const plain = (text) => String(text).toLowerCase().replace(/[\u2066-\u2069*]/g, "").replace(/[־–—]/g, "-");
+const plain = (text) => String(text).replace(/\$[^$]*\$/g, " ").toLowerCase().replace(/[\u2066-\u2069*]/g, "").replace(/[־–—]/g, "-");
 const count = (text, word) => text.split(word).length - 1;
 const wordsOf = (text) => plain(text).match(/[a-zא-ת][a-zא-ת0-9׳״'"]{2,}/g) || [];
 
