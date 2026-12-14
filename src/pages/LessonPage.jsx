@@ -55,6 +55,7 @@ import brainImaging5 from "../data/lessons/brain-imaging-lecture05.json";
 import brainImaging6 from "../data/lessons/brain-imaging-lecture06.json";
 import brainImaging7 from "../data/lessons/brain-imaging-lecture07.json";
 import brainImaging8 from "../data/lessons/brain-imaging-lecture08.json";
+import brainImagingExam from "../data/lessons/brain-imaging-exam-practice.json";
 import geneticsTutorial4 from "../data/lessons/genetics-tutorial04.json";
 import geneticsStudyGuide from "../data/lessons/genetics-study-guide-site-ready.json";
 import geneticsLecture05 from "../data/lessons/genetics-lecture05.json";
@@ -126,6 +127,7 @@ const lessonMap = {
   [brainImaging6.id]: brainImaging6,
   [brainImaging7.id]: brainImaging7,
   [brainImaging8.id]: brainImaging8,
+  [brainImagingExam.id]: brainImagingExam,
   [geneticsTutorial4.id]: geneticsTutorial4,
   [geneticsStudyGuide.id]: geneticsStudyGuide,
   [geneticsLecture05.id]: geneticsLecture05,

@@ -2,6 +2,7 @@ import React from "react";
 import { Rich } from "./labKit";
 import * as Physics from "./ImagingPhysicsLab";
 import * as Fmri from "./ImagingFmriLab";
+import * as Paper from "./ImagingPaperLab";
 import "../styles/genetics-lab.css";
 import "../styles/imaging-lab.css";
 
@@ -14,7 +15,10 @@ export const IMAGING_WIDGETS = {
   freqphase: Physics.FreqPhase, fourier: Physics.Fourier, kspace: Physics.KSpace, spinecho: Physics.SpinEcho,
   methodsmap: Fmri.MethodsMap, signalsum: Fmri.SignalSum, bold: Fmri.Bold, hrfphases: Fmri.HrfPhases, hrfsum: Fmri.HrfSum,
   voxel: Fmri.Voxel, design: Fmri.Design, motion: Fmri.Motion, slicetiming: Fmri.SliceTiming, filter: Fmri.Filter,
-  smooth: Fmri.Smooth, glm: Fmri.Glm, ttest: Fmri.TTest, multcomp: Fmri.MultComp
+  smooth: Fmri.Smooth, glm: Fmri.Glm, ttest: Fmri.TTest, multcomp: Fmri.MultComp,
+  // Schwarzlose, Baker & Kanwisher (2005), the paper the practice lesson is built on
+  fpCourses: Paper.Courses, fpPartial: Paper.Partial, fpStar: Paper.Star,
+  fpIndep: Paper.Independent, fpPlanned: Paper.Planned, fpRuns: Paper.Runs
 };
 
 export default function ImagingLab({ block }) {

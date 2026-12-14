@@ -76,7 +76,9 @@ export default function SyllabusPage({ subject, onLessonOpen, studyProgress, act
                             <group.Icon size={20} aria-hidden="true" color={subject.color || '#287b64'} />
                             <h3 style={{ fontSize: 20, margin: 0, fontWeight: 750 }}>{group.title}</h3>
                             <span style={{ marginInlineStart: 'auto', fontSize: 13, color: '#82968b' }}>
-                                {group.chapters.length} {group.id === 'lectures' ? 'הרצאות' : group.id === 'tutorials' ? 'תרגולים' : 'פרקים'}
+                                {group.chapters.length === 1
+                                    ? (group.id === 'lectures' ? 'הרצאה אחת' : group.id === 'tutorials' ? 'תרגול אחד' : 'פרק אחד')
+                                    : `${group.chapters.length} ${group.id === 'lectures' ? 'הרצאות' : group.id === 'tutorials' ? 'תרגולים' : 'פרקים'}`}
                             </span>
                         </div>
                     )}
