@@ -7,7 +7,6 @@ import ConceptQuiz from "../components/ConceptQuiz";
 import neuroLesson2 from "../data/lessons/neuro-lesson02.json";
 import InteractiveSummary from "../components/InteractiveSummary";
 import LessonSummaryV2 from "../components/LessonSummaryV2";
-import neuropathologyIntro from "../data/lessons/neuropathology-lecture01.json";
 import geneticsLecture from '../data/lessons/genetics-lecture01.json';
 import geneticsTutorial from "../data/lessons/genetics-tutorial01.json";
 import molecularLecture from "../data/lessons/molecular-neurobiology-lecture01.json";
@@ -79,7 +78,6 @@ const lessonMap = {
   [compLecture.id]: compLecture,
   [compTutorial.id]: compTutorial,
   [neuroLesson2.id]: neuroLesson2,
-  [neuropathologyIntro.id]: neuropathologyIntro,
   [geneticsLecture.id]: geneticsLecture,
   [geneticsTutorial.id]: geneticsTutorial,
   [molecularLecture.id]: molecularLecture,

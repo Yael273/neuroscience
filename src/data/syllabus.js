@@ -10,7 +10,6 @@ import molecularLecture2 from "./lessons/molecular-neurobiology-lecture02.json";
 import brainImagingLesson from "./lessons/brain-imaging-lesson01.json";
 import brainImagingLesson2 from "./lessons/brain-imaging-lesson02.json";
 import consciousnessLesson from "./lessons/consciousness-lesson01.json";
-import neuropathologyLesson from "./lessons/neuropathology-lecture01.json";
 import appliedGenetics from "./lessons/applied-genetics-lecture01.json";
 import molecularLecture03 from "./lessons/molecular-neurobiology-lecture03.json";
 import buddhismLecture01 from "./lessons/buddhism-philosophy-lecture01.json";
@@ -321,24 +320,6 @@ export const subjects = [
         topics: compTutorial08.sections.map(section => section.title),
       },
     ]
-  },
-  {
-    id: "neuropathology",
-    name: "נוירופתולוגיה",
-    symbol: "🧬",
-    color: "#a65b92",
-    soft: "#f7edf4",
-    subtitle: "פתולוגיות של המערכת המוטורית והזדקנות",
-    search: "חיפוש בנוירופתולוגיה",
-    chapters: [{
-      id: "np-motor-introduction",
-      name: "מבוא לבקרה מוטורית",
-      description: "הרצאה 1: בקרה מוטורית כבסיס להבנת פתולוגיות",
-      lessonIds: ["neuropathology-motor-intro-01"],
-      lessons: 1,
-      duration: 0,
-      topics: ["מבוא לבקרה מוטורית ולנוירופתולוגיה"]
-    }]
   },
   {
     id: 'genetics',
