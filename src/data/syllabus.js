@@ -59,7 +59,10 @@ import geneticsLecture05 from "./lessons/genetics-lecture05.json";
 import geneticsLecture06 from "./lessons/genetics-lecture06.json";
 import geneticsTutorial05 from "./lessons/genetics-tutorial05.json";
 import geneticsTutorial06 from "./lessons/genetics-tutorial06.json";
+import geneticsLecture07 from "./lessons/genetics-lecture07.json";
+import geneticsTutorial07 from "./lessons/genetics-tutorial07.json";
 import appliedGeneticsLecture04 from "./lessons/applied-genetics-lecture04.json";
+import appliedGeneticsLecture05 from "./lessons/applied-genetics-lecture05.json";
 import appliedGeneticsTutorial02 from "./lessons/applied-genetics-tutorial02.json";
 import appliedGeneticsTutorial03 from "./lessons/applied-genetics-tutorial03.json";
 
@@ -430,6 +433,16 @@ export const subjects = [
       topics: geneticsLecture06.sections.map(section => section.title)
     },
     {
+      id: "genetics-lecture-7",
+      group: "lectures",
+      name: "הרצאה 7 — תאחיזה ורקומבינציה",
+      description: geneticsLecture07.description,
+      lessonIds: [geneticsLecture07.id],
+      lessons: 1,
+      duration: geneticsLecture07.duration?.estimatedStudyMinutes ?? null,
+      topics: geneticsLecture07.sections.map(section => section.shortTitle || section.title)
+    },
+    {
       id: "genetics-tutorial-5",
       group: "tutorials",
       name: "תרגול 5 — אפקט אימהי והורשה ציטופלסמטית",
@@ -448,6 +461,16 @@ export const subjects = [
       lessons: 1,
       duration: geneticsTutorial06.duration?.estimatedStudyMinutes ?? null,
       topics: geneticsTutorial06.sections.map(section => section.title)
+    },
+    {
+      id: "genetics-tutorial-7",
+      group: "tutorials",
+      name: "תרגול 7 — רקומבינציה",
+      description: geneticsTutorial07.description,
+      lessonIds: [geneticsTutorial07.id],
+      lessons: 1,
+      duration: geneticsTutorial07.duration?.estimatedStudyMinutes ?? null,
+      topics: geneticsTutorial07.sections.map(section => section.shortTitle || section.title)
     },
     ]
   },
@@ -693,6 +716,16 @@ export const subjects = [
         lessons: 1,
         duration: appliedGeneticsLecture04.duration?.estimatedStudyMinutes ?? null,
         topics: appliedGeneticsLecture04.sections.map(section => section.title)
+      },
+      {
+        id: "applied-genetics-lecture-5",
+        group: "lectures",
+        name: "הרצאה 5 — מיפוי גנטי, ציון LOD ובחירה בעזרת סמנים",
+        description: appliedGeneticsLecture05.description,
+        lessonIds: [appliedGeneticsLecture05.id],
+        lessons: 1,
+        duration: appliedGeneticsLecture05.duration?.estimatedStudyMinutes ?? null,
+        topics: appliedGeneticsLecture05.sections.map(section => section.shortTitle || section.title)
       },
       {
         id: "applied-genetics-chapter-tutorial-01",

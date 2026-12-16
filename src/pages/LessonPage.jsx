@@ -63,7 +63,10 @@ import geneticsLecture05 from "../data/lessons/genetics-lecture05.json";
 import geneticsLecture06 from "../data/lessons/genetics-lecture06.json";
 import geneticsTutorial05 from "../data/lessons/genetics-tutorial05.json";
 import geneticsTutorial06 from "../data/lessons/genetics-tutorial06.json";
+import geneticsLecture07 from "../data/lessons/genetics-lecture07.json";
+import geneticsTutorial07 from "../data/lessons/genetics-tutorial07.json";
 import appliedGeneticsLecture04 from "../data/lessons/applied-genetics-lecture04.json";
+import appliedGeneticsLecture05 from "../data/lessons/applied-genetics-lecture05.json";
 import appliedGeneticsTutorial02 from "../data/lessons/applied-genetics-tutorial02.json";
 import appliedGeneticsTutorial03 from "../data/lessons/applied-genetics-tutorial03.json";
 
@@ -136,7 +139,10 @@ const lessonMap = {
   [geneticsLecture06.id]: geneticsLecture06,
   [geneticsTutorial05.id]: geneticsTutorial05,
   [geneticsTutorial06.id]: geneticsTutorial06,
+  [geneticsLecture07.id]: geneticsLecture07,
+  [geneticsTutorial07.id]: geneticsTutorial07,
   [appliedGeneticsLecture04.id]: appliedGeneticsLecture04,
+  [appliedGeneticsLecture05.id]: appliedGeneticsLecture05,
   [appliedGeneticsTutorial02.id]: appliedGeneticsTutorial02,
   [appliedGeneticsTutorial03.id]: appliedGeneticsTutorial03,
 };
