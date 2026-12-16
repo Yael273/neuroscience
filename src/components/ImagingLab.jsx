@@ -3,6 +3,7 @@ import { Rich } from "./labKit";
 import * as Physics from "./ImagingPhysicsLab";
 import * as Fmri from "./ImagingFmriLab";
 import * as Paper from "./ImagingPaperLab";
+import * as Clin from "./ImagingClinicalLab";
 import "../styles/genetics-lab.css";
 import "../styles/imaging-lab.css";
 
@@ -18,7 +19,9 @@ export const IMAGING_WIDGETS = {
   smooth: Fmri.Smooth, glm: Fmri.Glm, ttest: Fmri.TTest, multcomp: Fmri.MultComp,
   // Schwarzlose, Baker & Kanwisher (2005), the paper the practice lesson is built on
   fpCourses: Paper.Courses, fpPartial: Paper.Partial, fpStar: Paper.Star,
-  fpIndep: Paper.Independent, fpPlanned: Paper.Planned, fpRuns: Paper.Runs
+  fpIndep: Paper.Independent, fpPlanned: Paper.Planned, fpRuns: Paper.Runs,
+  // Lecture 9: display conventions, clinical sequences and magnet safety
+  l9Flip: Clin.Flip, l9Clin: Clin.Clinical, l9Fringe: Clin.Fringe
 };
 
 export default function ImagingLab({ block }) {
