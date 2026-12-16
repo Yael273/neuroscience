@@ -2,6 +2,7 @@ import React from "react";
 import { Rich } from "./labKit";
 import * as Markers from "./AppliedMarkersLab";
 import * as Pop from "./AppliedPopulationLab";
+import * as Map5 from "./AppliedMappingLab";
 import "../styles/genetics-lab.css";
 import "../styles/imaging-lab.css";
 import "../styles/applied-lab.css";
@@ -14,7 +15,8 @@ export const APPLIED_WIDGETS = {
   rflp: Markers.Rflp, rapd: Markers.Rapd, ssr: Markers.Ssr, ssrfind: Markers.SsrFind, unequal: Markers.Unequal,
   parentage: Markers.Parentage, bands: Markers.Bands, aflp: Markers.Aflp, sbs: Markers.Sbs,
   genediv: Pop.GeneDiv, forces: Pop.Forces, heritability: Pop.Heritability, ld: Pop.Ld, infofamily: Pop.InfoFamily,
-  matchprob: Pop.MatchProb, gwas: Pop.Gwas, mappop: Pop.MapPop, ilbins: Pop.IlBins
+  matchprob: Pop.MatchProb, gwas: Pop.Gwas, mappop: Pop.MapPop, ilbins: Pop.IlBins,
+  lod: Map5.Lod, lodgroups: Map5.Groups, backcross: Map5.Backcross
 };
 
 export default function AppliedLab({ block }) {

@@ -1,5 +1,6 @@
 import React, { useMemo, useState } from "react";
 import "../styles/genetics-lab.css";
+import * as Link from "./GeneticsLinkageLab";
 
 // Interactive genetics models ("labs") for the v2 lesson layout.
 // A section opts in with  visual: { type: "lab", widget: "<name>", title, lead, ...props }.
@@ -885,7 +886,8 @@ function ChiSquare({ rows = ["שורה 1", "שורה 2"], cols = ["עמודה 1"
 const WIDGETS = {
   dihybrid: Dihybrid, punnett: Punnett, sexcross: SexCross, generations: Generations, cms: Cms,
   heteroplasmy: Heteroplasmy, plastids: Plastids, nondisjunction: Nondisjunction,
-  sexdetermination: SexDetermination, mosaic: Mosaic, bombay: Bombay, chisquare: ChiSquare
+  sexdetermination: SexDetermination, mosaic: Mosaic, bombay: Bombay, chisquare: ChiSquare,
+  testcross: Link.Testcross, rf: Link.Rf, chiasma: Link.Chiasma
 };
 
 export default function GeneticsLab({ block }) {
