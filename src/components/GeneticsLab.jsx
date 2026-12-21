@@ -2,6 +2,7 @@ import React, { useMemo, useState } from "react";
 import "../styles/genetics-lab.css";
 import * as Link from "./GeneticsLinkageLab";
 
+import { MAP_WIDGETS } from "./GeneticsMapLab";
 // Interactive genetics models ("labs") for the v2 lesson layout.
 // A section opts in with  visual: { type: "lab", widget: "<name>", title, lead, ...props }.
 // Each widget is a small working model the student changes and watches respond,
@@ -887,7 +888,8 @@ const WIDGETS = {
   dihybrid: Dihybrid, punnett: Punnett, sexcross: SexCross, generations: Generations, cms: Cms,
   heteroplasmy: Heteroplasmy, plastids: Plastids, nondisjunction: Nondisjunction,
   sexdetermination: SexDetermination, mosaic: Mosaic, bombay: Bombay, chisquare: ChiSquare,
-  testcross: Link.Testcross, rf: Link.Rf, chiasma: Link.Chiasma
+  testcross: Link.Testcross, rf: Link.Rf, chiasma: Link.Chiasma,
+  ...MAP_WIDGETS
 };
 
 export default function GeneticsLab({ block }) {
