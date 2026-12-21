@@ -3,6 +3,7 @@ import { assetUrl } from "../utils/assetUrl";
 import { Rich, Seg, Note } from "./labKit";
 import "../styles/genetics-lab.css";
 import "../styles/neuro-lab.css";
+import { CORTEX_WIDGETS } from "./NeuroCortexLab";
 
 /*
  * Interactive models for the functional-neuroanatomy lessons.
@@ -557,7 +558,8 @@ function Quiz({ choices: shared = [], items = [] }) {
 /* ---------------------------------------------------------------- entry */
 
 export const NEURO_WIDGETS = {
-  lesion: Lesion, hematoma: Hematoma, csf: Csf, neuraltube: NeuralTube, vesicles: Vesicles, msp: Msp, quiz: Quiz
+  lesion: Lesion, hematoma: Hematoma, csf: Csf, neuraltube: NeuralTube, vesicles: Vesicles, msp: Msp, quiz: Quiz,
+  ...CORTEX_WIDGETS
 };
 
 export default function NeuroLab({ block }) {

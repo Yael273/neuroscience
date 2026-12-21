@@ -50,6 +50,7 @@ import geneticsLecture03 from "../data/lessons/genetics-lecture03.json";
 import geneticsLecture04 from "../data/lessons/genetics-lecture04.json";
 import neuroLesson04 from "../data/lessons/neuro-lesson04.json";
 import neuroLesson05 from "../data/lessons/neuro-lesson05.json";
+import neuroLesson06 from "../data/lessons/neuro-lesson06.json";
 import neuro4Practice from "../data/lessons/neuro4-interactive-practice.json";
 import brainImaging5 from "../data/lessons/brain-imaging-lecture05.json";
 import brainImaging6 from "../data/lessons/brain-imaging-lecture06.json";
@@ -65,6 +66,8 @@ import geneticsTutorial05 from "../data/lessons/genetics-tutorial05.json";
 import geneticsTutorial06 from "../data/lessons/genetics-tutorial06.json";
 import geneticsLecture07 from "../data/lessons/genetics-lecture07.json";
 import geneticsTutorial07 from "../data/lessons/genetics-tutorial07.json";
+import geneticsLecture08 from "../data/lessons/genetics-lecture08.json";
+import geneticsTutorial08 from "../data/lessons/genetics-tutorial08.json";
 import appliedGeneticsLecture04 from "../data/lessons/applied-genetics-lecture04.json";
 import appliedGeneticsLecture05 from "../data/lessons/applied-genetics-lecture05.json";
 import appliedGeneticsTutorial02 from "../data/lessons/applied-genetics-tutorial02.json";
@@ -126,6 +129,7 @@ const lessonMap = {
   [geneticsLecture04.id]: geneticsLecture04,
   [neuroLesson04.id]: neuroLesson04,
   [neuroLesson05.id]: neuroLesson05,
+  [neuroLesson06.id]: neuroLesson06,
   [neuro4Practice.id]: neuro4Practice,
   [brainImaging5.id]: brainImaging5,
   [brainImaging6.id]: brainImaging6,
@@ -141,6 +145,8 @@ const lessonMap = {
   [geneticsTutorial06.id]: geneticsTutorial06,
   [geneticsLecture07.id]: geneticsLecture07,
   [geneticsTutorial07.id]: geneticsTutorial07,
+  [geneticsLecture08.id]: geneticsLecture08,
+  [geneticsTutorial08.id]: geneticsTutorial08,
   [appliedGeneticsLecture04.id]: appliedGeneticsLecture04,
   [appliedGeneticsLecture05.id]: appliedGeneticsLecture05,
   [appliedGeneticsTutorial02.id]: appliedGeneticsTutorial02,

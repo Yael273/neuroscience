@@ -46,6 +46,7 @@ import geneticsLecture03 from "./lessons/genetics-lecture03.json";
 import geneticsLecture04 from "./lessons/genetics-lecture04.json";
 import neuroLesson04 from "./lessons/neuro-lesson04.json";
 import neuroLesson05 from "./lessons/neuro-lesson05.json";
+import neuroLesson06 from "./lessons/neuro-lesson06.json";
 import neuro4Practice from "./lessons/neuro4-interactive-practice.json";
 import brainImaging5 from "./lessons/brain-imaging-lecture05.json";
 import brainImaging6 from "./lessons/brain-imaging-lecture06.json";
@@ -61,6 +62,8 @@ import geneticsTutorial05 from "./lessons/genetics-tutorial05.json";
 import geneticsTutorial06 from "./lessons/genetics-tutorial06.json";
 import geneticsLecture07 from "./lessons/genetics-lecture07.json";
 import geneticsTutorial07 from "./lessons/genetics-tutorial07.json";
+import geneticsLecture08 from "./lessons/genetics-lecture08.json";
+import geneticsTutorial08 from "./lessons/genetics-tutorial08.json";
 import appliedGeneticsLecture04 from "./lessons/applied-genetics-lecture04.json";
 import appliedGeneticsLecture05 from "./lessons/applied-genetics-lecture05.json";
 import appliedGeneticsTutorial02 from "./lessons/applied-genetics-tutorial02.json";
@@ -129,6 +132,16 @@ export const subjects = [
         lessons: 1,
         duration: neuroLesson05.duration.estimatedStudyMinutes,
         topics: neuroLesson05.sections.map(section => section.title),
+      },
+      {
+        id: "neuro-lecture06-chapter",
+        group: "lectures",
+        name: "שיעור 6 — קורטקס צרברלי וחומר לבן",
+        description: neuroLesson06.description,
+        lessonIds: [neuroLesson06.id],
+        lessons: 1,
+        duration: neuroLesson06.duration.estimatedStudyMinutes,
+        topics: neuroLesson06.sections.map(section => section.shortTitle || section.title),
       },
       {
         id: "neuro4-practice-chapter",
@@ -443,6 +456,16 @@ export const subjects = [
       topics: geneticsLecture07.sections.map(section => section.shortTitle || section.title)
     },
     {
+      id: "genetics-lecture-8",
+      group: "lectures",
+      name: "הרצאה 8 — רקומבינציה ומיפוי גנים",
+      description: geneticsLecture08.description,
+      lessonIds: [geneticsLecture08.id],
+      lessons: 1,
+      duration: geneticsLecture08.duration?.estimatedStudyMinutes ?? null,
+      topics: geneticsLecture08.sections.map(section => section.shortTitle || section.title)
+    },
+    {
       id: "genetics-tutorial-5",
       group: "tutorials",
       name: "תרגול 5 — אפקט אימהי והורשה ציטופלסמטית",
@@ -471,6 +494,16 @@ export const subjects = [
       lessons: 1,
       duration: geneticsTutorial07.duration?.estimatedStudyMinutes ?? null,
       topics: geneticsTutorial07.sections.map(section => section.shortTitle || section.title)
+    },
+    {
+      id: "genetics-tutorial-8",
+      group: "tutorials",
+      name: "תרגול 8 — מיפוי גנים",
+      description: geneticsTutorial08.description,
+      lessonIds: [geneticsTutorial08.id],
+      lessons: 1,
+      duration: geneticsTutorial08.duration?.estimatedStudyMinutes ?? null,
+      topics: geneticsTutorial08.sections.map(section => section.shortTitle || section.title)
     },
     ]
   },
