@@ -48,6 +48,7 @@ import neuroLesson04 from "./lessons/neuro-lesson04.json";
 import neuroLesson05 from "./lessons/neuro-lesson05.json";
 import neuroLesson06 from "./lessons/neuro-lesson06.json";
 import neuroAmputationExam from "./lessons/neuro-amputation-exam.json";
+import neuroCompletion from "./lessons/neuro-completion.json";
 import neuro4Practice from "./lessons/neuro4-interactive-practice.json";
 import brainImaging5 from "./lessons/brain-imaging-lecture05.json";
 import brainImaging6 from "./lessons/brain-imaging-lecture06.json";
@@ -153,6 +154,16 @@ export const subjects = [
         lessons: 1,
         duration: null,
         topics: neuro4Practice.sections.map(section => section.title),
+      },
+      {
+        id: "neuro-completion-chapter",
+        group: "tutorials",
+        name: neuroCompletion.title,
+        description: neuroCompletion.description,
+        lessonIds: [neuroCompletion.id],
+        lessons: 1,
+        duration: neuroCompletion.duration.estimatedStudyMinutes,
+        topics: neuroCompletion.sections.map(section => section.shortTitle || section.title),
       },
       {
         id: "neuro-amputation-exam-chapter",
