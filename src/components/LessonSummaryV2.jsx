@@ -5,6 +5,7 @@ import {
 import ProcessFlow from "./ProcessFlow";
 import GeneticsLab from "./GeneticsLab";
 import NeuroLab, { NEURO_WIDGETS } from "./NeuroLab";
+import BrainLocator from "./BrainLocator";
 import ImagingLab, { IMAGING_WIDGETS } from "./ImagingLab";
 import AppliedLab, { APPLIED_WIDGETS } from "./AppliedLab";
 import CompLab, { COMP_WIDGETS } from "./CompLab";
@@ -291,6 +292,8 @@ export default function LessonSummaryV2({
                   <p><Rich text={section.bottomLine} /></p>
                 </div>
               )}
+
+              {section.locator && <BrainLocator regions={section.locator} />}
 
               {section.figures?.length > 0 && <Figures items={section.figures} onOpen={setOpenSlide} />}
 
