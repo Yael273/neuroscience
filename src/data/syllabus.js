@@ -39,6 +39,7 @@ import compTutorial08 from "./lessons/compcog-tutorial08.json";
 import consciousnessLesson03 from "./lessons/consciousness-lesson03.json";
 import brainImagingLesson04 from "./lessons/brain-imaging-lesson04.json";
 import molecularLecture04 from "./lessons/molecular-neurobiology-lecture04.json";
+import molecularLecture05 from "./lessons/molecular-neurobiology-lecture05.json";
 import appliedGeneticsTutorial01 from "./lessons/applied-genetics-tutorial01.json";
 import geneticsTutorial03 from "./lessons/genetics-tutorial03.json";
 import appliedGeneticsLecture03 from "./lessons/applied-genetics-lecture03.json";
@@ -574,6 +575,15 @@ export const subjects = [
         duration: null,
         lessonIds: [molecularLecture04.id],
         topics: molecularLecture04.sections.map(section => section.shortTitle || section.title)
+      },
+      {
+        id: "molecular-neurobiology-chapter-05",
+        name: "הרצאה 5 — המערכת הנוירו-אנדוקרינית-אימונית",
+        description: "סטרס וציר ה-HPA, חיסון מולד ונרכש, תגובת החום והפרוסטגלנדינים, עצבוב איברי הלימפה, סטרואידים ומחלות אוטואימוניות",
+        lessons: 1,
+        duration: null,
+        lessonIds: [molecularLecture05.id],
+        topics: molecularLecture05.sections.map(section => section.shortTitle || section.title)
       },
     ]
   },

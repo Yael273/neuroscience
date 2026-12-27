@@ -7,6 +7,7 @@ import { CORTEX_WIDGETS } from "./NeuroCortexLab";
 import { AMP_WIDGETS } from "./NeuroAmputationLab";
 import { BASICS_WIDGETS } from "./NeuroBasicsLab";
 import { BRIDGE_WIDGETS } from "./NeuroBridgeLab";
+import { IMMUNE_WIDGETS } from "./NeuroImmuneLab";
 
 /*
  * Interactive models for the functional-neuroanatomy lessons.
@@ -562,7 +563,7 @@ function Quiz({ choices: shared = [], items = [] }) {
 
 export const NEURO_WIDGETS = {
   lesion: Lesion, hematoma: Hematoma, csf: Csf, neuraltube: NeuralTube, vesicles: Vesicles, msp: Msp, quiz: Quiz,
-  ...CORTEX_WIDGETS, ...AMP_WIDGETS, ...BASICS_WIDGETS, ...BRIDGE_WIDGETS
+  ...CORTEX_WIDGETS, ...AMP_WIDGETS, ...BASICS_WIDGETS, ...BRIDGE_WIDGETS, ...IMMUNE_WIDGETS
 };
 
 export default function NeuroLab({ block }) {

@@ -104,6 +104,30 @@ const REGIONS = {
     where: "מתחת לחריץ הלטרלי (Sylvian fissure)",
     fn: "מכילה את A1 ואת אזור ורניקה.",
   },
+  hypothalamus: {
+    kind: "deep", at: [126, 124], colour: "#f47230",
+    name: "Hypothalamus", he: "ההיפותלמוס",
+    where: "עמוק במוח, **מתחת** לתלמוס ומעט לפניו, ממש מעל ההיפופיזה",
+    fn: "המפקד של ציר ה-HPA: מפריש CRF, ומווסת חום, שינה ותיאבון.",
+  },
+  pvn: {
+    kind: "deep", at: [122, 120], colour: "#ec4647",
+    name: "PVN", he: "הגרעין הפארא-ונטריקולרי של ההיפותלמוס",
+    where: "גרעין קטן בתוך ההיפותלמוס, צמוד לדופן החדר השלישי",
+    fn: "התא שמפריש CRF ו-AVP כשיש סטרס. נקודת ההתחלה של הציר.",
+  },
+  pituitary: {
+    kind: "deep", at: [115, 142], colour: "#257de0",
+    name: "Pituitary gland", he: "ההיפופיזה (בלוטת יותרת המוח)",
+    where: "תלויה **מתחת** להיפותלמוס, בבסיס הגולגולת",
+    fn: "מקבלת CRF ומפרישה ACTH אל הדם. שם יושבים תאי ה-corticotroph.",
+  },
+  brainstem: {
+    kind: "deep", at: [155, 150], colour: "#7c4dbe",
+    name: "Brainstem / Locus coeruleus", he: "גזע המוח ולוקוס צרולאוס",
+    where: "בבסיס המוח, מתחת להמיספרות ולפני המוחון",
+    fn: "המקור הנוראדרנרגי שמפעיל את המערכת הסימפתטית בסטרס.",
+  },
   cs: {
     kind: "sulcus", colour: "#163c2b",
     name: "Central sulcus", he: "הסולקוס המרכזי",
