@@ -67,6 +67,7 @@ import geneticsLecture07 from "./lessons/genetics-lecture07.json";
 import geneticsTutorial07 from "./lessons/genetics-tutorial07.json";
 import geneticsLecture08 from "./lessons/genetics-lecture08.json";
 import geneticsTutorial08 from "./lessons/genetics-tutorial08.json";
+import geneticsTutorial09 from "./lessons/genetics-tutorial09.json";
 import appliedGeneticsLecture04 from "./lessons/applied-genetics-lecture04.json";
 import appliedGeneticsLecture05 from "./lessons/applied-genetics-lecture05.json";
 import appliedGeneticsTutorial02 from "./lessons/applied-genetics-tutorial02.json";
@@ -527,6 +528,16 @@ export const subjects = [
       lessons: 1,
       duration: geneticsTutorial08.duration?.estimatedStudyMinutes ?? null,
       topics: geneticsTutorial08.sections.map(section => section.shortTitle || section.title)
+    },
+    {
+      id: "genetics-tutorial-9",
+      group: "tutorials",
+      name: "תרגול 9 — אברציות כרומוזומליות",
+      description: geneticsTutorial09.description,
+      lessonIds: [geneticsTutorial09.id],
+      lessons: 1,
+      duration: geneticsTutorial09.duration?.estimatedStudyMinutes ?? null,
+      topics: geneticsTutorial09.sections.map(section => section.shortTitle || section.title)
     },
     ]
   },

@@ -3,6 +3,7 @@ import "../styles/genetics-lab.css";
 import * as Link from "./GeneticsLinkageLab";
 
 import { MAP_WIDGETS } from "./GeneticsMapLab";
+import { ABERRATION_WIDGETS } from "./GeneticsAberrationLab";
 // Interactive genetics models ("labs") for the v2 lesson layout.
 // A section opts in with  visual: { type: "lab", widget: "<name>", title, lead, ...props }.
 // Each widget is a small working model the student changes and watches respond,
@@ -889,7 +890,7 @@ const WIDGETS = {
   heteroplasmy: Heteroplasmy, plastids: Plastids, nondisjunction: Nondisjunction,
   sexdetermination: SexDetermination, mosaic: Mosaic, bombay: Bombay, chisquare: ChiSquare,
   testcross: Link.Testcross, rf: Link.Rf, chiasma: Link.Chiasma,
-  ...MAP_WIDGETS
+  ...MAP_WIDGETS, ...ABERRATION_WIDGETS
 };
 
 export default function GeneticsLab({ block }) {

@@ -71,6 +71,7 @@ import geneticsLecture07 from "../data/lessons/genetics-lecture07.json";
 import geneticsTutorial07 from "../data/lessons/genetics-tutorial07.json";
 import geneticsLecture08 from "../data/lessons/genetics-lecture08.json";
 import geneticsTutorial08 from "../data/lessons/genetics-tutorial08.json";
+import geneticsTutorial09 from "../data/lessons/genetics-tutorial09.json";
 import appliedGeneticsLecture04 from "../data/lessons/applied-genetics-lecture04.json";
 import appliedGeneticsLecture05 from "../data/lessons/applied-genetics-lecture05.json";
 import appliedGeneticsTutorial02 from "../data/lessons/applied-genetics-tutorial02.json";
@@ -153,6 +154,7 @@ const lessonMap = {
   [geneticsTutorial07.id]: geneticsTutorial07,
   [geneticsLecture08.id]: geneticsLecture08,
   [geneticsTutorial08.id]: geneticsTutorial08,
+  [geneticsTutorial09.id]: geneticsTutorial09,
   [appliedGeneticsLecture04.id]: appliedGeneticsLecture04,
   [appliedGeneticsLecture05.id]: appliedGeneticsLecture05,
   [appliedGeneticsTutorial02.id]: appliedGeneticsTutorial02,
