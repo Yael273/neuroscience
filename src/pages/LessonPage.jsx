@@ -52,6 +52,7 @@ import geneticsLecture04 from "../data/lessons/genetics-lecture04.json";
 import neuroLesson04 from "../data/lessons/neuro-lesson04.json";
 import neuroLesson05 from "../data/lessons/neuro-lesson05.json";
 import neuroLesson06 from "../data/lessons/neuro-lesson06.json";
+import neuroLesson07 from "../data/lessons/neuro-lesson07.json";
 import neuroAmputationExam from "../data/lessons/neuro-amputation-exam.json";
 import neuroCompletion from "../data/lessons/neuro-completion.json";
 import neuro4Practice from "../data/lessons/neuro4-interactive-practice.json";
@@ -135,6 +136,7 @@ const lessonMap = {
   [neuroLesson04.id]: neuroLesson04,
   [neuroLesson05.id]: neuroLesson05,
   [neuroLesson06.id]: neuroLesson06,
+  [neuroLesson07.id]: neuroLesson07,
   [neuroAmputationExam.id]: neuroAmputationExam,
   [neuroCompletion.id]: neuroCompletion,
   [neuro4Practice.id]: neuro4Practice,

@@ -48,6 +48,7 @@ import geneticsLecture04 from "./lessons/genetics-lecture04.json";
 import neuroLesson04 from "./lessons/neuro-lesson04.json";
 import neuroLesson05 from "./lessons/neuro-lesson05.json";
 import neuroLesson06 from "./lessons/neuro-lesson06.json";
+import neuroLesson07 from "./lessons/neuro-lesson07.json";
 import neuroAmputationExam from "./lessons/neuro-amputation-exam.json";
 import neuroCompletion from "./lessons/neuro-completion.json";
 import neuro4Practice from "./lessons/neuro4-interactive-practice.json";
@@ -146,6 +147,16 @@ export const subjects = [
         lessons: 1,
         duration: neuroLesson06.duration.estimatedStudyMinutes,
         topics: neuroLesson06.sections.map(section => section.shortTitle || section.title),
+      },
+      {
+        id: "neuro-lecture07-chapter",
+        group: "lectures",
+        name: "שיעור 7 — אספקת הדם למוח",
+        description: neuroLesson07.description,
+        lessonIds: [neuroLesson07.id],
+        lessons: 1,
+        duration: neuroLesson07.duration.estimatedStudyMinutes,
+        topics: neuroLesson07.sections.map(section => section.shortTitle || section.title),
       },
       {
         id: "neuro4-practice-chapter",
