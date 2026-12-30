@@ -4,6 +4,7 @@ import * as Physics from "./ImagingPhysicsLab";
 import * as Fmri from "./ImagingFmriLab";
 import * as Paper from "./ImagingPaperLab";
 import * as Clin from "./ImagingClinicalLab";
+import { MVPA_WIDGETS } from "./ImagingMvpaLab";
 import "../styles/genetics-lab.css";
 import "../styles/imaging-lab.css";
 
@@ -21,7 +22,9 @@ export const IMAGING_WIDGETS = {
   fpCourses: Paper.Courses, fpPartial: Paper.Partial, fpStar: Paper.Star,
   fpIndep: Paper.Independent, fpPlanned: Paper.Planned, fpRuns: Paper.Runs,
   // Lecture 9: display conventions, clinical sequences and magnet safety
-  l9Flip: Clin.Flip, l9Clin: Clin.Clinical, l9Fringe: Clin.Fringe
+  l9Flip: Clin.Flip, l9Clin: Clin.Clinical, l9Fringe: Clin.Fringe,
+  // Lecture 10: adaptation, MVPA, searchlight, RSA and the late clinical sequences
+  ...MVPA_WIDGETS
 };
 
 export default function ImagingLab({ block }) {

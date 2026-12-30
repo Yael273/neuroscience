@@ -57,6 +57,7 @@ import brainImaging6 from "./lessons/brain-imaging-lecture06.json";
 import brainImaging7 from "./lessons/brain-imaging-lecture07.json";
 import brainImaging8 from "./lessons/brain-imaging-lecture08.json";
 import brainImaging9 from "./lessons/brain-imaging-lecture09.json";
+import brainImaging10 from "./lessons/brain-imaging-lecture10.json";
 import brainImagingExam from "./lessons/brain-imaging-exam-practice.json";
 import geneticsTutorial4 from "./lessons/genetics-tutorial04.json";
 import geneticsStudyGuide from "./lessons/genetics-study-guide-site-ready.json";
@@ -708,6 +709,16 @@ export const subjects = [
         lessons: 1,
         duration: brainImaging9.duration?.estimatedStudyMinutes ?? null,
         topics: brainImaging9.sections.map((section) => section.shortTitle || section.title)
+      },
+      {
+        id: 'brain-imaging-lecture-10',
+        group: 'lectures',
+        name: brainImaging10.title,
+        description: brainImaging10.description,
+        lessonIds: [brainImaging10.id],
+        lessons: 1,
+        duration: brainImaging10.duration?.estimatedStudyMinutes ?? null,
+        topics: brainImaging10.sections.map((section) => section.shortTitle || section.title)
       },
       {
         id: 'brain-imaging-exam-practice',
