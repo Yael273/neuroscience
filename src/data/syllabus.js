@@ -70,6 +70,7 @@ import geneticsTutorial07 from "./lessons/genetics-tutorial07.json";
 import geneticsLecture08 from "./lessons/genetics-lecture08.json";
 import geneticsTutorial08 from "./lessons/genetics-tutorial08.json";
 import geneticsTutorial09 from "./lessons/genetics-tutorial09.json";
+import geneticsLecture10 from "./lessons/genetics-lecture10.json";
 import appliedGeneticsLecture04 from "./lessons/applied-genetics-lecture04.json";
 import appliedGeneticsLecture05 from "./lessons/applied-genetics-lecture05.json";
 import appliedGeneticsTutorial02 from "./lessons/applied-genetics-tutorial02.json";
@@ -550,6 +551,16 @@ export const subjects = [
       lessons: 1,
       duration: geneticsTutorial09.duration?.estimatedStudyMinutes ?? null,
       topics: geneticsTutorial09.sections.map(section => section.shortTitle || section.title)
+    },
+    {
+      id: "genetics-lecture-10",
+      group: "lectures",
+      name: geneticsLecture10.title,
+      description: geneticsLecture10.description,
+      lessonIds: [geneticsLecture10.id],
+      lessons: 1,
+      duration: geneticsLecture10.duration?.estimatedStudyMinutes ?? null,
+      topics: geneticsLecture10.sections.map(section => section.shortTitle || section.title)
     },
     ]
   },
