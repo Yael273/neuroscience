@@ -79,6 +79,8 @@ import appliedGeneticsLecture04 from "../data/lessons/applied-genetics-lecture04
 import appliedGeneticsLecture05 from "../data/lessons/applied-genetics-lecture05.json";
 import appliedGeneticsTutorial02 from "../data/lessons/applied-genetics-tutorial02.json";
 import appliedGeneticsTutorial03 from "../data/lessons/applied-genetics-tutorial03.json";
+import appliedGeneticsTutorial04 from "../data/lessons/applied-genetics-tutorial04.json";
+import appliedGeneticsTutorial05 from "../data/lessons/applied-genetics-tutorial05.json";
 
 
 import ConceptList from "../components/ConceptList";
@@ -165,6 +167,8 @@ const lessonMap = {
   [appliedGeneticsLecture05.id]: appliedGeneticsLecture05,
   [appliedGeneticsTutorial02.id]: appliedGeneticsTutorial02,
   [appliedGeneticsTutorial03.id]: appliedGeneticsTutorial03,
+  [appliedGeneticsTutorial04.id]: appliedGeneticsTutorial04,
+  [appliedGeneticsTutorial05.id]: appliedGeneticsTutorial05,
 };
 
 export default function LessonPage({

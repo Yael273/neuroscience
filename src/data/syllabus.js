@@ -75,6 +75,8 @@ import appliedGeneticsLecture04 from "./lessons/applied-genetics-lecture04.json"
 import appliedGeneticsLecture05 from "./lessons/applied-genetics-lecture05.json";
 import appliedGeneticsTutorial02 from "./lessons/applied-genetics-tutorial02.json";
 import appliedGeneticsTutorial03 from "./lessons/applied-genetics-tutorial03.json";
+import appliedGeneticsTutorial04 from "./lessons/applied-genetics-tutorial04.json";
+import appliedGeneticsTutorial05 from "./lessons/applied-genetics-tutorial05.json";
 
 // Only subjects with real uploaded material appear here.
 // Progress is calculated automatically using useStudyProgress.
@@ -865,6 +867,26 @@ export const subjects = [
         lessons: 1,
         duration: appliedGeneticsTutorial03.duration?.estimatedStudyMinutes ?? null,
         topics: appliedGeneticsTutorial03.sections.map(section => section.title)
+      },
+      {
+        id: "applied-genetics-chapter-tutorial-04",
+        group: "tutorials",
+        name: appliedGeneticsTutorial04.title,
+        description: appliedGeneticsTutorial04.description,
+        lessonIds: [appliedGeneticsTutorial04.id],
+        lessons: 1,
+        duration: appliedGeneticsTutorial04.duration?.estimatedStudyMinutes ?? null,
+        topics: appliedGeneticsTutorial04.sections.map(section => section.shortTitle || section.title)
+      },
+      {
+        id: "applied-genetics-chapter-tutorial-05",
+        group: "tutorials",
+        name: appliedGeneticsTutorial05.title,
+        description: appliedGeneticsTutorial05.description,
+        lessonIds: [appliedGeneticsTutorial05.id],
+        lessons: 1,
+        duration: appliedGeneticsTutorial05.duration?.estimatedStudyMinutes ?? null,
+        topics: appliedGeneticsTutorial05.sections.map(section => section.shortTitle || section.title)
       },
     ]
   },
