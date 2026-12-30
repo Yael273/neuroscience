@@ -40,6 +40,12 @@ import compBrain from "../data/lessons/compcog-brain.json";
 import compTutorial07 from "../data/lessons/compcog-tutorial07.json";
 import compLecture08 from "../data/lessons/compcog-lecture08.json";
 import compTutorial08 from "../data/lessons/compcog-tutorial08.json";
+import compLecture09 from "../data/lessons/compcog-lecture09.json";
+import compTutorial09 from "../data/lessons/compcog-tutorial09.json";
+import compLecture10 from "../data/lessons/compcog-lecture10.json";
+import compTutorial10 from "../data/lessons/compcog-tutorial10.json";
+import compLecture11 from "../data/lessons/compcog-lecture11.json";
+import compTutorial11 from "../data/lessons/compcog-tutorial11.json";
 import consciousnessLesson03 from "../data/lessons/consciousness-lesson03.json";
 import brainImagingLesson04 from "../data/lessons/brain-imaging-lesson04.json";
 import molecularLecture04 from "../data/lessons/molecular-neurobiology-lecture04.json";
@@ -128,6 +134,12 @@ const lessonMap = {
   [compTutorial07.id]: compTutorial07,
   [compLecture08.id]: compLecture08,
   [compTutorial08.id]: compTutorial08,
+  [compLecture09.id]: compLecture09,
+  [compTutorial09.id]: compTutorial09,
+  [compLecture10.id]: compLecture10,
+  [compTutorial10.id]: compTutorial10,
+  [compLecture11.id]: compLecture11,
+  [compTutorial11.id]: compTutorial11,
   [consciousnessLesson03.id]: consciousnessLesson03,
   [brainImagingLesson04.id]: brainImagingLesson04,
   [molecularLecture04.id]: molecularLecture04,

@@ -36,6 +36,12 @@ import compBrain from "./lessons/compcog-brain.json";
 import compTutorial07 from "./lessons/compcog-tutorial07.json";
 import compLecture08 from "./lessons/compcog-lecture08.json";
 import compTutorial08 from "./lessons/compcog-tutorial08.json";
+import compLecture09 from "./lessons/compcog-lecture09.json";
+import compTutorial09 from "./lessons/compcog-tutorial09.json";
+import compLecture10 from "./lessons/compcog-lecture10.json";
+import compTutorial10 from "./lessons/compcog-tutorial10.json";
+import compLecture11 from "./lessons/compcog-lecture11.json";
+import compTutorial11 from "./lessons/compcog-tutorial11.json";
 import consciousnessLesson03 from "./lessons/consciousness-lesson03.json";
 import brainImagingLesson04 from "./lessons/brain-imaging-lesson04.json";
 import molecularLecture04 from "./lessons/molecular-neurobiology-lecture04.json";
@@ -375,6 +381,60 @@ export const subjects = [
         lessons: 1,
         duration: null,
         topics: compTutorial08.sections.map(section => section.title),
+      },
+      {
+        id: "compcog-lecture09-chapter",
+        name: compLecture09.title,
+        description: compLecture09.description,
+        lessonIds: [compLecture09.id],
+        lessons: 1,
+        duration: compLecture09.duration?.estimatedStudyMinutes ?? null,
+        topics: compLecture09.sections.map(section => section.title),
+      },
+      {
+        id: "compcog-tutorial09-chapter",
+        name: compTutorial09.title,
+        description: compTutorial09.description,
+        lessonIds: [compTutorial09.id],
+        lessons: 1,
+        duration: compTutorial09.duration?.estimatedStudyMinutes ?? null,
+        topics: compTutorial09.sections.map(section => section.title),
+      },
+      {
+        id: "compcog-lecture10-chapter",
+        name: compLecture10.title,
+        description: compLecture10.description,
+        lessonIds: [compLecture10.id],
+        lessons: 1,
+        duration: compLecture10.duration?.estimatedStudyMinutes ?? null,
+        topics: compLecture10.sections.map(section => section.title),
+      },
+      {
+        id: "compcog-tutorial10-chapter",
+        name: compTutorial10.title,
+        description: compTutorial10.description,
+        lessonIds: [compTutorial10.id],
+        lessons: 1,
+        duration: compTutorial10.duration?.estimatedStudyMinutes ?? null,
+        topics: compTutorial10.sections.map(section => section.title),
+      },
+      {
+        id: "compcog-lecture11-chapter",
+        name: compLecture11.title,
+        description: compLecture11.description,
+        lessonIds: [compLecture11.id],
+        lessons: 1,
+        duration: compLecture11.duration?.estimatedStudyMinutes ?? null,
+        topics: compLecture11.sections.map(section => section.title),
+      },
+      {
+        id: "compcog-tutorial11-chapter",
+        name: compTutorial11.title,
+        description: compTutorial11.description,
+        lessonIds: [compTutorial11.id],
+        lessons: 1,
+        duration: compTutorial11.duration?.estimatedStudyMinutes ?? null,
+        topics: compTutorial11.sections.map(section => section.title),
       },
     ]
   },

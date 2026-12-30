@@ -44,6 +44,12 @@ import compBrain from "./data/lessons/compcog-brain.json";
 import compTutorial07 from "./data/lessons/compcog-tutorial07.json";
 import compLecture08 from "./data/lessons/compcog-lecture08.json";
 import compTutorial08 from "./data/lessons/compcog-tutorial08.json";
+import compLecture09 from "./data/lessons/compcog-lecture09.json";
+import compTutorial09 from "./data/lessons/compcog-tutorial09.json";
+import compLecture10 from "./data/lessons/compcog-lecture10.json";
+import compTutorial10 from "./data/lessons/compcog-tutorial10.json";
+import compLecture11 from "./data/lessons/compcog-lecture11.json";
+import compTutorial11 from "./data/lessons/compcog-tutorial11.json";
 import consciousnessLesson03 from "./data/lessons/consciousness-lesson03.json";
 import brainImagingLesson04 from "./data/lessons/brain-imaging-lesson04.json";
 import molecularLecture04 from "./data/lessons/molecular-neurobiology-lecture04.json";
@@ -87,7 +93,7 @@ import appliedGeneticsTutorial04 from "./data/lessons/applied-genetics-tutorial0
 import appliedGeneticsTutorial05 from "./data/lessons/applied-genetics-tutorial05.json";
 
 const lessonsById = Object.fromEntries(
-  [neuroLesson, neuroLesson2, compLecture, compTutorial, geneticsLecture, geneticsTutorial, molecularLecture, molecularLecture2, brainImagingLesson, brainImagingLesson2, consciousnessLesson, appliedGenetics, molecularLecture03, buddhismLecture01, buddhismLecture02, buddhismLecture03, appliedGeneticsLecture02, neuroLesson22, brainImagingLesson03, compLecture02, compMathReview, compLecture03, compTutorial02, compTutorial03, geneticsTutorial02, compLecture04, compTutorial04, compLecture05, compPerceptron, compTutorial05, compLecture06, compTutorial06, compLecture07, compBrain, compTutorial07, compLecture08, compTutorial08, consciousnessLesson03, brainImagingLesson04, molecularLecture04, appliedGeneticsTutorial01, geneticsTutorial03, appliedGeneticsLecture03, geneticsLecture03, geneticsLecture04, neuroLesson4, neuroLesson05, neuroLesson06, neuroAmputationExam, neuroCompletion, neuroPractice4, brainImaging5, brainImaging6, brainImaging7, brainImaging8, brainImaging9, brainImagingExam, geneticsTutorial4, geneticsStudyGuide, geneticsLecture05, geneticsLecture06, geneticsTutorial05, geneticsTutorial06, geneticsLecture07, geneticsTutorial07, geneticsLecture08, geneticsTutorial08, appliedGeneticsLecture04, appliedGeneticsLecture05, appliedGeneticsTutorial02, appliedGeneticsTutorial03, molecularLecture05, geneticsTutorial09, neuroLesson07, brainImaging10, geneticsLecture10, appliedGeneticsTutorial04, appliedGeneticsTutorial05].map(lesson => [lesson.id, lesson])
+  [neuroLesson, neuroLesson2, compLecture, compTutorial, geneticsLecture, geneticsTutorial, molecularLecture, molecularLecture2, brainImagingLesson, brainImagingLesson2, consciousnessLesson, appliedGenetics, molecularLecture03, buddhismLecture01, buddhismLecture02, buddhismLecture03, appliedGeneticsLecture02, neuroLesson22, brainImagingLesson03, compLecture02, compMathReview, compLecture03, compTutorial02, compTutorial03, geneticsTutorial02, compLecture04, compTutorial04, compLecture05, compPerceptron, compTutorial05, compLecture06, compTutorial06, compLecture07, compBrain, compTutorial07, compLecture08, compTutorial08, consciousnessLesson03, brainImagingLesson04, molecularLecture04, appliedGeneticsTutorial01, geneticsTutorial03, appliedGeneticsLecture03, geneticsLecture03, geneticsLecture04, neuroLesson4, neuroLesson05, neuroLesson06, neuroAmputationExam, neuroCompletion, neuroPractice4, brainImaging5, brainImaging6, brainImaging7, brainImaging8, brainImaging9, brainImagingExam, geneticsTutorial4, geneticsStudyGuide, geneticsLecture05, geneticsLecture06, geneticsTutorial05, geneticsTutorial06, geneticsLecture07, geneticsTutorial07, geneticsLecture08, geneticsTutorial08, appliedGeneticsLecture04, appliedGeneticsLecture05, appliedGeneticsTutorial02, appliedGeneticsTutorial03, molecularLecture05, geneticsTutorial09, neuroLesson07, brainImaging10, geneticsLecture10, appliedGeneticsTutorial04, appliedGeneticsTutorial05, compLecture09, compTutorial09, compLecture10, compTutorial10, compLecture11, compTutorial11].map(lesson => [lesson.id, lesson])
 );
 
 export default function App() {

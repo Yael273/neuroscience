@@ -34,3 +34,18 @@
 .clab-matrix { margin: 0 auto; border-collapse: separate; border-spacing: 5px; border-inline: 2px solid #163c2b; border-radius: 10px; padding: 4px 8px; }
 .clab-matrix td { min-width: 66px; padding: 10px; text-align: center; font-size: 18px; font-weight: 700; color: #163c2b; background: #eef5fd; border-radius: 8px; }
 .clab-matrix .is-diag { background: #fdeee4; }
+
+/* The matching drill: six little clouds, each with its own answer. */
+.clab-match { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); gap: 12px; margin-bottom: 12px; }
+.clab-match-cell { border: 1px solid #e3ebe6; border-radius: 12px; padding: 8px; background: #fff; }
+.clab-match-cell.is-good { border-color: #0b5f35; background: #f2fbf5; }
+.clab-match-cell.is-bad { border-color: #c0392b; background: #fdf3f2; }
+.clab-mini { display: block; width: 100%; height: auto; }
+.clab-match-cell label { display: flex; flex-direction: column; gap: 4px; margin-top: 6px; font-size: 13px; color: #4d6358; }
+.clab-match-cell select { font: inherit; font-size: 14px; padding: 6px 8px; border: 1px solid #c3d3cb; border-radius: 8px; background: #fff; color: #163c2b; }
+.clab-match-cell select:focus-visible { outline: 2px solid #0b5f35; outline-offset: 2px; }
+.clab-why { margin: 6px 0 0; font-size: 12.5px; line-height: 1.55; color: #4d6358; }
+.clab-table td.is-mark { background: #fdeee4; font-weight: 700; }
+.clab-table td.is-ok { background: #f2fbf5; }
+.clab-table td.is-no { background: #fdf3f2; }
+.clab-table select { font: inherit; font-size: 13px; padding: 4px 6px; border: 1px solid #c3d3cb; border-radius: 7px; background: #fff; color: #163c2b; }
