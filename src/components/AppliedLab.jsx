@@ -1,4 +1,5 @@
 import React from "react";
+import { GENE6_WIDGETS } from "./AppliedGeneLab";
 import { Rich } from "./labKit";
 import * as Markers from "./AppliedMarkersLab";
 import * as Pop from "./AppliedPopulationLab";
@@ -18,7 +19,7 @@ export const APPLIED_WIDGETS = {
   genediv: Pop.GeneDiv, forces: Pop.Forces, heritability: Pop.Heritability, ld: Pop.Ld, infofamily: Pop.InfoFamily,
   matchprob: Pop.MatchProb, gwas: Pop.Gwas, mappop: Pop.MapPop, ilbins: Pop.IlBins,
   lod: Map5.Lod, lodgroups: Map5.Groups, backcross: Map5.Backcross,
-  ...TUTORIAL_WIDGETS
+  ...TUTORIAL_WIDGETS, ...GENE6_WIDGETS
 };
 
 export default function AppliedLab({ block }) {

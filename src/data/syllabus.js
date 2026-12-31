@@ -80,6 +80,7 @@ import geneticsTutorial09 from "./lessons/genetics-tutorial09.json";
 import geneticsLecture10 from "./lessons/genetics-lecture10.json";
 import appliedGeneticsLecture04 from "./lessons/applied-genetics-lecture04.json";
 import appliedGeneticsLecture05 from "./lessons/applied-genetics-lecture05.json";
+import appliedGeneticsLecture06 from "./lessons/applied-genetics-lecture06.json";
 import appliedGeneticsTutorial02 from "./lessons/applied-genetics-tutorial02.json";
 import appliedGeneticsTutorial03 from "./lessons/applied-genetics-tutorial03.json";
 import appliedGeneticsTutorial04 from "./lessons/applied-genetics-tutorial04.json";
@@ -907,6 +908,16 @@ export const subjects = [
         lessons: 1,
         duration: appliedGeneticsLecture05.duration?.estimatedStudyMinutes ?? null,
         topics: appliedGeneticsLecture05.sections.map(section => section.shortTitle || section.title)
+      },
+      {
+        id: "applied-genetics-lecture-6",
+        group: "lectures",
+        name: "הרצאה 6 — בידוד גנים, מתילציה ואלמנטים ניידים",
+        description: appliedGeneticsLecture06.description,
+        lessonIds: [appliedGeneticsLecture06.id],
+        lessons: 1,
+        duration: appliedGeneticsLecture06.duration?.estimatedStudyMinutes ?? null,
+        topics: appliedGeneticsLecture06.sections.map(section => section.shortTitle || section.title)
       },
       {
         id: "applied-genetics-chapter-tutorial-01",
