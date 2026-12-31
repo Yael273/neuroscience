@@ -46,6 +46,7 @@ import compLecture10 from "../data/lessons/compcog-lecture10.json";
 import compTutorial10 from "../data/lessons/compcog-tutorial10.json";
 import compLecture11 from "../data/lessons/compcog-lecture11.json";
 import compTutorial11 from "../data/lessons/compcog-tutorial11.json";
+import compExamPrep from "../data/lessons/compcog-exam-prep.json";
 import consciousnessLesson03 from "../data/lessons/consciousness-lesson03.json";
 import brainImagingLesson04 from "../data/lessons/brain-imaging-lesson04.json";
 import molecularLecture04 from "../data/lessons/molecular-neurobiology-lecture04.json";
@@ -140,6 +141,7 @@ const lessonMap = {
   [compTutorial10.id]: compTutorial10,
   [compLecture11.id]: compLecture11,
   [compTutorial11.id]: compTutorial11,
+  [compExamPrep.id]: compExamPrep,
   [consciousnessLesson03.id]: consciousnessLesson03,
   [brainImagingLesson04.id]: brainImagingLesson04,
   [molecularLecture04.id]: molecularLecture04,

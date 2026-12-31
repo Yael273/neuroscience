@@ -38,7 +38,7 @@ export default function WorkedExample({ title, source, text, tex, figure, steps,
         {[].concat(text || []).map((p, i) => <p key={i}><Rich text={p} /></p>)}
         {formulas(tex)}
         {figure && <img src={assetUrl(figure.src)} alt={figure.alt} loading="lazy" />}
-        {own && <p className="v2-solve-own">המצגת לא כוללת פתרון לתרגיל הזה. הפתרון כאן נכתב בשביל האתר ונבדק בחישוב, והוא לא פתרון רשמי של צוות הקורס.</p>}
+        {own && <p className="v2-solve-own">{typeof own === "string" ? own : "המצגת לא כוללת פתרון לתרגיל הזה. הפתרון כאן נכתב בשביל האתר ונבדק בחישוב, והוא לא פתרון רשמי של צוות הקורס."}</p>}
       </header>
       {open > 0 && (
         <ol>

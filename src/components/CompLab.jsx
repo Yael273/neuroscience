@@ -12,6 +12,7 @@ import { ONLINE_PCA_WIDGETS } from "./CompOnlinePcaLab";
 import { PCA_DRILL_WIDGETS } from "./CompPcaDrillLab";
 import { RL_WIDGETS } from "./CompRlLab";
 import { CONTROL_WIDGETS } from "./CompControlLab";
+import { EXAM_WIDGETS } from "./CompExamLab";
 import "../styles/genetics-lab.css";
 import "../styles/imaging-lab.css";
 import "../styles/applied-lab.css";
@@ -34,7 +35,7 @@ export const COMP_WIDGETS = {
   loglearn: Logit.LogLearn, softmax: Logit.Softmax, onlinemean: Learn.OnlineMean,
   feature: Net.Feature, backprop: Net.Backprop, deltachain: Net.DeltaChain, trainnet: Net.TrainNet, align: Net.Align,
   covariance: Pca.Covariance, projection: Pca.Projection, cameras: Pca.Cameras, encode: Pca.Encode,
-  ...ONLINE_PCA_WIDGETS, ...PCA_DRILL_WIDGETS, ...RL_WIDGETS, ...CONTROL_WIDGETS
+  ...ONLINE_PCA_WIDGETS, ...PCA_DRILL_WIDGETS, ...RL_WIDGETS, ...CONTROL_WIDGETS, ...EXAM_WIDGETS
 };
 
 export default function CompLab({ block }) {

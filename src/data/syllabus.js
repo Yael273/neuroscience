@@ -42,6 +42,7 @@ import compLecture10 from "./lessons/compcog-lecture10.json";
 import compTutorial10 from "./lessons/compcog-tutorial10.json";
 import compLecture11 from "./lessons/compcog-lecture11.json";
 import compTutorial11 from "./lessons/compcog-tutorial11.json";
+import compExamPrep from "./lessons/compcog-exam-prep.json";
 import consciousnessLesson03 from "./lessons/consciousness-lesson03.json";
 import brainImagingLesson04 from "./lessons/brain-imaging-lesson04.json";
 import molecularLecture04 from "./lessons/molecular-neurobiology-lecture04.json";
@@ -435,6 +436,15 @@ export const subjects = [
         lessons: 1,
         duration: compTutorial11.duration?.estimatedStudyMinutes ?? null,
         topics: compTutorial11.sections.map(section => section.title),
+      },
+      {
+        id: "compcog-exam-prep-chapter",
+        name: compExamPrep.title,
+        description: compExamPrep.description,
+        lessonIds: [compExamPrep.id],
+        lessons: 1,
+        duration: compExamPrep.duration?.estimatedStudyMinutes ?? null,
+        topics: compExamPrep.sections.map(section => section.title),
       },
     ]
   },
