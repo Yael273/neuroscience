@@ -1,0 +1,20 @@
+/* Models for the consciousness-and-psychopathology lessons.
+   Every figure here is drawn natively, so the sheet only has to cover prose lists,
+   wide prose tables and the SVG wrapper. */
+.cons .ilab-fig { background: #fff; border: 1px solid #e6eee9; border-radius: 12px; padding: 10px; }
+.cons .ilab-fig svg { display: block; }
+
+.cons-list { margin: 2px 0 0; padding-inline-start: 22px; font-size: 15px; line-height: 1.8; color: #2a4338; }
+.cons-list li { margin-bottom: 4px; }
+.cons-list li::marker { color: #8265ae; font-weight: 700; }
+
+/* Prose cells wrap; the nowrap of .alab-table is wrong for sentences. */
+.cons-table { width: 100%; border-collapse: collapse; background: #fff; font-size: 15px; }
+.cons-table th, .cons-table td { padding: 10px 12px; text-align: right; border-bottom: 1px solid #e6eee9; white-space: normal; line-height: 1.6; vertical-align: top; }
+.cons-table thead th { background: #f4f1fa; font-size: 13px; color: #5b4580; }
+.cons-table tbody th { font-weight: 700; color: #2a4338; width: 30%; }
+
+@media (max-width: 640px) {
+  .cons-table th, .cons-table td { padding: 8px; font-size: 14px; }
+  .cons-list { font-size: 14px; padding-inline-start: 18px; }
+}

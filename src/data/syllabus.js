@@ -44,6 +44,16 @@ import compLecture11 from "./lessons/compcog-lecture11.json";
 import compTutorial11 from "./lessons/compcog-tutorial11.json";
 import compExamPrep from "./lessons/compcog-exam-prep.json";
 import consciousnessLesson03 from "./lessons/consciousness-lesson03.json";
+import consciousnessLesson01b from "./lessons/consciousness-lesson01b.json";
+import consciousnessLesson02a from "./lessons/consciousness-lesson02a.json";
+import consciousnessLesson02b from "./lessons/consciousness-lesson02b.json";
+import consciousnessLesson02c from "./lessons/consciousness-lesson02c.json";
+import consciousnessArtHypnosis from "./lessons/consciousness-art-hypnosis.json";
+import consciousnessArtOcd from "./lessons/consciousness-art-ocd.json";
+import consciousnessArtSeeing from "./lessons/consciousness-art-seeing.json";
+import consciousnessArtDid from "./lessons/consciousness-art-did.json";
+import consciousnessBlagrove from "./lessons/consciousness-blagrove.json";
+import consciousnessExamPrep from "./lessons/consciousness-exam-prep.json";
 import brainImagingLesson04 from "./lessons/brain-imaging-lesson04.json";
 import molecularLecture04 from "./lessons/molecular-neurobiology-lecture04.json";
 import molecularLecture05 from "./lessons/molecular-neurobiology-lecture05.json";
@@ -836,6 +846,42 @@ export const subjects = [
         topics: consciousnessLesson.sections.map(section => section.title)
       },
       {
+        id: 'consciousness-lecture-1b',
+        name: 'שיעור 1ב — אחידות התודעה והעצמי המפוצל',
+        description: consciousnessLesson01b.description,
+        lessonIds: [consciousnessLesson01b.id],
+        lessons: 1,
+        duration: consciousnessLesson01b.duration?.estimatedStudyMinutes ?? null,
+        topics: consciousnessLesson01b.sections.map(section => section.title)
+      },
+      {
+        id: 'consciousness-lecture-2a',
+        name: 'שיעור 2א — דיסוציאציה: פנומנולוגיה ואבחנה',
+        description: consciousnessLesson02a.description,
+        lessonIds: [consciousnessLesson02a.id],
+        lessons: 1,
+        duration: consciousnessLesson02a.duration?.estimatedStudyMinutes ?? null,
+        topics: consciousnessLesson02a.sections.map(section => section.title)
+      },
+      {
+        id: 'consciousness-lecture-2b',
+        name: 'שיעור 2ב — חלימה בהקיץ לא-מסתגלת',
+        description: consciousnessLesson02b.description,
+        lessonIds: [consciousnessLesson02b.id],
+        lessons: 1,
+        duration: consciousnessLesson02b.duration?.estimatedStudyMinutes ?? null,
+        topics: consciousnessLesson02b.sections.map(section => section.title)
+      },
+      {
+        id: 'consciousness-lecture-2c',
+        name: 'שיעור 2ג — דיסוציאציה: אטיולוגיה ומודלים',
+        description: consciousnessLesson02c.description,
+        lessonIds: [consciousnessLesson02c.id],
+        lessons: 1,
+        duration: consciousnessLesson02c.duration?.estimatedStudyMinutes ?? null,
+        topics: consciousnessLesson02c.sections.map(section => section.title)
+      },
+      {
         id: "consciousness-chapter-03",
         name: "שיעור 3 — תחושת עצמי, זיכרון וסכיזופרניה",
         description:
@@ -847,7 +893,60 @@ export const subjects = [
           (section) => section.title
         ),
       },
-
+      {
+        id: 'consciousness-article-hypnosis',
+        name: 'מאמר — היפנוזה (Peter, 2024)',
+        description: consciousnessArtHypnosis.description,
+        lessonIds: [consciousnessArtHypnosis.id],
+        lessons: 1,
+        duration: consciousnessArtHypnosis.duration?.estimatedStudyMinutes ?? null,
+        topics: consciousnessArtHypnosis.sections.map(section => section.title)
+      },
+      {
+        id: 'consciousness-article-ocd',
+        name: 'מאמר — דיסוציאציה ו-OCD (סופר-דודק, 2023)',
+        description: consciousnessArtOcd.description,
+        lessonIds: [consciousnessArtOcd.id],
+        lessons: 1,
+        duration: consciousnessArtOcd.duration?.estimatedStudyMinutes ?? null,
+        topics: consciousnessArtOcd.sections.map(section => section.title)
+      },
+      {
+        id: 'consciousness-article-seeing',
+        name: 'מאמר — Seeing is believing (סופר-דודק, 2024)',
+        description: consciousnessArtSeeing.description,
+        lessonIds: [consciousnessArtSeeing.id],
+        lessons: 1,
+        duration: consciousnessArtSeeing.duration?.estimatedStudyMinutes ?? null,
+        topics: consciousnessArtSeeing.sections.map(section => section.title)
+      },
+      {
+        id: 'consciousness-article-did',
+        name: 'מאמר — DID ברשתות החברתיות (Salter et al., 2025)',
+        description: consciousnessArtDid.description,
+        lessonIds: [consciousnessArtDid.id],
+        lessons: 1,
+        duration: consciousnessArtDid.duration?.estimatedStudyMinutes ?? null,
+        topics: consciousnessArtDid.sections.map(section => section.title)
+      },
+      {
+        id: 'consciousness-lecture-blagrove',
+        name: 'הרצאת אורח — למה אנחנו חולמים (בלגרוב)',
+        description: consciousnessBlagrove.description,
+        lessonIds: [consciousnessBlagrove.id],
+        lessons: 1,
+        duration: consciousnessBlagrove.duration?.estimatedStudyMinutes ?? null,
+        topics: consciousnessBlagrove.sections.map(section => section.title)
+      },
+      {
+        id: 'consciousness-exam-prep',
+        name: 'שיעור הכנה למבחן — מבחן לדוגמה תשפ״ז',
+        description: consciousnessExamPrep.description,
+        lessonIds: [consciousnessExamPrep.id],
+        lessons: 1,
+        duration: consciousnessExamPrep.duration?.estimatedStudyMinutes ?? null,
+        topics: consciousnessExamPrep.sections.map(section => section.title)
+      },
     ]
   },
   {

@@ -52,6 +52,16 @@ import compLecture11 from "./data/lessons/compcog-lecture11.json";
 import compTutorial11 from "./data/lessons/compcog-tutorial11.json";
 import compExamPrep from "./data/lessons/compcog-exam-prep.json";
 import consciousnessLesson03 from "./data/lessons/consciousness-lesson03.json";
+import consciousnessLesson01b from "./data/lessons/consciousness-lesson01b.json";
+import consciousnessLesson02a from "./data/lessons/consciousness-lesson02a.json";
+import consciousnessLesson02b from "./data/lessons/consciousness-lesson02b.json";
+import consciousnessLesson02c from "./data/lessons/consciousness-lesson02c.json";
+import consciousnessArtHypnosis from "./data/lessons/consciousness-art-hypnosis.json";
+import consciousnessArtOcd from "./data/lessons/consciousness-art-ocd.json";
+import consciousnessArtSeeing from "./data/lessons/consciousness-art-seeing.json";
+import consciousnessArtDid from "./data/lessons/consciousness-art-did.json";
+import consciousnessBlagrove from "./data/lessons/consciousness-blagrove.json";
+import consciousnessExamPrep from "./data/lessons/consciousness-exam-prep.json";
 import brainImagingLesson04 from "./data/lessons/brain-imaging-lesson04.json";
 import molecularLecture04 from "./data/lessons/molecular-neurobiology-lecture04.json";
 import molecularLecture05 from "./data/lessons/molecular-neurobiology-lecture05.json";
@@ -95,7 +105,7 @@ import appliedGeneticsTutorial04 from "./data/lessons/applied-genetics-tutorial0
 import appliedGeneticsTutorial05 from "./data/lessons/applied-genetics-tutorial05.json";
 
 const lessonsById = Object.fromEntries(
-  [neuroLesson, neuroLesson2, compLecture, compTutorial, geneticsLecture, geneticsTutorial, molecularLecture, molecularLecture2, brainImagingLesson, brainImagingLesson2, consciousnessLesson, appliedGenetics, molecularLecture03, buddhismLecture01, buddhismLecture02, buddhismLecture03, appliedGeneticsLecture02, neuroLesson22, brainImagingLesson03, compLecture02, compMathReview, compLecture03, compTutorial02, compTutorial03, geneticsTutorial02, compLecture04, compTutorial04, compLecture05, compPerceptron, compTutorial05, compLecture06, compTutorial06, compLecture07, compBrain, compTutorial07, compLecture08, compTutorial08, consciousnessLesson03, brainImagingLesson04, molecularLecture04, appliedGeneticsTutorial01, geneticsTutorial03, appliedGeneticsLecture03, geneticsLecture03, geneticsLecture04, neuroLesson4, neuroLesson05, neuroLesson06, neuroAmputationExam, neuroCompletion, neuroPractice4, brainImaging5, brainImaging6, brainImaging7, brainImaging8, brainImaging9, brainImagingExam, geneticsTutorial4, geneticsStudyGuide, geneticsLecture05, geneticsLecture06, geneticsTutorial05, geneticsTutorial06, geneticsLecture07, geneticsTutorial07, geneticsLecture08, geneticsTutorial08, appliedGeneticsLecture04, appliedGeneticsLecture05, appliedGeneticsTutorial02, appliedGeneticsTutorial03, molecularLecture05, geneticsTutorial09, neuroLesson07, brainImaging10, geneticsLecture10, appliedGeneticsTutorial04, appliedGeneticsTutorial05, compLecture09, compTutorial09, compLecture10, compTutorial10, compLecture11, compTutorial11, compExamPrep, appliedGeneticsLecture06].map(lesson => [lesson.id, lesson])
+  [neuroLesson, neuroLesson2, compLecture, compTutorial, geneticsLecture, geneticsTutorial, molecularLecture, molecularLecture2, brainImagingLesson, brainImagingLesson2, consciousnessLesson, appliedGenetics, molecularLecture03, buddhismLecture01, buddhismLecture02, buddhismLecture03, appliedGeneticsLecture02, neuroLesson22, brainImagingLesson03, compLecture02, compMathReview, compLecture03, compTutorial02, compTutorial03, geneticsTutorial02, compLecture04, compTutorial04, compLecture05, compPerceptron, compTutorial05, compLecture06, compTutorial06, compLecture07, compBrain, compTutorial07, compLecture08, compTutorial08, consciousnessLesson03, brainImagingLesson04, molecularLecture04, appliedGeneticsTutorial01, geneticsTutorial03, appliedGeneticsLecture03, geneticsLecture03, geneticsLecture04, neuroLesson4, neuroLesson05, neuroLesson06, neuroAmputationExam, neuroCompletion, neuroPractice4, brainImaging5, brainImaging6, brainImaging7, brainImaging8, brainImaging9, brainImagingExam, geneticsTutorial4, geneticsStudyGuide, geneticsLecture05, geneticsLecture06, geneticsTutorial05, geneticsTutorial06, geneticsLecture07, geneticsTutorial07, geneticsLecture08, geneticsTutorial08, appliedGeneticsLecture04, appliedGeneticsLecture05, appliedGeneticsTutorial02, appliedGeneticsTutorial03, molecularLecture05, geneticsTutorial09, neuroLesson07, brainImaging10, geneticsLecture10, appliedGeneticsTutorial04, appliedGeneticsTutorial05, compLecture09, compTutorial09, compLecture10, compTutorial10, compLecture11, compTutorial11, compExamPrep, appliedGeneticsLecture06, consciousnessLesson01b, consciousnessLesson02a, consciousnessLesson02b, consciousnessLesson02c, consciousnessArtHypnosis, consciousnessArtOcd, consciousnessArtSeeing, consciousnessArtDid, consciousnessBlagrove, consciousnessExamPrep].map(lesson => [lesson.id, lesson])
 );
 
 export default function App() {

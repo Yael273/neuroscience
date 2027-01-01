@@ -48,6 +48,16 @@ import compLecture11 from "../data/lessons/compcog-lecture11.json";
 import compTutorial11 from "../data/lessons/compcog-tutorial11.json";
 import compExamPrep from "../data/lessons/compcog-exam-prep.json";
 import consciousnessLesson03 from "../data/lessons/consciousness-lesson03.json";
+import consciousnessLesson01b from "../data/lessons/consciousness-lesson01b.json";
+import consciousnessLesson02a from "../data/lessons/consciousness-lesson02a.json";
+import consciousnessLesson02b from "../data/lessons/consciousness-lesson02b.json";
+import consciousnessLesson02c from "../data/lessons/consciousness-lesson02c.json";
+import consciousnessArtHypnosis from "../data/lessons/consciousness-art-hypnosis.json";
+import consciousnessArtOcd from "../data/lessons/consciousness-art-ocd.json";
+import consciousnessArtSeeing from "../data/lessons/consciousness-art-seeing.json";
+import consciousnessArtDid from "../data/lessons/consciousness-art-did.json";
+import consciousnessBlagrove from "../data/lessons/consciousness-blagrove.json";
+import consciousnessExamPrep from "../data/lessons/consciousness-exam-prep.json";
 import brainImagingLesson04 from "../data/lessons/brain-imaging-lesson04.json";
 import molecularLecture04 from "../data/lessons/molecular-neurobiology-lecture04.json";
 import molecularLecture05 from "../data/lessons/molecular-neurobiology-lecture05.json";
@@ -144,6 +154,16 @@ const lessonMap = {
   [compTutorial11.id]: compTutorial11,
   [compExamPrep.id]: compExamPrep,
   [consciousnessLesson03.id]: consciousnessLesson03,
+  [consciousnessLesson01b.id]: consciousnessLesson01b,
+  [consciousnessLesson02a.id]: consciousnessLesson02a,
+  [consciousnessLesson02b.id]: consciousnessLesson02b,
+  [consciousnessLesson02c.id]: consciousnessLesson02c,
+  [consciousnessArtHypnosis.id]: consciousnessArtHypnosis,
+  [consciousnessArtOcd.id]: consciousnessArtOcd,
+  [consciousnessArtSeeing.id]: consciousnessArtSeeing,
+  [consciousnessArtDid.id]: consciousnessArtDid,
+  [consciousnessBlagrove.id]: consciousnessBlagrove,
+  [consciousnessExamPrep.id]: consciousnessExamPrep,
   [brainImagingLesson04.id]: brainImagingLesson04,
   [molecularLecture04.id]: molecularLecture04,
   [molecularLecture05.id]: molecularLecture05,
