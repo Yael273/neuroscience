@@ -11,6 +11,7 @@ import AppliedLab, { APPLIED_WIDGETS } from "./AppliedLab";
 import CompLab, { COMP_WIDGETS } from "./CompLab";
 import MolLab, { MOL_WIDGETS } from "./MolLab";
 import ConsLab, { CONS_WIDGETS } from "./ConsLab";
+import BuddhLab, { BUDDH_WIDGETS } from "./BuddhLab";
 import WorkedExample, { Equations } from "./WorkedExample";
 import { Rich } from "./labKit";
 import LessonVisual from "./LessonVisual";
@@ -136,6 +137,7 @@ function Visual({ block }) {
         : COMP_WIDGETS[block.widget] ? <CompLab block={block} />
         : MOL_WIDGETS[block.widget] ? <MolLab block={block} />
         : CONS_WIDGETS[block.widget] ? <ConsLab block={block} />
+        : BUDDH_WIDGETS[block.widget] ? <BuddhLab block={block} />
         : NEURO_WIDGETS[block.widget] ? <NeuroLab block={block} /> : <GeneticsLab block={block} />)
         : block.type === "process" ? <ProcessFlow block={block} /> : <LessonVisual block={block} />}
     </div>

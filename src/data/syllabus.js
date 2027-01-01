@@ -15,6 +15,14 @@ import molecularLecture03 from "./lessons/molecular-neurobiology-lecture03.json"
 import buddhismLecture01 from "./lessons/buddhism-philosophy-lecture01.json";
 import buddhismLecture02 from "./lessons/buddhism-philosophy-lecture02.json";
 import buddhismLecture03 from "./lessons/buddhism-philosophy-lecture03.json";
+import buddhismLecture04 from "./lessons/buddhism-philosophy-lecture04.json";
+import buddhismLecture05 from "./lessons/buddhism-philosophy-lecture05.json";
+import buddhismLecture06 from "./lessons/buddhism-philosophy-lecture06.json";
+import buddhismLecture07 from "./lessons/buddhism-philosophy-lecture07.json";
+import buddhismLecture08 from "./lessons/buddhism-philosophy-lecture08.json";
+import buddhismLecture09 from "./lessons/buddhism-philosophy-lecture09.json";
+import buddhismLecture10 from "./lessons/buddhism-philosophy-lecture10.json";
+import buddhismFinalAssignment from "./lessons/buddhism-philosophy-final-assignment.json";
 import appliedGeneticsLecture02 from "./lessons/applied-genetics-lecture02.json";
 import neuroLesson22 from "./lessons/lesson2-generalorg.json";
 import brainImagingLesson03 from "./lessons/brain-imaging-lesson03.json";
@@ -1107,6 +1115,78 @@ export const subjects = [
         duration: 0,
         lessonIds: [buddhismLecture03.id],
         topics: buddhismLecture03.sections.map(section => section.title)
+      },
+      {
+        id: "buddhism-non-self",
+        name: "שיעור 4 — היעדר אני: אנאטמן, המצרפים והכרכרה",
+        description: "חמשת המצרפים, משל הכרכרה של נגסנה, שלושת סימני הקיום והמשכיות בלי עצמי",
+        lessons: 1,
+        duration: 0,
+        lessonIds: [buddhismLecture04.id],
+        topics: buddhismLecture04.sections.map(section => section.title)
+      },
+      {
+        id: "buddhism-dependent-origination",
+        name: "שיעור 5 — התהוות מותנית",
+        description: "הנוסחה הקצרה, שתים־עשרה החוליות, ארבעת צירי דרך האמצע והתניה מחדש",
+        lessons: 1,
+        duration: 0,
+        lessonIds: [buddhismLecture05.id],
+        topics: buddhismLecture05.sections.map(section => section.title)
+      },
+      {
+        id: "buddhism-path-ethics-meditation",
+        name: "שיעור 6 — הדרך הבודהיסטית: מוסר, אמון ומדיטציה",
+        description: "עשרת הכללים, סוטרת הקאלאמה, חמשת המכשולים, הג׳האנות וסאטיפטהאנה",
+        lessons: 1,
+        duration: 0,
+        lessonIds: [buddhismLecture06.id],
+        topics: buddhismLecture06.sections.map(section => section.title)
+      },
+      {
+        id: "buddhism-abhidharma",
+        name: "שיעור 9 — אבידהרמה: המטאפיזיקה של אנשים ריקים",
+        description: "קטלוג הדהרמות, שתי רמות קיום, שלמים וחלקים, תורת הרגעים וזיכרון בלי עצמי",
+        lessons: 1,
+        duration: 0,
+        lessonIds: [buddhismLecture07.id],
+        topics: buddhismLecture07.sections.map(section => section.title)
+      },
+      {
+        id: "buddhism-mahayana",
+        name: "שיעור 10 — מהאיאנה: בודהיסטווה, חמלה ואמצעים מיומנים",
+        description: "שלושת צירי ההבדל, אידיאל הבודהיסטווה וסוטרת הקברניט רב־החמלה",
+        lessons: 1,
+        duration: 0,
+        lessonIds: [buddhismLecture08.id],
+        topics: buddhismLecture08.sections.map(section => section.title)
+      },
+      {
+        id: "buddhism-emptiness",
+        name: "שיעור 11 — ריקות: נגרג׳ונה, שתי האמיתות וסוטרת הלב",
+        description: "הטיעון לריקות, ה-catuṣkoṭi, ריקות הריקות, סמסארה ונירוונה וסוטרת הלב",
+        lessons: 1,
+        duration: 0,
+        lessonIds: [buddhismLecture09.id],
+        topics: buddhismLecture09.sections.map(section => section.title)
+      },
+      {
+        id: "buddhism-three-natures",
+        name: "שיעור 12 — שלושת הטבעים: ואסובנדהו והיוגאצ׳ארה",
+        description: "המדומה, התלוי־באחר והמושלם, משל הפיל של הקוסם ואלאיה־ויג׳נאנה",
+        lessons: 1,
+        duration: 0,
+        lessonIds: [buddhismLecture10.id],
+        topics: buddhismLecture10.sections.map(section => section.title)
+      },
+      {
+        id: "buddhism-final-assignment",
+        name: "מטלת הסיום — מדריך כתיבה",
+        description: "מה המטלה מבקשת, מבנה היומן, בחירת העיקרון, תקציב מילים, מדריך הפניות ומחוון עצמי",
+        lessons: 1,
+        duration: 0,
+        lessonIds: [buddhismFinalAssignment.id],
+        topics: buddhismFinalAssignment.sections.map(section => section.title)
       }
     ]
   }

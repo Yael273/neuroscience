@@ -19,6 +19,14 @@ import molecularLecture03 from "../data/lessons/molecular-neurobiology-lecture03
 import buddhismLecture01 from "../data/lessons/buddhism-philosophy-lecture01.json";
 import buddhismLecture02 from "../data/lessons/buddhism-philosophy-lecture02.json";
 import buddhismLecture03 from "../data/lessons/buddhism-philosophy-lecture03.json";
+import buddhismLecture04 from "../data/lessons/buddhism-philosophy-lecture04.json";
+import buddhismLecture05 from "../data/lessons/buddhism-philosophy-lecture05.json";
+import buddhismLecture06 from "../data/lessons/buddhism-philosophy-lecture06.json";
+import buddhismLecture07 from "../data/lessons/buddhism-philosophy-lecture07.json";
+import buddhismLecture08 from "../data/lessons/buddhism-philosophy-lecture08.json";
+import buddhismLecture09 from "../data/lessons/buddhism-philosophy-lecture09.json";
+import buddhismLecture10 from "../data/lessons/buddhism-philosophy-lecture10.json";
+import buddhismFinalAssignment from "../data/lessons/buddhism-philosophy-final-assignment.json";
 import appliedGeneticsLecture02 from "../data/lessons/applied-genetics-lecture02.json";
 import neuroLesson22 from "../data/lessons/lesson2-generalorg.json";
 import brainImagingLesson03 from "../data/lessons/brain-imaging-lesson03.json";
@@ -125,6 +133,14 @@ const lessonMap = {
   [buddhismLecture01.id]: buddhismLecture01,
   [buddhismLecture02.id]: buddhismLecture02,
   [buddhismLecture03.id]: buddhismLecture03,
+  [buddhismLecture04.id]: buddhismLecture04,
+  [buddhismLecture05.id]: buddhismLecture05,
+  [buddhismLecture06.id]: buddhismLecture06,
+  [buddhismLecture07.id]: buddhismLecture07,
+  [buddhismLecture08.id]: buddhismLecture08,
+  [buddhismLecture09.id]: buddhismLecture09,
+  [buddhismLecture10.id]: buddhismLecture10,
+  [buddhismFinalAssignment.id]: buddhismFinalAssignment,
   [appliedGeneticsLecture02.id]: appliedGeneticsLecture02,
   [neuroLesson22.id]: neuroLesson22,
   [brainImagingLesson03.id]: brainImagingLesson03,

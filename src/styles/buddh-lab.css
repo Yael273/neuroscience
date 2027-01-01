@@ -1,0 +1,28 @@
+/* Models for the Buddhism-as-philosophy lessons.
+   Every figure is drawn natively: the decks are photographs and paintings,
+   so nothing here is cropped from a slide. */
+.buddh .ilab-fig { background: #fff; border: 1px solid #ece6f3; border-radius: 12px; padding: 10px; }
+.buddh .ilab-fig svg { display: block; }
+
+.bud-list { margin: 2px 0 0; padding-inline-start: 22px; font-size: 15px; line-height: 1.8; color: #2a4338; }
+.bud-list li { margin-bottom: 5px; }
+.bud-list li::marker { color: #b07d3a; font-weight: 700; }
+
+.bud-table { width: 100%; border-collapse: collapse; background: #fff; font-size: 15px; }
+.bud-table th, .bud-table td { padding: 10px 12px; text-align: right; border-bottom: 1px solid #ece6f3; white-space: normal; line-height: 1.6; vertical-align: top; }
+.bud-table thead th { background: #faf4ea; font-size: 13px; color: #8a5a1c; }
+.bud-table tbody th { font-weight: 700; color: #2a4338; width: 28%; }
+
+/* A sutra or verse quoted in full, set apart from the explanation around it. */
+.bud-quote { margin: 10px 0 0; padding: 12px 14px; background: #faf7f1; border-inline-start: 4px solid #b07d3a;
+  border-radius: 8px; font-size: 15px; line-height: 1.85; color: #3a3228; }
+.bud-quote cite { display: block; margin-top: 6px; font-size: 13px; color: #8a7a62; font-style: normal; }
+
+/* A chosen item in a row of choices. */
+.bud-pick { background: #b07d3a !important; color: #fff !important; border-color: #b07d3a !important; }
+
+@media (max-width: 640px) {
+  .bud-table th, .bud-table td { padding: 8px; font-size: 14px; }
+  .bud-list { font-size: 14px; padding-inline-start: 18px; }
+  .bud-quote { font-size: 14px; padding: 10px; }
+}
