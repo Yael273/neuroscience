@@ -1182,7 +1182,7 @@ export const subjects = [
       {
         id: "buddhism-final-assignment",
         name: "מטלת הסיום — מדריך כתיבה",
-        description: "מה המטלה מבקשת, מבנה היומן, בחירת העיקרון, תקציב מילים, מדריך הפניות ומחוון עצמי",
+        description: "מה המטלה מבקשת, מבנה היומן, סוגי המדיטציה שאפשר לבחור, בחירת העיקרון, תקציב מילים, מדריך הפניות ומחוון עצמי",
         lessons: 1,
         duration: 0,
         lessonIds: [buddhismFinalAssignment.id],

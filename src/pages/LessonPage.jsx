@@ -116,7 +116,16 @@ import "../styles/practice.css";
 import "../styles/interactive-summary.css";
 
 
-const lessonMap = {
+// The single registry of every lesson on the site, keyed by lesson id.
+// App.jsx imports this too, so a lesson only ever has to be added here.
+// What the breadcrumb above a lesson calls it, by lesson type.
+const LESSON_KIND = {
+  "exam-prep": "הכנה למבחן",
+  "study-guide": "מדריך למידה",
+  assignment: "מטלת סיום"
+};
+
+export const lessonMap = {
   [neuroLesson.id]: neuroLesson,
   [compLecture.id]: compLecture,
   [compTutorial.id]: compTutorial,
@@ -283,7 +292,7 @@ export default function LessonPage({
       <main className="main-content lesson-page lesson-page--v2">
         <header className="v2-head">
           <div className="eyebrow">
-            {subjectName} · {lesson.type === "tutorial" ? "תרגול" : "הרצאה"}{lesson.number ? ` ${lesson.number}` : ""}
+            {subjectName} · {LESSON_KIND[lesson.type] || (lesson.type === "tutorial" ? "תרגול" : "הרצאה")}{lesson.number && !LESSON_KIND[lesson.type] ? ` ${lesson.number}` : ""}
           </div>
           <h1>{lesson.shortTitle || lesson.title}</h1>
           {lesson.description && <p>{lesson.description}</p>}
